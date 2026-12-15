@@ -11,5 +11,5 @@ __pycache__/
 # Synthèses de cours personnelles (basées sur les slides des professeurs : pas dans le repo public)
 WebMining_THEORIE/
 Synthese_data/
-# Données préparées (se recréent en exécutant notebooks/01_exploration.ipynb)
-data/processed/
+# Les données préparées (data/processed/) sont versionnées : la collecte Wikipedia
+# dure environ 5 heures, on fournit donc ses résultats dans le dépôt.
