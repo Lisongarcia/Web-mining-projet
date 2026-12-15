@@ -8,18 +8,20 @@ films, même découpage, même algorithme, même réglage des hyperparamètres e
 même métrique. Seul le jeu de variables change. Ces règles sont donc écrites
 UNE seule fois ici, et chaque notebook les importe :
 
-    from protocol import load_movies, split_train_test, tune_and_fit, evaluate
+    from protocol import load_movies, split_train_test, tune_and_fit, cv_summary, evaluate
 
 Ainsi, aucun notebook ne peut utiliser par erreur un autre découpage ou une
 autre validation croisée.
 
-Le protocole en bref :
+Le protocole en bref (vocabulaire du cours de Data Science MLSMM2151) :
 1. Films sortis de 2005 à 2016 (3 449 films), triés par date.
 2. Découpage chronologique : train = 2005-2014 (2 845 films, 82,5 %),
    test = 2015-2016 (604 films, 17,5 %). Le test ne sert qu'une fois, à la fin.
 3. Modèle : Pipeline (imputation par la médiane du train, standardisation, Ridge).
-4. α choisi par validation croisée chronologique à 5 folds, dans le train.
-5. Métriques sur le test : RMSE (décide), MAE (contrôle), R² (présentation).
+4. α choisi par validation croisée temporelle à 5 folds, dans le train
+   (chapitre 4, section 4.9), dans une grille fixée à l'avance.
+5. Pour chaque modèle : RMSE de validation croisée (moyenne ± écart-type),
+   puis sur le test : RMSE (décide), MAE (contrôle), R² (présentation).
 """
 
 from pathlib import Path
@@ -28,7 +30,7 @@ import pandas as pd
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
-from sklearn.model_selection import GridSearchCV, TimeSeriesSplit
+from sklearn.model_selection import GridSearchCV, TimeSeriesSplit, cross_validate
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
@@ -141,35 +143,95 @@ def make_model():
     ])
 
 
+def make_cv():
+    """Les folds de la validation croisée chronologique, les mêmes pour tous les modèles.
+
+    Validation « temporelle » du cours de Data Science (chapitre 4, section 4.9,
+    `TimeSeriesSplit`) : « données datées : jamais de mélange, on valide
+    toujours sur la suite ». Le train, trié par date, est coupé en 6 blocs
+    successifs ; le fold 1 apprend sur le bloc 1 et est évalué sur le bloc 2,
+    le fold 2 apprend sur les blocs 1-2 et est évalué sur le bloc 3, etc.
+    Le bloc 1 (les films les plus anciens) ne sert jamais à la validation :
+    il n'existe aucun film plus ancien sur lequel apprendre.
+    """
+    return TimeSeriesSplit(n_splits=N_FOLDS)
+
+
 def tune_and_fit(X_train, y_train):
     """Choisit α par validation croisée chronologique sur le train, puis réentraîne.
 
     « Train-test split + cross-validation inside train » (cours de Data Science).
-    La validation croisée est chronologique (TimeSeriesSplit, hors cours) : le
-    train, trié par date, est coupé en 6 blocs successifs ; le fold 1 apprend
-    sur le bloc 1 et est évalué sur le bloc 2, le fold 2 apprend sur les blocs
-    1-2 et est évalué sur le bloc 3, etc. La validation est donc toujours dans
-    le futur de l'apprentissage, comme pour le test.
+    α est un hyperparamètre (choisi avant fit, en comparant des essais), alors
+    que les médianes, la standardisation et les coefficients sont des paramètres
+    (appris par fit) : cours de Data Science, chapitre 8.
 
-    Pour chaque α, on calcule le RMSE moyen des 5 folds ; on garde le plus petit.
-    GridSearchCV réentraîne ensuite le modèle avec ce α sur TOUT le train.
-    Le jeu de test n'est jamais utilisé ici.
+    Pour chaque α, on calcule le RMSE moyen des 5 folds (voir make_cv) ; on
+    garde le plus petit. GridSearchCV réentraîne ensuite le modèle avec ce α sur
+    TOUT le train. Le jeu de test n'est jamais utilisé ici.
 
     Renvoie l'objet GridSearchCV entraîné :
     - search.best_params_["ridge__alpha"] : le α retenu ;
     - search.best_estimator_ : le modèle final, à appliquer au test ;
     - search.cv_results_ : le détail des scores pour chaque α.
+    Voir aussi cv_summary(search) pour le résumé à mettre dans les tableaux.
     """
     search = GridSearchCV(
         make_model(),
         param_grid={"ridge__alpha": ALPHA_VALUES},
-        cv=TimeSeriesSplit(n_splits=N_FOLDS),
+        cv=make_cv(),
         # scikit-learn cherche le score le plus GRAND : on lui donne donc le RMSE négatif
         scoring="neg_root_mean_squared_error",
         return_train_score=True,   # RMSE sur la partie apprentissage, pour contrôler l'overfitting
     )
     search.fit(X_train, y_train)
+
+    # Alerte : « un gagnant sur un bord inviterait à élargir la grille » (cours, chapitre 8).
+    # Si α est la plus petite ou la plus grande valeur essayée, le vrai meilleur α
+    # est peut-être en dehors de la grille.
+    best_alpha = search.best_params_["ridge__alpha"]
+    if best_alpha in (min(ALPHA_VALUES), max(ALPHA_VALUES)):
+        print(f"⚠️ Attention : α = {best_alpha} est sur le bord de la grille "
+              f"({min(ALPHA_VALUES)} à {max(ALPHA_VALUES)}). À signaler.")
     return search
+
+
+def cv_summary(search):
+    """Résumé de la validation croisée pour le α retenu, à mettre dans le tableau des résultats.
+
+    Le cours (chapitre 4, section 4.8) demande d'annoncer la moyenne ET la
+    dispersion : « un écart entre deux modèles plus petit que cette dispersion
+    n'est pas une amélioration ». On renvoie donc :
+    - alpha : le α retenu ;
+    - CV RMSE (moyenne) : RMSE moyen sur les 5 folds de validation ;
+    - CV RMSE (écart-type) : de combien ce RMSE varie d'un fold à l'autre ;
+    - CV RMSE entraînement : RMSE sur la partie apprentissage des folds
+      (s'il est nettement plus petit que la validation : surapprentissage).
+    """
+    best = search.best_index_   # numéro de la ligne du α retenu dans cv_results_
+    results = search.cv_results_
+    return {
+        "alpha": search.best_params_["ridge__alpha"],
+        "CV RMSE (moyenne)": float(-results["mean_test_score"][best]),
+        "CV RMSE (écart-type)": float(results["std_test_score"][best]),
+        "CV RMSE entraînement": float(-results["mean_train_score"][best]),
+    }
+
+
+def cv_rmse(model, X_train, y_train):
+    """RMSE de validation croisée d'un modèle SANS hyperparamètre à régler (ex. le modèle naïf).
+
+    Mêmes folds chronologiques que tune_and_fit (make_cv), pour que la
+    comparaison avec la Ridge se fasse sur les mêmes blocs.
+    Renvoie un dictionnaire au même format que cv_summary (alpha = None).
+    """
+    scores = cross_validate(model, X_train, y_train, cv=make_cv(),
+                            scoring="neg_root_mean_squared_error", return_train_score=True)
+    return {
+        "alpha": None,
+        "CV RMSE (moyenne)": float(-scores["test_score"].mean()),
+        "CV RMSE (écart-type)": float(scores["test_score"].std()),
+        "CV RMSE entraînement": float(-scores["train_score"].mean()),
+    }
 
 
 # ---------------------------------------------------------------------------
