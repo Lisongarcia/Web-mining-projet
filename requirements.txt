@@ -1,0 +1,7 @@
+# Librairies du projet Web Mining – Groupe 5 (Python 3.12)
+# Installation : pip install -r requirements.txt
+kaggle==2.2.5     # téléchargement du dataset via l'API Kaggle
+pandas==3.1.2     # manipulation des tableaux de données
+jupyter==1.1.1    # notebooks d'exploration
+matplotlib==3.11.2  # graphiques
+scikit-learn==1.9.1  # découpage train/test, validation croisée, régression Ridge, métriques
