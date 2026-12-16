@@ -5,3 +5,8 @@ pandas==3.1.2     # manipulation des tableaux de données
 jupyter==1.1.1    # notebooks d'exploration
 matplotlib==3.11.2  # graphiques
 scikit-learn==1.9.1  # découpage train/test, validation croisée, régression Ridge, métriques
+requests==2.34.2  # scraping : requêtes à l'API de Wikipedia et de Wikidata
+beautifulsoup4==4.15.0  # scraping : lecture du HTML des pages Wikipedia
+nltk==3.10.4      # Text Mining : tokenisation, stopwords, lemmatisation (exercice 6)
+gensim==4.4.0     # Text Mining : Doc2Vec (exercice 8)
+sentence-transformers==6.3.0  # Text Mining : BERT (all-MiniLM-L6-v2, exercice 8) ; installe aussi torch et transformers

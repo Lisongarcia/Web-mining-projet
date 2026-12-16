@@ -1,0 +1,9 @@
+model,α,CV RMSE,écart-type entre folds,référence,gain vs référence,folds gagnés vs référence (sur 5),fold 1,fold 2,fold 3,fold 4,fold 5
+Baseline,10,0.874,0.087,–,,,0.7709,0.7968,0.8872,1.0189,0.8971
+Baseline + page,1,0.868,0.082,Baseline,0.006,4,0.79,0.7777,0.8748,1.0033,0.8943
+Baseline + TF-IDF Kaggle,10,0.872,0.088,Baseline,0.002,3,0.7666,0.7988,0.8792,1.0202,0.8964
+Baseline + Doc2Vec Kaggle,10,0.874,0.087,Baseline,0.0,4,0.7707,0.7947,0.8865,1.0151,0.902
+Baseline + BERT Kaggle,10,0.871,0.085,Baseline,0.003,4,0.7694,0.7978,0.8852,1.011,0.8933
+Baseline + page + TF-IDF Wikipedia,10,0.858,0.076,Baseline + page,0.01,5,0.789,0.7706,0.8659,0.9857,0.8766
+Baseline + page + Doc2Vec Wikipedia,100,0.903,0.095,Baseline + page,-0.035,0,0.8077,0.7871,0.9258,1.0451,0.9487
+Baseline + page + BERT Wikipedia,10,0.856,0.08,Baseline + page,0.012,5,0.7861,0.7638,0.8608,0.9883,0.8835
