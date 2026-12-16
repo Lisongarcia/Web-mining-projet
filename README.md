@@ -13,6 +13,13 @@ Démarche en trois étapes :
 
 Jeu de données : [The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset) (Rounak Banik, Kaggle).
 
+Données web : les pages **Wikipedia en anglais** de chaque film, dans la dernière version enregistrée **avant sa date de sortie** (API MediaWiki, identification par `imdb_id` via Wikidata).
+
+### Sources et licences
+
+- The Movies Dataset (Kaggle) : les fichiers bruts se téléchargent avec l'API Kaggle (voir plus bas) et ne sont pas dans le dépôt ; `data/processed/movies_clean.csv` en est une version nettoyée.
+- Les textes et les liens des pages Wikipedia contenus dans `data/processed/wiki_*` proviennent de [Wikipedia en anglais](https://en.wikipedia.org/), sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Chaque page est identifiée par son numéro de version (`revid`) : `https://en.wikipedia.org/w/index.php?oldid=<revid>` affiche la version exacte utilisée et l'historique de ses auteurs.
+
 ## Reproduire les analyses
 
 ### 1. Environnement Python
@@ -57,6 +64,8 @@ Les données brutes de `data/raw/` ne sont jamais modifiées : tout nettoyage se
 
 Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`, puis les exécuter **dans l'ordre**, de haut en bas (« Run All »).
 
+Les données préparées (`data/processed/`) sont **fournies dans le dépôt**, en particulier le résultat de la collecte Wikipedia (`wiki_all.csv` et `wiki_all.json`), qui demande environ 5 heures de requêtes. Il n'est donc pas nécessaire de refaire la collecte pour exécuter les analyses, et les notebooks sont enregistrés avec leurs résultats.
+
 | Notebook | Contenu |
 |---|---|
 | `notebooks/01_exploration.ipynb` | Exploration et nettoyage des données, choix de la métrique et des variables de la baseline. Crée `data/processed/movies_clean.csv` (7 148 films), point de départ des notebooks suivants |
@@ -68,7 +77,7 @@ Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`
 ├── requirements.txt       ← librairies Python (versions exactes)
 ├── .gitignore             ← fichiers exclus du dépôt
 ├── data/raw/              ← données Kaggle (non versionnées, à télécharger)
-├── data/processed/        ← données préparées (non versionnées, créées par les notebooks)
+├── data/processed/        ← données préparées par les notebooks (versionnées, dont la collecte Wikipedia)
 └── notebooks/             ← analyses, dans l'ordre de leur numéro
 ```
 
