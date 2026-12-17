@@ -268,9 +268,22 @@ def collect_film(imdb_id, release_date):
 # Activité de la page avant la sortie (idée de Mestyán, Yasseri et Kertész, PLOS ONE, 2013)
 # ---------------------------------------------------------------------------
 
-def is_bot(user):
-    """Règle simple : sur Wikipedia, le nom d'un robot se termine par « bot » (SmackBot, Xqbot…)."""
-    return user.lower().endswith("bot")
+def official_bots():
+    """Les comptes qui ont aujourd'hui le statut officiel de robot sur Wikipedia (groupe « bot »)."""
+    bots, more, page = set(), {}, 0
+    while True:
+        data = cached_get(f"botgroup_{page}", WIKIPEDIA_API, {
+            "action": "query", "list": "allusers", "augroup": "bot", "aulimit": "max", **more})
+        bots |= {account["name"] for account in data["query"]["allusers"]}
+        if "continue" not in data:
+            return bots
+        more, page = data["continue"], page + 1
+
+
+def is_bot(user, official=frozenset()):
+    """Un compte est un robot si son nom se termine par « bot » (SmackBot, Xqbot… : attrape aussi les
+    anciens robots qui ont perdu leur statut) OU s'il a le statut officiel (ClueBot NG, CommonsDelinker…)."""
+    return user.lower().endswith("bot") or user in official
 
 
 def edits_before_release(title, imdb_id, release_date, days=30):
