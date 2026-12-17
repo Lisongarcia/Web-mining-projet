@@ -26,6 +26,7 @@ Utilisation dans un notebook :  from wiki_scraper import collect_film
 
 import json
 import time
+from datetime import date, timedelta
 from pathlib import Path
 
 import requests
@@ -261,3 +262,33 @@ def collect_film(imdb_id, release_date):
                             if name.lower() not in END_SECTIONS)
     row["infobox"], row["infobox_links"] = read_infobox(soup)
     return row
+
+
+# ---------------------------------------------------------------------------
+# Activité de la page avant la sortie (idée de Mestyán, Yasseri et Kertész, PLOS ONE, 2013)
+# ---------------------------------------------------------------------------
+
+def is_bot(user):
+    """Règle simple : sur Wikipedia, le nom d'un robot se termine par « bot » (SmackBot, Xqbot…)."""
+    return user.lower().endswith("bot")
+
+
+def edits_before_release(title, imdb_id, release_date, days=30):
+    """Renvoie les modifications de la page faites pendant les `days` jours avant le jour de sortie.
+
+    Chaque modification est un dictionnaire {"timestamp": …, "user": …} (le nom peut manquer s'il a
+    été masqué). Une réponse de l'API contient au plus 500 modifications : au-delà, on demande la suite.
+    """
+    end = (date.fromisoformat(release_date) - timedelta(days=days)).isoformat()
+    revisions, more, page = [], {}, 0
+    while True:
+        data = cached_get(f"edits{days}_{imdb_id}_{page}", WIKIPEDIA_API, {
+            "action": "query", "prop": "revisions", "titles": title,
+            "rvlimit": "max", "rvdir": "older",            # en remontant le temps…
+            "rvstart": f"{release_date}T00:00:00Z",         # … à partir de minuit le jour de sortie
+            "rvend": f"{end}T00:00:00Z",                    # … jusqu'à `days` jours avant
+            "rvprop": "timestamp|user", **more})
+        revisions += data["query"]["pages"][0].get("revisions", [])
+        if "continue" not in data:
+            return revisions
+        more, page = data["continue"], page + 1

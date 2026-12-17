@@ -1,0 +1,105 @@
+{
+  "text_source": "lead",
+  "best_text_model": "Baseline + TF-IDF (lead)",
+  "best_params": {
+    "Baseline": {
+      "ridge__alpha": 10
+    },
+    "Baseline + has_prerelease_page": {
+      "ridge__alpha": 1
+    },
+    "Baseline + indicateurs": {
+      "ridge__alpha": 10
+    },
+    "Baseline + TF-IDF (plot)": {
+      "features__text__svd__n_components": 20,
+      "features__text__tfidf__min_df": 2,
+      "features__text__tfidf__ngram_range": [
+        1,
+        1
+      ],
+      "ridge__alpha": 10
+    },
+    "Baseline + TF-IDF (lead)": {
+      "features__text__scaler": "passthrough",
+      "features__text__svd": "passthrough",
+      "features__text__tfidf__min_df": 10,
+      "features__text__tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "ridge__alpha": 10
+    },
+    "Baseline + TF-IDF (lead_plot)": {
+      "features__text__svd__n_components": 20,
+      "features__text__tfidf__min_df": 2,
+      "features__text__tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "ridge__alpha": 10
+    },
+    "Baseline + Doc2Vec": {
+      "features__text__doc2vec__dm": 0,
+      "features__text__doc2vec__text_column": "clean_lead",
+      "features__text__doc2vec__vector_size": 10,
+      "ridge__alpha": 0.01
+    },
+    "Baseline + MiniLM": {
+      "features__text__pca__n_components": 20,
+      "ridge__alpha": 10
+    },
+    "Baseline + MPNet": {
+      "features__text__pca__n_components": 50,
+      "ridge__alpha": 100
+    },
+    "Indicateurs seuls": {
+      "ridge__alpha": 100
+    },
+    "TF-IDF (lead) seul": {
+      "ridge__alpha": 1
+    },
+    "Doc2Vec seul": {
+      "ridge__alpha": 1
+    },
+    "MiniLM seul": {
+      "ridge__alpha": 10
+    },
+    "MPNet seul": {
+      "ridge__alpha": 0.01
+    },
+    "Baseline + indicateurs + longueur": {
+      "ridge__alpha": 1
+    },
+    "Baseline + TF-IDF (lead) + longueur": {
+      "features__text__scaler": "passthrough",
+      "features__text__svd": "passthrough",
+      "features__text__tfidf__min_df": 10,
+      "features__text__tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "ridge__alpha": 10
+    },
+    "[pages] Baseline": {
+      "ridge__alpha": 0.01
+    },
+    "[pages] Baseline + indicateurs": {
+      "ridge__alpha": 0.01
+    },
+    "[pages] Baseline + TF-IDF (lead)": {
+      "features__text__scaler": "passthrough",
+      "features__text__svd": "passthrough",
+      "features__text__tfidf__min_df": 10,
+      "features__text__tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "ridge__alpha": 10
+    },
+    "Baseline + MPNet (noms masqués)": {
+      "features__text__pca__n_components": 10,
+      "ridge__alpha": 100
+    }
+  }
+}
