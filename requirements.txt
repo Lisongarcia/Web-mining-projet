@@ -5,3 +5,4 @@ pandas==3.1.2     # manipulation des tableaux de données
 jupyter==1.1.1    # notebooks d'exploration
 matplotlib==3.11.2  # graphiques
 scikit-learn==1.9.1  # découpage train/test, validation croisée, régression Ridge, métriques
+networkx==3.7     # graphes : Link Analysis (degré, plus courts chemins, intermédiarité, PageRank, export Gephi)
