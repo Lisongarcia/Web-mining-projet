@@ -1,6 +1,13 @@
 {
   "text_source": "lead",
   "best_text_model": "Baseline + TF-IDF (lead)",
+  "final_model": "Baseline + indicateurs + contributeurs + TF-IDF (lead)",
+  "final_model_columns": [
+    "has_prerelease_page",
+    "has_plot_section",
+    "log_editors_30d",
+    "clean_lead"
+  ],
   "best_params": {
     "Baseline": {
       "ridge__alpha": 10
@@ -43,7 +50,7 @@
       "features__text__doc2vec__dm": 0,
       "features__text__doc2vec__text_column": "clean_lead",
       "features__text__doc2vec__vector_size": 10,
-      "ridge__alpha": 0.01
+      "ridge__alpha": 10
     },
     "Baseline + MiniLM": {
       "features__text__pca__n_components": 20,
@@ -60,13 +67,29 @@
       "ridge__alpha": 1
     },
     "Doc2Vec seul": {
-      "ridge__alpha": 1
+      "ridge__alpha": 10
     },
     "MiniLM seul": {
       "ridge__alpha": 10
     },
     "MPNet seul": {
       "ridge__alpha": 0.01
+    },
+    "Baseline + indicateurs + films comparables": {
+      "ridge__alpha": 10
+    },
+    "Baseline + indicateurs + moyenne des films passés (contrôle)": {
+      "ridge__alpha": 10
+    },
+    "Baseline + TF-IDF (lead) + films comparables": {
+      "features__text__scaler": "passthrough",
+      "features__text__svd": "passthrough",
+      "features__text__tfidf__min_df": 10,
+      "features__text__tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "ridge__alpha": 10
     },
     "Baseline + indicateurs + longueur": {
       "ridge__alpha": 1
@@ -100,6 +123,47 @@
     "Baseline + MPNet (noms masqués)": {
       "features__text__pca__n_components": 10,
       "ridge__alpha": 100
+    },
+    "Baseline + indicateurs + contributeurs": {
+      "ridge__alpha": 100
+    },
+    "(robustesse) + modifications seules": {
+      "ridge__alpha": 100
+    },
+    "(robustesse) + modifications et contributeurs": {
+      "ridge__alpha": 100
+    },
+    "(robustesse) + contributeurs 7 jours": {
+      "ridge__alpha": 100
+    },
+    "(robustesse) + contributeurs 60 jours": {
+      "ridge__alpha": 100
+    },
+    "[sans projetés] Baseline + indicateurs": {
+      "ridge__alpha": 10
+    },
+    "[sans projetés] Baseline + indicateurs + contributeurs": {
+      "ridge__alpha": 100
+    },
+    "Baseline + indicateurs + contributeurs + TF-IDF (lead)": {
+      "features__text__scaler": "passthrough",
+      "features__text__svd": "passthrough",
+      "features__text__tfidf__min_df": 5,
+      "features__text__tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "ridge__alpha": 10
+    },
+    "(contrôle) M5 avec réglage fixé d'avance": {
+      "features__text__scaler": "passthrough",
+      "features__text__svd": "passthrough",
+      "features__text__tfidf__min_df": 5,
+      "features__text__tfidf__ngram_range": [
+        1,
+        1
+      ],
+      "ridge__alpha": 10
     }
   }
 }
