@@ -13,3 +13,5 @@ WebMining_THEORIE/
 Synthese_data/
 # Les données préparées (data/processed/) sont versionnées : la collecte Wikipedia
 # dure environ 5 heures, on fournit donc ses résultats dans le dépôt.
+# Vecteurs BERT enregistrés par le notebook 04 (lourds, se recalculent)
+data/processed/sbert_*.npz
