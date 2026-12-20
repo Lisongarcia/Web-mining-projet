@@ -1,0 +1,2770 @@
+Id,Kind,Label,log_revenue
+F::tt0361089,film,Valiant,7.28954672493793
+E::Buena_Vista_Pictures,entite,Buena Vista Pictures,0.0
+E::Ewan_McGregor,entite,Ewan McGregor,0.0
+E::Hugh_Laurie,entite,Hugh Laurie,0.0
+E::Jim_Broadbent,entite,Jim Broadbent,0.0
+E::John_Cleese,entite,John Cleese,0.0
+E::John_Hurt,entite,John Hurt,0.0
+E::Ricky_Gervais,entite,Ricky Gervais,0.0
+F::tt0401792,film,Sin City,8.200669467867408
+E::Bruce_Willis,entite,Bruce Willis,0.0
+E::Clive_Owen,entite,Clive Owen,0.0
+E::Jessica_Alba,entite,Jessica Alba,0.0
+E::Mickey_Rourke,entite,Mickey Rourke,0.0
+E::Quentin_Tarantino,entite,Quentin Tarantino,0.0
+E::Robert_Rodriguez,entite,Robert Rodriguez,0.0
+F::tt0320661,film,Kingdom of Heaven,8.325604233164977
+E::20th_Century_Fox,entite,20th Century Fox,0.0
+E::Eva_Green,entite,Eva Green,0.0
+E::Jeremy_Irons,entite,Jeremy Irons,0.0
+E::John_Debney,entite,John Debney,0.0
+E::Liam_Neeson,entite,Liam Neeson,0.0
+E::Orlando_Bloom,entite,Orlando Bloom,0.0
+E::Ridley_Scott,entite,Ridley Scott,0.0
+E::William_Monahan,entite,William Monahan,0.0
+F::tt0121766,film,Star Wars: Episode III - Revenge of the Sith,8.929418925714293
+E::Christopher_Lee,entite,Christopher Lee,0.0
+E::Hayden_Christensen,entite,Hayden Christensen,0.0
+E::Natalie_Portman,entite,Natalie Portman,0.0
+E::Samuel_L._Jackson,entite,Samuel L. Jackson,0.0
+F::tt0407304,film,War of the Worlds,8.772130471614913
+E::Dakota_Fanning,entite,Dakota Fanning,0.0
+E::David_Koepp,entite,David Koepp,0.0
+E::Paramount_Pictures,entite,Paramount Pictures,0.0
+E::Steven_Spielberg,entite,Steven Spielberg,0.0
+E::Tim_Robbins,entite,Tim Robbins,0.0
+E::Tom_Cruise,entite,Tom Cruise,0.0
+F::tt0374536,film,Bewitched,8.118681848638847
+E::Douglas_Wick,entite,Douglas Wick,0.0
+E::Nicole_Kidman,entite,Nicole Kidman,0.0
+E::Sony_Pictures_Entertainment,entite,Sony Pictures Entertainment,0.0
+E::Will_Ferrell,entite,Will Ferrell,0.0
+F::tt0400497,film,Herbie Fully Loaded,7.819557122101397
+E::Justin_Long,entite,Justin Long,0.0
+E::Lindsay_Lohan,entite,Lindsay Lohan,0.0
+E::Matt_Dillon,entite,Matt Dillon,0.0
+E::Michael_Keaton,entite,Michael Keaton,0.0
+E::Robert_Simonds,entite,Robert Simonds,0.0
+F::tt0399201,film,The Island,8.21205213668752
+E::Alex_Kurtzman,entite,Alex Kurtzman,0.0
+E::Michael_Bay,entite,Michael Bay,0.0
+E::Scarlett_Johansson,entite,Scarlett Johansson,0.0
+E::Steve_Jablonsky,entite,Steve Jablonsky,0.0
+E::Warner_Bros.,entite,Warner Bros.,0.0
+F::tt0382992,film,Stealth,7.886112346297271
+E::Jamie_Foxx,entite,Jamie Foxx,0.0
+E::Jessica_Biel,entite,Jessica Biel,0.0
+E::Josh_Lucas,entite,Josh Lucas,0.0
+F::tt0421239,film,Red Eye,7.762617075577466
+E::Cillian_Murphy,entite,Cillian Murphy,0.0
+E::Rachel_McAdams,entite,Rachel McAdams,0.0
+E::Wes_Craven,entite,Wes Craven,0.0
+F::tt0358273,film,Walk the Line,8.27053649230609
+E::Joaquin_Phoenix,entite,Joaquin Phoenix,0.0
+E::Reese_Witherspoon,entite,Reese Witherspoon,0.0
+F::tt0404030,film,Everything is Illuminated,6.431030677356599
+E::Elijah_Wood,entite,Elijah Wood,0.0
+E::Liev_Schreiber,entite,Liev Schreiber,0.0
+E::Warner_Independent_Pictures,entite,Warner Independent Pictures,0.0
+F::tt0433383,film,"Good Night, and Good Luck.",7.737192642704737
+E::David_Strathairn,entite,David Strathairn,0.0
+E::Frank_Langella,entite,Frank Langella,0.0
+E::George_Clooney,entite,George Clooney,0.0
+E::Grant_Heslov,entite,Grant Heslov,0.0
+E::Jeff_Daniels,entite,Jeff Daniels,0.0
+E::Patricia_Clarkson,entite,Patricia Clarkson,0.0
+E::Robert_Downey_Jr.,entite,Robert Downey Jr.,0.0
+E::Steven_Soderbergh,entite,Steven Soderbergh,0.0
+E::Todd_Wagner,entite,Todd Wagner,0.0
+F::tt0121164,film,Corpse Bride,8.068909309415487
+E::Albert_Finney,entite,Albert Finney,0.0
+E::Emily_Watson,entite,Emily Watson,0.0
+E::Helena_Bonham_Carter,entite,Helena Bonham Carter,0.0
+E::Johnny_Depp,entite,Johnny Depp,0.0
+E::Tim_Burton,entite,Tim Burton,0.0
+F::tt0421054,film,Domino,7.360678635968395
+E::Christopher_Walken,entite,Christopher Walken,0.0
+E::Keira_Knightley,entite,Keira Knightley,0.0
+E::Lucy_Liu,entite,Lucy Liu,0.0
+E::New_Line_Cinema,entite,New Line Cinema,0.0
+E::Samuel_Hadida,entite,Samuel Hadida,0.0
+E::Summit_Entertainment,entite,Summit Entertainment,0.0
+E::Tony_Scott,entite,Tony Scott,0.0
+E::Leigh_Whannell,entite,Leigh Whannell,0.0
+F::tt0386140,film,The Legend of Zorro,8.153510187539144
+E::Antonio_Banderas,entite,Antonio Banderas,0.0
+E::Catherine_Zeta-Jones,entite,Catherine Zeta-Jones,0.0
+E::Columbia_Pictures,entite,Columbia Pictures,0.0
+E::Gary_Barber,entite,Gary Barber,0.0
+E::Roberto_Orci,entite,Roberto Orci,0.0
+E::Roger_Birnbaum,entite,Roger Birnbaum,0.0
+F::tt0384680,film,The Weather Man,7.09631114249538
+E::Gore_Verbinski,entite,Gore Verbinski,0.0
+E::Michael_Caine,entite,Michael Caine,0.0
+E::Nicolas_Cage,entite,Nicolas Cage,0.0
+F::tt0348333,film,Waiting...,7.270392083853725
+E::Anna_Faris,entite,Anna Faris,0.0
+E::Ryan_Reynolds,entite,Ryan Reynolds,0.0
+F::tt0419706,film,Doom,7.748089686949301
+E::Dwayne_Johnson,entite,Dwayne Johnson,0.0
+E::Karl_Urban,entite,Karl Urban,0.0
+E::Rosamund_Pike,entite,Rosamund Pike,0.0
+F::tt0383222,film,BloodRayne,6.381190917615095
+E::Ben_Kingsley,entite,Ben Kingsley,0.0
+E::Michelle_Rodriguez,entite,Michelle Rodriguez,0.0
+F::tt0418763,film,Jarhead,7.986278946941299
+E::Bobby_Cohen,entite,Bobby Cohen,0.0
+E::Jake_Gyllenhaal,entite,Jake Gyllenhaal,0.0
+E::Peter_Sarsgaard,entite,Peter Sarsgaard,0.0
+E::Sam_Mendes,entite,Sam Mendes,0.0
+E::Universal_Pictures,entite,Universal Pictures,0.0
+F::tt0330373,film,Harry Potter and the Goblet of Fire,8.952269733835454
+E::Daniel_Radcliffe,entite,Daniel Radcliffe,0.0
+E::David_Heyman,entite,David Heyman,0.0
+E::Emma_Watson,entite,Emma Watson,0.0
+E::Ralph_Fiennes,entite,Ralph Fiennes,0.0
+E::Rupert_Grint,entite,Rupert Grint,0.0
+E::Steve_Kloves,entite,Steve Kloves,0.0
+F::tt0402022,film,Æon Flux,7.718534911539568
+E::Charlize_Theron,entite,Charlize Theron,0.0
+E::Gary_Lucchesi,entite,Gary Lucchesi,0.0
+F::tt0398017,film,Derailed,7.759509778054277
+E::Jennifer_Aniston,entite,Jennifer Aniston,0.0
+E::Lorenzo_di_Bonaventura,entite,Lorenzo di Bonaventura,0.0
+E::Miramax_Films,entite,Miramax Films,0.0
+E::Stuart_Beattie,entite,Stuart Beattie,0.0
+E::Vincent_Cassel,entite,Vincent Cassel,0.0
+F::tt0371606,film,Chicken Little,8.49752765661786
+E::Joan_Cusack,entite,Joan Cusack,0.0
+E::Steve_Zahn,entite,Steve Zahn,0.0
+E::Walt_Disney_Pictures,entite,Walt Disney Pictures,0.0
+E::Zach_Braff,entite,Zach Braff,0.0
+F::tt0424205,film,Joyeux Noël,7.248197839135171
+E::Daniel_Br%C3%BChl,entite,Daniel Brühl,0.0
+E::Diane_Kruger,entite,Diane Kruger,0.0
+E::Sony_Pictures_Classics,entite,Sony Pictures Classics,0.0
+F::tt0360717,film,King Kong,8.740362689494244
+E::Adrien_Brody,entite,Adrien Brody,0.0
+E::Fran_Walsh,entite,Fran Walsh,0.0
+E::James_Newton_Howard,entite,James Newton Howard,0.0
+E::Naomi_Watts,entite,Naomi Watts,0.0
+E::Peter_Jackson,entite,Peter Jackson,0.0
+E::Philippa_Boyens,entite,Philippa Boyens,0.0
+E::Universal_Studios,entite,Universal Studios,0.0
+F::tt0363771,film,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",8.874369870682873
+E::Andrew_Adamson,entite,Andrew Adamson,0.0
+E::Tilda_Swinton,entite,Tilda Swinton,0.0
+F::tt0407265,film,Transamerica,7.1254932696293665
+E::IFC_Films,entite,IFC Films,0.0
+E::Kevin_Zegers,entite,Kevin Zegers,0.0
+E::The_Weinstein_Company,entite,The Weinstein Company,0.0
+E::William_H._Macy,entite,William H. Macy,0.0
+F::tt0408306,film,Munich,8.115140723773267
+E::Barry_Mendel,entite,Barry Mendel,0.0
+E::Daniel_Craig,entite,Daniel Craig,0.0
+E::Eric_Bana,entite,Eric Bana,0.0
+E::Eric_Roth,entite,Eric Roth,0.0
+E::Geoffrey_Rush,entite,Geoffrey Rush,0.0
+E::John_Williams,entite,John Williams,0.0
+F::tt0398375,film,Rumor Has It...,7.949065687187636
+E::Kevin_Costner,entite,Kevin Costner,0.0
+E::Richard_Jenkins,entite,Richard Jenkins,0.0
+E::Rob_Reiner,entite,Rob Reiner,0.0
+F::tt0402894,film,Casanova,7.576245080526207
+E::Lasse_Hallstr%C3%B6m,entite,Lasse Hallström,0.0
+F::tt0267891,film,The Ringer,7.606837317635177
+E::Johnny_Knoxville,entite,Johnny Knoxville,0.0
+E::Katherine_Heigl,entite,Katherine Heigl,0.0
+E::Mark_Mothersbaugh,entite,Mark Mothersbaugh,0.0
+F::tt0402399,film,The New World,7.484812331831894
+E::Christian_Bale,entite,Christian Bale,0.0
+E::Christopher_Plummer,entite,Christopher Plummer,0.0
+E::Colin_Farrell,entite,Colin Farrell,0.0
+F::tt0401855,film,Underworld: Evolution,8.046654341352353
+E::Bill_Nighy,entite,Bill Nighy,0.0
+E::Danny_McBride,entite,Danny McBride,0.0
+E::Kate_Beckinsale,entite,Kate Beckinsale,0.0
+E::Lakeshore_Entertainment,entite,Lakeshore Entertainment,0.0
+E::Len_Wiseman,entite,Len Wiseman,0.0
+E::Marco_Beltrami,entite,Marco Beltrami,0.0
+E::Michael_Sheen,entite,Michael Sheen,0.0
+E::Scott_Speedman,entite,Scott Speedman,0.0
+E::Screen_Gems,entite,Screen Gems,0.0
+F::tt0409904,film,Day Watch,7.589533160053229
+E::Fox_Searchlight_Pictures,entite,Fox Searchlight Pictures,0.0
+E::Timur_Bekmambetov,entite,Timur Bekmambetov,0.0
+F::tt0405508,film,Rang De Basanti,7.060779064708091
+E::Aamir_Khan,entite,Aamir Khan,0.0
+E::Ronnie_Screwvala,entite,Ronnie Screwvala,0.0
+F::tt0456554,film,Grandma's Boy,6.815456673522231
+E::Adam_Sandler,entite,Adam Sandler,0.0
+E::Nick_Swardson,entite,Nick Swardson,0.0
+F::tt0385726,film,Glory Road,7.629893058519783
+E::Derek_Luke,entite,Derek Luke,0.0
+E::Jerry_Bruckheimer,entite,Jerry Bruckheimer,0.0
+E::Jon_Voight,entite,Jon Voight,0.0
+E::Trevor_Rabin,entite,Trevor Rabin,0.0
+F::tt0421729,film,Big Momma's House 2,8.140693606143941
+E::Don_Rhymer,entite,Don Rhymer,0.0
+E::George_S._Clinton,entite,George S. Clinton,0.0
+E::Martin_Lawrence,entite,Martin Lawrence,0.0
+E::Priscilla_Nedd-Friendly,entite,Priscilla Nedd-Friendly,0.0
+F::tt0417433,film,Annapolis,7.2429633932527775
+E::Brian_Tyler,entite,Brian Tyler,0.0
+E::James_Franco,entite,James Franco,0.0
+E::Touchstone_Pictures,entite,Touchstone Pictures,0.0
+E::Tyrese_Gibson,entite,Tyrese Gibson,0.0
+F::tt0408985,film,Last Holiday,7.5843307832869735
+E::George_Fenton,entite,George Fenton,0.0
+E::Jack_Rapke,entite,Jack Rapke,0.0
+E::Queen_Latifah,entite,Queen Latifah,0.0
+F::tt0448124,film,Snow Cake,6.140402756288773
+E::Alan_Rickman,entite,Alan Rickman,0.0
+E::Callum_Keith_Rennie,entite,Callum Keith Rennie,0.0
+E::Carrie-Anne_Moss,entite,Carrie-Anne Moss,0.0
+E::Sigourney_Weaver,entite,Sigourney Weaver,0.0
+F::tt0397313,film,Eight Below,8.080828415761141
+E::Bruce_Greenwood,entite,Bruce Greenwood,0.0
+E::Paul_Walker,entite,Paul Walker,0.0
+F::tt0414982,film,Final Destination 3,8.070847147096776
+E::Mary_Elizabeth_Winstead,entite,Mary Elizabeth Winstead,0.0
+F::tt0408345,film,Firewall,7.91803033678488
+E::Alan_Arkin,entite,Alan Arkin,0.0
+E::Alexandre_Desplat,entite,Alexandre Desplat,0.0
+E::Harrison_Ford,entite,Harrison Ford,0.0
+E::Paul_Bettany,entite,Paul Bettany,0.0
+E::Robert_Patrick,entite,Robert Patrick,0.0
+E::Virginia_Madsen,entite,Virginia Madsen,0.0
+F::tt0349467,film,Freedomland,7.166004432879613
+E::Joe_Roth,entite,Joe Roth,0.0
+E::Julianne_Moore,entite,Julianne Moore,0.0
+E::Scott_Rudin,entite,Scott Rudin,0.0
+F::tt0381971,film,Curious George,7.844071986990733
+E::Brian_Grazer,entite,Brian Grazer,0.0
+E::David_Cross,entite,David Cross,0.0
+E::Drew_Barrymore,entite,Drew Barrymore,0.0
+E::Heitor_Pereira,entite,Heitor Pereira,0.0
+E::Joe_Stillman,entite,Joe Stillman,0.0
+E::Karey_Kirkpatrick,entite,Karey Kirkpatrick,0.0
+E::Ron_Howard,entite,Ron Howard,0.0
+F::tt0455857,film,When a Stranger Calls,7.825860759460139
+E::John_Davis_(American_producer),entite,John Davis (American producer),0.0
+F::tt0466342,film,Date Movie,7.686175154108171
+E::Fred_Willard,entite,Fred Willard,0.0
+F::tt0360323,film,10th & Wolf,5.156703580068725
+E::Giovanni_Ribisi,entite,Giovanni Ribisi,0.0
+E::James_Marsden,entite,James Marsden,0.0
+F::tt0454848,film,Inside Man,8.265704987103545
+E::Denzel_Washington,entite,Denzel Washington,0.0
+E::Jodie_Foster,entite,Jodie Foster,0.0
+F::tt0434409,film,V for Vendetta,8.122252046122295
+E::Dario_Marianelli,entite,Dario Marianelli,0.0
+E::Hugo_Weaving,entite,Hugo Weaving,0.0
+E::Joel_Silver,entite,Joel Silver,0.0
+F::tt0438097,film,Ice Age: The Meltdown,8.820162548636343
+E::John_Leguizamo,entite,John Leguizamo,0.0
+E::John_Powell,entite,John Powell,0.0
+E::Josh_Peck,entite,Josh Peck,0.0
+E::Seann_William_Scott,entite,Seann William Scott,0.0
+E::Will_Arnett,entite,Will Arnett,0.0
+F::tt0430912,film,Basic Instinct 2,7.586918839564669
+E::David_Thewlis,entite,David Thewlis,0.0
+E::Moritz_Borman,entite,Moritz Borman,0.0
+E::Sony_Pictures,entite,Sony Pictures,0.0
+F::tt0465142,film,American Dreamz,6.864156559219057
+E::Dennis_Quaid,entite,Dennis Quaid,0.0
+E::Hugh_Grant,entite,Hugh Grant,0.0
+F::tt0454945,film,She's the Man,7.530060791434274
+E::Andy_Fickman,entite,Andy Fickman,0.0
+E::Channing_Tatum,entite,Channing Tatum,0.0
+E::DreamWorks,entite,DreamWorks,0.0
+E::Lauren_Shuler_Donner,entite,Lauren Shuler Donner,0.0
+F::tt0454841,film,The Hills Have Eyes,7.842757180287148
+E::Alexandre_Aja,entite,Alexandre Aja,0.0
+F::tt0405469,film,The Wild,7.572686302403532
+E::Eddie_Izzard,entite,Eddie Izzard,0.0
+E::Kiefer_Sutherland,entite,Kiefer Sutherland,0.0
+F::tt0370032,film,Ultraviolet,7.492344202589527
+E::Klaus_Badelt,entite,Klaus Badelt,0.0
+E::Milla_Jovovich,entite,Milla Jovovich,0.0
+E::McG,entite,McG,0.0
+F::tt0429591,film,Aquamarine,7.361857142109759
+E::Emma_Roberts,entite,Emma Roberts,0.0
+E::Sara_Paxton,entite,Sara Paxton,0.0
+F::tt0384537,film,Silent Hill,7.989482980301883
+E::Don_Carmody,entite,Don Carmody,0.0
+E::Jeff_Danna,entite,Jeff Danna,0.0
+E::Radha_Mitchell,entite,Radha Mitchell,0.0
+E::Sean_Bean,entite,Sean Bean,0.0
+E::TriStar_Pictures,entite,TriStar Pictures,0.0
+F::tt0362120,film,Scary Movie 4,8.251060285241167
+E::Craig_Mazin,entite,Craig Mazin,0.0
+E::Regina_Hall,entite,Regina Hall,0.0
+F::tt0443632,film,The Sentinel,7.891650872329968
+E::Arnon_Milchan,entite,Arnon Milchan,0.0
+E::Christophe_Beck,entite,Christophe Beck,0.0
+E::Kim_Basinger,entite,Kim Basinger,0.0
+E::Michael_Douglas,entite,Michael Douglas,0.0
+F::tt0327084,film,Over the Hedge,8.535796809119885
+E::DreamWorks_Animation,entite,DreamWorks Animation,0.0
+E::Thomas_Haden_Church,entite,Thomas Haden Church,0.0
+F::tt0375154,film,Tristan & Isolde,7.447158031342219
+E::Henry_Cavill,entite,Henry Cavill,0.0
+E::Rufus_Sewell,entite,Rufus Sewell,0.0
+F::tt0449089,film,RV,7.942147863412088
+E::Cheryl_Hines,entite,Cheryl Hines,0.0
+E::Josh_Hutcherson,entite,Josh Hutcherson,0.0
+E::Kristin_Chenoweth,entite,Kristin Chenoweth,0.0
+E::Robin_Williams,entite,Robin Williams,0.0
+F::tt0475276,film,United 93,7.8824453901078435
+E::Eric_Fellner,entite,Eric Fellner,0.0
+E::Tim_Bevan,entite,Tim Bevan,0.0
+F::tt0437800,film,Akeelah and the Bee,7.277573117088473
+E::Angela_Bassett,entite,Angela Bassett,0.0
+E::Laurence_Fishburne,entite,Laurence Fishburne,0.0
+E::Lions_Gate_Films,entite,Lions Gate Films,0.0
+F::tt0409182,film,Poseidon,8.25929473140318
+E::Akiva_Goldsman,entite,Akiva Goldsman,0.0
+E::Emmy_Rossum,entite,Emmy Rossum,0.0
+E::Richard_Dreyfuss,entite,Richard Dreyfuss,0.0
+F::tt0382625,film,The Da Vinci Code,8.88525967995178
+E::Alfred_Molina,entite,Alfred Molina,0.0
+E::Daniel_P._Hanley,entite,Daniel P. Hanley,0.0
+E::Hans_Zimmer,entite,Hans Zimmer,0.0
+E::Jean_Reno,entite,Jean Reno,0.0
+E::Tom_Hanks,entite,Tom Hanks,0.0
+F::tt0317919,film,Mission: Impossible III,8.599719375496342
+E::J._J._Abrams,entite,J. J. Abrams,0.0
+E::Keri_Russell,entite,Keri Russell,0.0
+E::Michelle_Monaghan,entite,Michelle Monaghan,0.0
+E::Philip_Seymour_Hoffman,entite,Philip Seymour Hoffman,0.0
+E::Simon_Pegg,entite,Simon Pegg,0.0
+E::Ving_Rhames,entite,Ving Rhames,0.0
+F::tt0422720,film,Marie Antoinette,7.781571137291508
+E::Jason_Schwartzman,entite,Jason Schwartzman,0.0
+E::Kirsten_Dunst,entite,Kirsten Dunst,0.0
+E::Molly_Shannon,entite,Molly Shannon,0.0
+E::Steve_Coogan,entite,Steve Coogan,0.0
+F::tt0424345,film,Clerks II,7.429564572564049
+E::Kevin_Smith,entite,Kevin Smith,0.0
+E::Metro-Goldwyn-Mayer,entite,Metro-Goldwyn-Mayer,0.0
+E::Rosario_Dawson,entite,Rosario Dawson,0.0
+F::tt0405296,film,A Scanner Darkly,6.884224120502299
+E::Keanu_Reeves,entite,Keanu Reeves,0.0
+E::Richard_Linklater,entite,Richard Linklater,0.0
+E::Woody_Harrelson,entite,Woody Harrelson,0.0
+F::tt0405336,film,Southland Tales,5.573733529206064
+E::Amy_Poehler,entite,Amy Poehler,0.0
+E::Mandy_Moore,entite,Mandy Moore,0.0
+F::tt0439662,film,Fanaa,7.345881411201229
+E::Aditya_Chopra,entite,Aditya Chopra,0.0
+E::Yash_Raj_Films,entite,Yash Raj Films,0.0
+F::tt0397078,film,Just My Luck,7.58160728484686
+E::Chris_Pine,entite,Chris Pine,0.0
+F::tt0470705,film,Bug,6.906288700219275
+E::Ashley_Judd,entite,Ashley Judd,0.0
+E::Brian_Tyler_(composer),entite,Brian Tyler (composer),0.0
+F::tt0376994,film,X-Men: The Last Stand,8.662152754434175
+E::Brett_Ratner,entite,Brett Ratner,0.0
+E::Dante_Spinotti,entite,Dante Spinotti,0.0
+E::Famke_Janssen,entite,Famke Janssen,0.0
+E::Halle_Berry,entite,Halle Berry,0.0
+E::Hugh_Jackman,entite,Hugh Jackman,0.0
+E::Kelsey_Grammer,entite,Kelsey Grammer,0.0
+E::Mark_Goldblatt,entite,Mark Goldblatt,0.0
+E::Patrick_Stewart,entite,Patrick Stewart,0.0
+E::Simon_Kinberg,entite,Simon Kinberg,0.0
+E::Vinnie_Jones,entite,Vinnie Jones,0.0
+F::tt0383574,film,Pirates of the Caribbean: Dead Man's Chest,9.027618588039218
+E::Dariusz_Wolski,entite,Dariusz Wolski,0.0
+E::Jonathan_Pryce,entite,Jonathan Pryce,0.0
+E::Stellan_Skarsg%C3%A5rd,entite,Stellan Skarsgård,0.0
+E::Terry_Rossio,entite,Terry Rossio,0.0
+E::Tom_Hollander,entite,Tom Hollander,0.0
+F::tt0458352,film,The Devil Wears Prada,8.513951143057325
+E::Aline_Brosh_McKenna,entite,Aline Brosh McKenna,0.0
+E::Anne_Hathaway_(actress),entite,Anne Hathaway (actress),0.0
+E::David_Frankel,entite,David Frankel,0.0
+E::Emily_Blunt,entite,Emily Blunt,0.0
+E::Florian_Ballhaus,entite,Florian Ballhaus,0.0
+E::Mark_Livolsi,entite,Mark Livolsi,0.0
+E::Meryl_Streep,entite,Meryl Streep,0.0
+E::Stanley_Tucci,entite,Stanley Tucci,0.0
+F::tt0466909,film,The Omen,8.076233749302137
+F::tt0317219,film,Cars,8.664626134799022
+E::John_Lasseter,entite,John Lasseter,0.0
+E::John_Ratzenberger,entite,John Ratzenberger,0.0
+E::Owen_Wilson,entite,Owen Wilson,0.0
+E::Randy_Newman,entite,Randy Newman,0.0
+F::tt0460989,film,The Wind That Shakes the Barley,7.3596271606811134
+F::tt0348150,film,Superman Returns,8.592266930227185
+E::Bryan_Singer,entite,Bryan Singer,0.0
+E::John_Ottman,entite,John Ottman,0.0
+E::Kate_Bosworth,entite,Kate Bosworth,0.0
+E::Kevin_Spacey,entite,Kevin Spacey,0.0
+F::tt0410297,film,The Lake House,8.060055784633816
+E::Sandra_Bullock,entite,Sandra Bullock,0.0
+F::tt0465624,film,My Super Ex-Girlfriend,7.784589814971545
+E::Ivan_Reitman,entite,Ivan Reitman,0.0
+E::Luke_Wilson,entite,Luke Wilson,0.0
+E::Rainn_Wilson,entite,Rainn Wilson,0.0
+F::tt0389860,film,Click,8.375995012352451
+E::Jack_Giarraputo,entite,Jack Giarraputo,0.0
+E::Rupert_Gregson-Williams,entite,Rupert Gregson-Williams,0.0
+F::tt0457510,film,Nacho Libre,7.904163499955839
+E::Danny_Elfman,entite,Danny Elfman,0.0
+F::tt0455499,film,Garfield: A Tail of Two Kitties,8.1513767890961
+E::Bill_Murray,entite,Bill Murray,0.0
+F::tt0463985,film,The Fast and the Furious: Tokyo Drift,8.19994237704573
+E::Neal_H._Moritz,entite,Neal H. Moritz,0.0
+F::tt0452594,film,The Break-Up,8.31175319584321
+E::Jon_Favreau,entite,Jon Favreau,0.0
+E::Vince_Vaughn,entite,Vince Vaughn,0.0
+F::tt0430357,film,Miami Vice,8.214299338505157
+E::Dion_Beebe,entite,Dion Beebe,0.0
+F::tt0457513,film,Scoop,7.499479519975959
+E::Focus_Features,entite,Focus Features,0.0
+E::Ian_McShane,entite,Ian McShane,0.0
+E::Letty_Aronson,entite,Letty Aronson,0.0
+E::Woody_Allen,entite,Woody Allen,0.0
+F::tt0449059,film,Little Miss Sunshine,8.002266223144657
+E::Abigail_Breslin,entite,Abigail Breslin,0.0
+E::Fox_Searchlight,entite,Fox Searchlight,0.0
+E::Greg_Kinnear,entite,Greg Kinnear,0.0
+E::Paul_Dano,entite,Paul Dano,0.0
+E::Steve_Carell,entite,Steve Carell,0.0
+E::Toni_Collette,entite,Toni Collette,0.0
+F::tt0463034,film,"You, Me and Dupree",8.115382049302774
+E::Kate_Hudson,entite,Kate Hudson,0.0
+E::Mary_Parent,entite,Mary Parent,0.0
+E::Scott_Stuber,entite,Scott Stuber,0.0
+F::tt0452637,film,Lady in the Water,7.626188070663852
+E::Bryce_Dallas_Howard,entite,Bryce Dallas Howard,0.0
+E::Paul_Giamatti,entite,Paul Giamatti,0.0
+F::tt0457495,film,Stormbreaker,7.379085504115474
+E::Alex_Pettyfer,entite,Alex Pettyfer,0.0
+E::Andy_Serkis,entite,Andy Serkis,0.0
+F::tt0417148,film,Snakes on a Plane,7.792545864688878
+F::tt0427969,film,Hollywoodland,7.225406289176035
+E::Ben_Affleck,entite,Ben Affleck,0.0
+E::Diane_Lane,entite,Diane Lane,0.0
+F::tt0443543,film,The Illusionist,7.939094819449709
+E::Edward_Norton,entite,Edward Norton,0.0
+F::tt0469641,film,World Trade Center,8.212043421348511
+E::Maggie_Gyllenhaal,entite,Maggie Gyllenhaal,0.0
+E::Maria_Bello,entite,Maria Bello,0.0
+E::Michael_Pe%C3%B1a,entite,Michael Peña,0.0
+E::Michael_Shamberg,entite,Michael Shamberg,0.0
+E::Michael_Shannon_(actor),entite,Michael Shannon (actor),0.0
+E::Seamus_McGarvey,entite,Seamus McGarvey,0.0
+E::Stacey_Sher,entite,Stacey Sher,0.0
+F::tt0479884,film,Crank,7.632771419461836
+E::Jason_Statham,entite,Jason Statham,0.0
+E::Lions_Gate_Entertainment,entite,Lions Gate Entertainment,0.0
+E::Tom_Rosenberg,entite,Tom Rosenberg,0.0
+F::tt0468489,film,Half Nelson,6.691234043327362
+E::Anthony_Mackie,entite,Anthony Mackie,0.0
+E::Ryan_Gosling,entite,Ryan Gosling,0.0
+F::tt0430304,film,Little Man,8.00687285190798
+E::Kerry_Washington,entite,Kerry Washington,0.0
+E::Tracy_Morgan,entite,Tracy Morgan,0.0
+F::tt0454919,film,Pulse,7.475782797831195
+E::Dimension_Films,entite,Dimension Films,0.0
+E::Kristen_Bell,entite,Kristen Bell,0.0
+F::tt0415306,film,Talladega Nights: The Ballad of Ricky Bobby,8.212097477615655
+E::Adam_McKay,entite,Adam McKay,0.0
+E::John_C._Reilly,entite,John C. Reilly,0.0
+E::Judd_Apatow,entite,Judd Apatow,0.0
+E::Michael_Clarke_Duncan,entite,Michael Clarke Duncan,0.0
+E::Sacha_Baron_Cohen,entite,Sacha Baron Cohen,0.0
+F::tt0462590,film,Step Up,8.057646506975003
+E::Aaron_Zigman,entite,Aaron Zigman,0.0
+E::Adam_Shankman,entite,Adam Shankman,0.0
+E::Anne_Fletcher,entite,Anne Fletcher,0.0
+E::Jennifer_Gibgot,entite,Jennifer Gibgot,0.0
+E::Melissa_Rosenberg,entite,Melissa Rosenberg,0.0
+F::tt0384793,film,Accepted,7.585517229237315
+F::tt0414853,film,Barnyard,7.862006083986332
+E::Danny_Glover,entite,Danny Glover,0.0
+E::Sam_Elliott,entite,Sam Elliott,0.0
+E::Eric_Christian_Olsen,entite,Eric Christian Olsen,0.0
+F::tt0433412,film,Material Girls,7.058791755925887
+E::Anjelica_Huston,entite,Anjelica Huston,0.0
+F::tt0445990,film,Invincible,7.761980070837172
+E::Mark_Wahlberg,entite,Mark Wahlberg,0.0
+F::tt0489037,film,Who Killed the Electric Car?,6.2250181034292424
+E::Martin_Sheen,entite,Martin Sheen,0.0
+E::Mel_Gibson,entite,Mel Gibson,0.0
+F::tt0383060,film,Zoom,7.097124952950832
+E::Kate_Mara,entite,Kate Mara,0.0
+F::tt0449999,film,Kabhi Alvida Naa Kehna,7.230448921378274
+E::Abhishek_Bachchan,entite,Abhishek Bachchan,0.0
+E::Dharma_Productions,entite,Dharma Productions,0.0
+E::Karan_Johar,entite,Karan Johar,0.0
+E::Shahrukh_Khan,entite,Shahrukh Khan,0.0
+E::Shankar-Ehsaan-Loy,entite,Shankar-Ehsaan-Loy,0.0
+F::tt0449467,film,Babel,8.131394665882565
+E::Brad_Pitt,entite,Brad Pitt,0.0
+E::Cate_Blanchett,entite,Cate Blanchett,0.0
+E::Gustavo_Santaolalla,entite,Gustavo Santaolalla,0.0
+E::Steve_Golin,entite,Steve Golin,0.0
+F::tt0436697,film,The Queen,8.091259296120565
+E::Helen_Mirren,entite,Helen Mirren,0.0
+E::Icon_Productions,entite,Icon Productions,0.0
+E::Path%C3%A9,entite,Pathé,0.0
+F::tt0420223,film,Stranger Than Fiction,7.729595823661544
+E::Dustin_Hoffman,entite,Dustin Hoffman,0.0
+E::Emma_Thompson,entite,Emma Thompson,0.0
+E::Joseph_Drake,entite,Joseph Drake,0.0
+E::Nathan_Kahane,entite,Nathan Kahane,0.0
+F::tt0414993,film,The Fountain,7.18483021256356
+E::Clint_Mansell,entite,Clint Mansell,0.0
+E::Ellen_Burstyn,entite,Ellen Burstyn,0.0
+E::Matthew_Libatique,entite,Matthew Libatique,0.0
+E::Rachel_Weisz,entite,Rachel Weisz,0.0
+F::tt0455590,film,The Last King of Scotland,7.681494230685814
+E::Forest_Whitaker,entite,Forest Whitaker,0.0
+E::James_McAvoy,entite,James McAvoy,0.0
+E::Peter_Morgan,entite,Peter Morgan,0.0
+F::tt0405676,film,All the King's Men,6.975473030060871
+E::Anthony_Hopkins,entite,Anthony Hopkins,0.0
+E::James_Gandolfini,entite,James Gandolfini,0.0
+E::James_Horner,entite,James Horner,0.0
+E::Jude_Law,entite,Jude Law,0.0
+E::Kate_Winslet,entite,Kate Winslet,0.0
+E::Mark_Ruffalo,entite,Mark Ruffalo,0.0
+E::Mike_Medavoy,entite,Mike Medavoy,0.0
+E::Sean_Penn,entite,Sean Penn,0.0
+F::tt0460829,film,INLAND EMPIRE,5.928935823839758
+E::Justin_Theroux,entite,Justin Theroux,0.0
+E::Laura_Dern,entite,Laura Dern,0.0
+E::StudioCanal,entite,StudioCanal,0.0
+F::tt0406816,film,The Guardian,7.740455318576404
+E::Ashton_Kutcher,entite,Ashton Kutcher,0.0
+F::tt0400717,film,Open Season,8.295146954925821
+E::Ramin_Djawadi,entite,Ramin Djawadi,0.0
+F::tt0436331,film,Friends with Money,7.126080633742501
+E::Catherine_Keener,entite,Catherine Keener,0.0
+E::Frances_McDormand,entite,Frances McDormand,0.0
+F::tt0398913,film,DOA: Dead or Alive,5.681525245464978
+E::Jeremy_Bolt,entite,Jeremy Bolt,0.0
+E::Carice_van_Houten,entite,Carice van Houten,0.0
+F::tt0454824,film,Flyboys,7.250420002308894
+E::MGM,entite,MGM,0.0
+F::tt0387877,film,The Black Dahlia,7.691180563648585
+E::Aaron_Eckhart,entite,Aaron Eckhart,0.0
+E::Hilary_Swank,entite,Hilary Swank,0.0
+E::Mark_Isham,entite,Mark Isham,0.0
+F::tt0206634,film,Children of Men,7.844848255073099
+E::Emmanuel_Lubezki,entite,Emmanuel Lubezki,0.0
+F::tt0450345,film,The Wicker Man,7.588328559273391
+E::Avi_Lerner,entite,Avi Lerner,0.0
+F::tt0401445,film,A Good Year,7.623911652845202
+E::Abbie_Cornish,entite,Abbie Cornish,0.0
+E::Freddie_Highmore,entite,Freddie Highmore,0.0
+E::Marion_Cotillard,entite,Marion Cotillard,0.0
+E::Russell_Crowe,entite,Russell Crowe,0.0
+F::tt0421206,film,Gridiron Gang,7.617847657572668
+E::Ryan_Kavanaugh,entite,Ryan Kavanaugh,0.0
+F::tt0462519,film,School for Scoundrels,7.250604635805386
+E::Ben_Stiller,entite,Ben Stiller,0.0
+E::Billy_Bob_Thornton,entite,Billy Bob Thornton,0.0
+E::Bob_Weinstein,entite,Bob Weinstein,0.0
+E::Harvey_Weinstein,entite,Harvey Weinstein,0.0
+E::Todd_Phillips,entite,Todd Phillips,0.0
+F::tt0462504,film,Rescue Dawn,6.85595159935928
+E::Werner_Herzog,entite,Werner Herzog,0.0
+F::tt0475944,film,The Covenant,7.575158633021182
+E::Jessica_Lucas,entite,Jessica Lucas,0.0
+E::Tomandandy,entite,Tomandandy,0.0
+F::tt0457572,film,Fido,5.629637900502789
+E::Billy_Connolly,entite,Billy Connolly,0.0
+F::tt0493430,film,Jackass Number Two,7.862004365399126
+E::MTV_Films,entite,MTV Films,0.0
+E::Spike_Jonze,entite,Spike Jonze,0.0
+F::tt0479537,film,Seraphim Falls,6.077842643947465
+E::John_Toll,entite,John Toll,0.0
+E::Pierce_Brosnan,entite,Pierce Brosnan,0.0
+F::tt0395119,film,Alatriste,7.367764934417454
+E::Viggo_Mortensen,entite,Viggo Mortensen,0.0
+F::tt0473024,film,Crossover,6.845098040014257
+F::tt0430779,film,Everyone's Hero,7.220818807286544
+E::Ed_Helms,entite,Ed Helms,0.0
+E::Kal_Penn,entite,Kal Penn,0.0
+F::tt0489270,film,Saw III,8.214517514706499
+E::Charlie_Clouser,entite,Charlie Clouser,0.0
+E::James_Wan,entite,James Wan,0.0
+E::Shawnee_Smith,entite,Shawnee Smith,0.0
+E::Tobin_Bell,entite,Tobin Bell,0.0
+F::tt0437232,film,Catch a Fire,6.632656171735469
+F::tt0482571,film,The Prestige,8.0401128343846
+E::Christopher_Nolan,entite,Christopher Nolan,0.0
+E::Jonathan_Nolan,entite,Jonathan Nolan,0.0
+E::Lee_Smith_(editor),entite,Lee Smith (editor),0.0
+E::Wally_Pfister,entite,Wally Pfister,0.0
+F::tt0407887,film,The Departed,8.462169340075276
+E::Alec_Baldwin,entite,Alec Baldwin,0.0
+E::Graham_King,entite,Graham King,0.0
+E::Howard_Shore,entite,Howard Shore,0.0
+E::Leonardo_DiCaprio,entite,Leonardo DiCaprio,0.0
+E::Martin_Scorsese,entite,Martin Scorsese,0.0
+E::Matt_Damon,entite,Matt Damon,0.0
+E::Ray_Winstone,entite,Ray Winstone,0.0
+E::Vera_Farmiga,entite,Vera Farmiga,0.0
+F::tt0404203,film,Little Children,7.1708967879871235
+E::Jackie_Earle_Haley,entite,Jackie Earle Haley,0.0
+E::Jennifer_Connelly,entite,Jennifer Connelly,0.0
+E::Patrick_Wilson_(actor),entite,Patrick Wilson (actor),0.0
+E::Thomas_Newman,entite,Thomas Newman,0.0
+F::tt0477347,film,Night at the Museum,8.759275549496499
+E::Alan_Silvestri,entite,Alan Silvestri,0.0
+E::Bob_Ducsay,entite,Bob Ducsay,0.0
+E::Carla_Gugino,entite,Carla Gugino,0.0
+E::Chris_Columbus_(filmmaker),entite,Chris Columbus (filmmaker),0.0
+E::Guillermo_Navarro,entite,Guillermo Navarro,0.0
+E::Shawn_Levy,entite,Shawn Levy,0.0
+F::tt0433386,film,The Grudge 2,7.5926634164869276
+E::Christopher_Young,entite,Christopher Young,0.0
+E::Sam_Raimi,entite,Sam Raimi,0.0
+E::Teresa_Palmer,entite,Teresa Palmer,0.0
+F::tt0418689,film,Flags of Our Fathers,7.81888705555185
+E::Clint_Eastwood,entite,Clint Eastwood,0.0
+E::Paul_Haggis,entite,Paul Haggis,0.0
+E::Ryan_Phillippe,entite,Ryan Phillippe,0.0
+F::tt0469263,film,The Astronaut Farmer,7.046529851879722
+E::Warner_Bros._Pictures,entite,Warner Bros. Pictures,0.0
+F::tt0439289,film,Running with Scissors,6.829618795494007
+E::Annette_Bening,entite,Annette Bening,0.0
+E::Gwyneth_Paltrow,entite,Gwyneth Paltrow,0.0
+F::tt0419946,film,The Marine,7.3456796484448965
+F::tt0424993,film,Employee of the Month,7.583979450435844
+E::Dane_Cook,entite,Dane Cook,0.0
+E::Dax_Shepard,entite,Dax Shepard,0.0
+E::John_Swihart,entite,John Swihart,0.0
+F::tt0483726,film,Man of the Year,7.615293887218886
+E::Jeff_Goldblum,entite,Jeff Goldblum,0.0
+E::Laura_Linney,entite,Laura Linney,0.0
+F::tt0424095,film,Flushed Away,7.809285692752461
+E::A._R._Rahman,entite,A. R. Rahman,0.0
+F::tt0443453,film,Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan,8.417592488325417
+F::tt0365830,film,Tenacious D in The Pick of Destiny,7.1272860946696674
+E::Bob_Odenkirk,entite,Bob Odenkirk,0.0
+F::tt0453467,film,Déjà Vu,8.256615653132734
+E::Chris_Lebenzon,entite,Chris Lebenzon,0.0
+E::Harry_Gregson-Williams,entite,Harry Gregson-Williams,0.0
+E::Paula_Patton,entite,Paula Patton,0.0
+E::Val_Kilmer,entite,Val Kilmer,0.0
+F::tt0454987,film,Let's Go to Prison,6.665585212002124
+E::David_Koechner,entite,David Koechner,0.0
+E::Marc_Abraham,entite,Marc Abraham,0.0
+F::tt0366548,film,Happy Feet,8.584710622927833
+E::Village_Roadshow_Pictures,entite,Village Roadshow Pictures,0.0
+F::tt0790604,film,Deck the Halls,7.674227784446737
+E::Danny_DeVito,entite,Danny DeVito,0.0
+E::Kristin_Davis,entite,Kristin Davis,0.0
+E::Matthew_Broderick,entite,Matthew Broderick,0.0
+F::tt0433442,film,The Return,7.078892126854832
+E::Adam_Scott_(actor),entite,Adam Scott (actor),0.0
+E::Sam_Shepard,entite,Sam Shepard,0.0
+F::tt0455957,film,Goya's Ghosts,6.975343653868051
+E::Javier_Bardem,entite,Javier Bardem,0.0
+F::tt0452681,film,The Santa Clause 3: The Escape Clause,7.926857335977959
+E::Martin_Short,entite,Martin Short,0.0
+F::tt0441048,film,Dhoom 2,7.666484536720139
+E::Aishwarya_Rai,entite,Aishwarya Rai,0.0
+E::Pritam,entite,Pritam,0.0
+F::tt0470765,film,For Your Consideration,6.74366848054718
+E::Catherine_O%27Hara,entite,Catherine O'Hara,0.0
+E::Jane_Lynch,entite,Jane Lynch,0.0
+F::tt0452624,film,The Good German,6.7719479940352825
+E::Tobey_Maguire,entite,Tobey Maguire,0.0
+F::tt0443489,film,Dreamgirls,8.190157048657028
+E::Eddie_Murphy,entite,Eddie Murphy,0.0
+E::Stephen_Trask,entite,Stephen Trask,0.0
+E::United_International_Pictures,entite,United International Pictures,0.0
+F::tt0479143,film,Rocky Balboa,8.192347552120145
+E::Sylvester_Stallone,entite,Sylvester Stallone,0.0
+F::tt0343737,film,The Good Shepherd,7.777488916985701
+E::Angelina_Jolie,entite,Angelina Jolie,0.0
+E::Billy_Crudup,entite,Billy Crudup,0.0
+E::John_Turturro,entite,John Turturro,0.0
+E::Marcelo_Zarvos,entite,Marcelo Zarvos,0.0
+E::Michael_Gambon,entite,Michael Gambon,0.0
+E::Robert_De_Niro,entite,Robert De Niro,0.0
+E::William_Hurt,entite,William Hurt,0.0
+F::tt0498380,film,Letters from Iwo Jima,7.836787461980468
+F::tt0416449,film,300,8.625940199906138
+E::Dominic_West,entite,Dominic West,0.0
+E::Gerard_Butler,entite,Gerard Butler,0.0
+E::Lena_Headey,entite,Lena Headey,0.0
+E::Tyler_Bates,entite,Tyler Bates,0.0
+E::Zack_Snyder,entite,Zack Snyder,0.0
+F::tt0450259,film,Blood Diamond,8.232685938794042
+E::Djimon_Hounsou,entite,Djimon Hounsou,0.0
+F::tt0454921,film,The Pursuit of Happyness,8.487247706313644
+E::Hughes_Winborne,entite,Hughes Winborne,0.0
+E::Jaden_Smith,entite,Jaden Smith,0.0
+E::Phedon_Papamichael,entite,Phedon Papamichael,0.0
+E::Steve_Tisch,entite,Steve Tisch,0.0
+E::Thandie_Newton,entite,Thandie Newton,0.0
+E::Will_Smith,entite,Will Smith,0.0
+F::tt0472043,film,Apocalypto,8.07981517881606
+E::Dean_Semler,entite,Dean Semler,0.0
+F::tt0457939,film,The Holiday,8.288179222931129
+E::Cameron_Diaz,entite,Cameron Diaz,0.0
+F::tt0449010,film,Eragon,8.396701556257048
+E::Garrett_Hedlund,entite,Garrett Hedlund,0.0
+E::John_Malkovich,entite,John Malkovich,0.0
+E::Patrick_Doyle,entite,Patrick Doyle,0.0
+F::tt0475394,film,Smokin' Aces,7.7566657320517205
+E::Andy_Garcia,entite,Andy Garcia,0.0
+E::Jason_Bateman,entite,Jason Bateman,0.0
+E::Joe_Carnahan,entite,Joe Carnahan,0.0
+E::Peter_Berg,entite,Peter Berg,0.0
+E::Ray_Liotta,entite,Ray Liotta,0.0
+E::Taraji_P._Henson,entite,Taraji P. Henson,0.0
+F::tt0462200,film,Black Snake Moan,7.037579709130496
+E::Christina_Ricci,entite,Christina Ricci,0.0
+E::Justin_Timberlake,entite,Justin Timberlake,0.0
+E::Paramount_Vantage,entite,Paramount Vantage,0.0
+F::tt0454082,film,Black Christmas,7.332657592037549
+F::tt0413895,film,Charlotte's Web,8.15836249209525
+E::Jennifer_Garner,entite,Jennifer Garner,0.0
+E::Julia_Roberts,entite,Julia Roberts,0.0
+E::Kathy_Bates,entite,Kathy Bates,0.0
+E::Oprah_Winfrey,entite,Oprah Winfrey,0.0
+E::Robert_Redford,entite,Robert Redford,0.0
+E::Steve_Buscemi,entite,Steve Buscemi,0.0
+F::tt0344854,film,Arthur and the Invisibles,8.033199456858046
+E::Luc_Besson,entite,Luc Besson,0.0
+F::tt0480271,film,Van Wilder 2: The Rise of Taj,6.7843681971824585
+F::tt0758794,film,We Are Marshall,7.638941925213011
+E::Matthew_McConaughey,entite,Matthew McConaughey,0.0
+F::tt0482546,film,Miss Potter,7.54503780752334
+E::Momentum_Pictures,entite,Momentum Pictures,0.0
+E::Ren%C3%A9e_Zellweger,entite,Renée Zellweger,0.0
+F::tt0446013,film,Pathfinder,7.488872947777771
+F::tt0463998,film,Freedom Writers,7.61458913718529
+E::Patrick_Dempsey,entite,Patrick Dempsey,0.0
+E::Richard_LaGravenese,entite,Richard LaGravenese,0.0
+E::Scott_Glenn,entite,Scott Glenn,0.0
+F::tt0829459,film,A Mighty Heart,7.277124711528924
+F::tt0455960,film,The Hitcher,7.404832776217483
+E::Neal_McDonough,entite,Neal McDonough,0.0
+E::Rogue_Pictures,entite,Rogue Pictures,0.0
+F::tt0799949,film,Epic Movie,7.938847643781752
+E::Regency_Enterprises,entite,Regency Enterprises,0.0
+F::tt0484111,film,The Good Night,4.309204179670408
+E::Martin_Freeman,entite,Martin Freeman,0.0
+F::tt0462229,film,Code Name: The Cleaner,7.0144145562936915
+E::Cedric_the_Entertainer,entite,Cedric the Entertainer,0.0
+F::tt0499375,film,Guru,7.491361693834273
+F::tt0367959,film,Hannibal Rising,7.9147126738764415
+E::Ilan_Eshkeri,entite,Ilan Eshkeri,0.0
+E::Pietro_Scalia,entite,Pietro Scalia,0.0
+F::tt0259324,film,Ghost Rider,8.359339065650202
+E::Avi_Arad,entite,Avi Arad,0.0
+E::Eva_Mendes,entite,Eva Mendes,0.0
+F::tt0490084,film,Because I Said So,7.841894124434145
+E::Diane_Keaton,entite,Diane Keaton,0.0
+F::tt0398808,film,Bridge to Terabithia,8.138577600092443
+E::AnnaSophia_Robb,entite,AnnaSophia Robb,0.0
+E::Walden_Media,entite,Walden Media,0.0
+E::Zooey_Deschanel,entite,Zooey Deschanel,0.0
+F::tt0768212,film,The Last Mimzy,7.4361220950876925
+E::Edward_Shearmur,entite,Edward Shearmur,0.0
+F::tt0481369,film,The Number 23,7.88967595908215
+E::Danny_Huston,entite,Danny Huston,0.0
+E::Jim_Carrey,entite,Jim Carrey,0.0
+E::Logan_Lerman,entite,Logan Lerman,0.0
+E::Rhona_Mitra,entite,Rhona Mitra,0.0
+F::tt0401997,film,Breach,7.521546860622225
+F::tt0425112,film,Hot Fuzz,7.906193706066648
+E::Edgar_Wright,entite,Edgar Wright,0.0
+E::Nick_Frost,entite,Nick Frost,0.0
+E::Nira_Park,entite,Nira Park,0.0
+E::Paddy_Considine,entite,Paddy Considine,0.0
+E::Working_Title_Films,entite,Working Title Films,0.0
+F::tt0477051,film,Norbit,7.9807921476499475
+E::Brian_Robbins,entite,Brian Robbins,0.0
+F::tt0477071,film,Premonition,7.925037770094165
+F::tt0425430,film,The Messengers,6.045189931270369
+E::Kristen_Stewart,entite,Kristen Stewart,0.0
+F::tt0499554,film,Reno 911!: Miami,7.308397087255528
+E::Wendi_McLendon-Covey,entite,Wendi McLendon-Covey,0.0
+F::tt0758766,film,Music and Lyrics,8.164044641278576
+E::Brad_Garrett,entite,Brad Garrett,0.0
+F::tt0778661,film,Daddy's Little Girls,7.499814095179679
+E::Idris_Elba,entite,Idris Elba,0.0
+E::Tyler_Perry,entite,Tyler Perry,0.0
+E::Ellen_Page,entite,Ellen Page,0.0
+F::tt0396555,film,Meet the Robinsons,8.228741546228816
+F::tt0453451,film,Mr. Bean's Holiday,8.361229705469645
+E::Willem_Dafoe,entite,Willem Dafoe,0.0
+F::tt0453556,film,TMNT,7.980498753103465
+E::Chris_Evans_(actor),entite,Chris Evans (actor),0.0
+F::tt0443706,film,Zodiac,7.928323706263667
+E::David_Fincher,entite,David Fincher,0.0
+E::Dermot_Mulroney,entite,Dermot Mulroney,0.0
+E::Elias_Koteas,entite,Elias Koteas,0.0
+E::Harris_Savides,entite,Harris Savides,0.0
+F::tt0490204,film,Reign Over Me,7.346789162598121
+E::Don_Cheadle,entite,Don Cheadle,0.0
+E::Donald_Sutherland,entite,Donald Sutherland,0.0
+E::Jada_Pinkett_Smith,entite,Jada Pinkett Smith,0.0
+E::Liv_Tyler,entite,Liv Tyler,0.0
+F::tt0416508,film,Becoming Jane,7.571844710957305
+E::Maggie_Smith,entite,Maggie Smith,0.0
+F::tt0822854,film,Shooter,7.980898305163469
+F::tt0427470,film,The Lookout,6.729734022862598
+E::Joseph_Gordon-Levitt,entite,Joseph Gordon-Levitt,0.0
+E::Matthew_Goode,entite,Matthew Goode,0.0
+F::tt0486946,film,Wild Hogs,8.404192791213754
+F::tt0374563,film,Captivity,6.419427007615557
+E::Laz_Alonso,entite,Laz Alonso,0.0
+E::Lionsgate,entite,Lionsgate,0.0
+F::tt0770772,film,I Think I Love My Wife,7.120450370010646
+E::Chris_Rock,entite,Chris Rock,0.0
+F::tt0448134,film,Sunshine,7.505391528154431
+E::Cliff_Curtis,entite,Cliff Curtis,0.0
+E::Danny_Boyle,entite,Danny Boyle,0.0
+E::Michelle_Yeoh,entite,Michelle Yeoh,0.0
+E::Rose_Byrne,entite,Rose Byrne,0.0
+F::tt0463854,film,28 Weeks Later,7.807794985763493
+E::Jeremy_Renner,entite,Jeremy Renner,0.0
+F::tt0444682,film,The Reaping,7.797759455621823
+E::Robert_Zemeckis,entite,Robert Zemeckis,0.0
+F::tt0435705,film,Next,7.881195380698878
+E::David_Tattersall,entite,David Tattersall,0.0
+F::tt0488120,film,Fracture,7.960728590101371
+E::Mychael_Danna,entite,Mychael Danna,0.0
+F::tt0457433,film,Perfect Stranger,7.863861592378149
+F::tt0486822,film,Disturbia,8.070998291180137
+E::Shia_LaBeouf,entite,Shia LaBeouf,0.0
+F::tt0435670,film,The Invisible,7.4282986444630374
+E::David_S._Goyer,entite,David S. Goyer,0.0
+E::Marcia_Gay_Harden,entite,Marcia Gay Harden,0.0
+F::tt0452702,film,Vacancy,7.547782640724415
+F::tt0419843,film,In the Land of Women,7.243038048686294
+E::Adam_Brody,entite,Adam Brody,0.0
+E::Castle_Rock_Entertainment,entite,Castle Rock Entertainment,0.0
+F::tt0443473,film,The Condemned,6.9366573777087375
+F::tt0483756,film,Nobel Son,5.523632026841542
+F::tt0449088,film,Pirates of the Caribbean: At World's End,8.982723387668546
+F::tt0413300,film,Spider-Man 3,8.949815127003712
+E::Bill_Pope,entite,Bill Pope,0.0
+E::Stan_Lee,entite,Stan Lee,0.0
+E::Topher_Grace,entite,Topher Grace,0.0
+F::tt0413267,film,Shrek the Third,8.902524039407462
+E::Julie_Andrews,entite,Julie Andrews,0.0
+F::tt0775539,film,Stomp the Yard,7.878010929135414
+E::Columbus_Short,entite,Columbus Short,0.0
+F::tt0338216,film,Lucky You,6.760566998008674
+E::Denise_Di_Novi,entite,Denise Di Novi,0.0
+E::Peter_Deming,entite,Peter Deming,0.0
+E::Robert_Duvall,entite,Robert Duvall,0.0
+F::tt0765120,film,My Blueberry Nights,7.338192210757986
+E::Darius_Khondji,entite,Darius Khondji,0.0
+F::tt0498399,film,We Own the Night,7.739784978024601
+F::tt0386032,film,Sicko,7.389848241542519
+F::tt0473308,film,Waitress,7.345950380810635
+F::tt0466839,film,I Could Never Be Your Woman,6.981206586250955
+E::Freestyle_Releasing,entite,Freestyle Releasing,0.0
+E::Michelle_Pfeiffer,entite,Michelle Pfeiffer,0.0
+E::Paul_Rudd,entite,Paul Rudd,0.0
+F::tt0496806,film,Ocean's Thirteen,8.493196732061818
+E::Casey_Affleck,entite,Casey Affleck,0.0
+E::Stephen_Mirrione,entite,Stephen Mirrione,0.0
+F::tt0373889,film,Harry Potter and the Order of the Phoenix,8.972301325014419
+E::Gary_Oldman,entite,Gary Oldman,0.0
+E::Mark_Day_(editor),entite,Mark Day (editor),0.0
+F::tt0337978,film,Live Free or Die Hard,8.583800998222564
+E::Mark_Bomback,entite,Mark Bomback,0.0
+E::Timothy_Olyphant,entite,Timothy Olyphant,0.0
+F::tt0498353,film,Hostel: Part II,7.551688074912302
+E::Eli_Roth,entite,Eli Roth,0.0
+F::tt0418279,film,Transformers,8.85108078997
+E::Don_Murphy,entite,Don Murphy,0.0
+E::DreamWorks_Pictures,entite,DreamWorks Pictures,0.0
+E::Josh_Duhamel,entite,Josh Duhamel,0.0
+E::Megan_Fox,entite,Megan Fox,0.0
+F::tt0486576,film,Fantastic 4: Rise of the Silver Surfer,8.460969612629953
+E::Ioan_Gruffudd,entite,Ioan Gruffudd,0.0
+F::tt0382932,film,Ratatouille,8.794991632379205
+E::Michael_Giacchino,entite,Michael Giacchino,0.0
+F::tt0413099,film,Evan Almighty,8.238046103128795
+E::John_Goodman,entite,John Goodman,0.0
+E::Morgan_Freeman,entite,Morgan Freeman,0.0
+F::tt0780571,film,Mr. Brooks,7.619482173694787
+F::tt0478311,film,Knocked Up,8.340595829639422
+E::Jason_Segel,entite,Jason Segel,0.0
+E::Jay_Baruchel,entite,Jay Baruchel,0.0
+E::Jonah_Hill,entite,Jonah Hill,0.0
+E::Leslie_Mann,entite,Leslie Mann,0.0
+E::Seth_Rogen,entite,Seth Rogen,0.0
+F::tt0423294,film,Surf's Up,8.173315992326478
+E::Jeff_Bridges,entite,Jeff Bridges,0.0
+F::tt0441007,film,Gracie,6.470563216984796
+E::Picturehouse_(company),entite,Picturehouse (company),0.0
+F::tt0462538,film,The Simpsons Movie,8.721867350803182
+E::Hank_Azaria,entite,Hank Azaria,0.0
+F::tt0762114,film,License to Wed,7.840778504161973
+E::John_Krasinski,entite,John Krasinski,0.0
+F::tt0427327,film,Hairspray,7.956408609607725
+E::Allison_Janney,entite,Allison Janney,0.0
+E::Bojan_Bazelli,entite,Bojan Bazelli,0.0
+E::John_Travolta,entite,John Travolta,0.0
+E::Zac_Efron,entite,Zac Efron,0.0
+F::tt0450385,film,1408,7.976256405290501
+E::John_Cusack,entite,John Cusack,0.0
+F::tt0762107,film,I Now Pronounce You Chuck & Larry,8.269681525159626
+E::Dan_Aykroyd,entite,Dan Aykroyd,0.0
+E::Dennis_Dugan,entite,Dennis Dugan,0.0
+F::tt0481141,film,No Reservations,7.966615911159479
+E::Stuart_Dryburgh,entite,Stuart Dryburgh,0.0
+F::tt0465602,film,Shoot 'Em Up,7.428469153062048
+E::Paul_Haslinger,entite,Paul Haslinger,0.0
+F::tt0897361,film,I Know Who Killed Me,6.983193084501932
+F::tt0796368,film,Talk to Me,6.679280320445331
+E::Mike_Epps,entite,Mike Epps,0.0
+F::tt0473188,film,The Death and Life of Bobby Z,5.616427197909229
+E::Jason_Flemyng,entite,Jason Flemyng,0.0
+E::Olivia_Wilde,entite,Olivia Wilde,0.0
+E::Magnolia_Pictures,entite,Magnolia Pictures,0.0
+E::Toho,entite,Toho,0.0
+F::tt0373883,film,Halloween,7.904466189756175
+E::Malcolm_McDowell,entite,Malcolm McDowell,0.0
+F::tt0486655,film,Stardust,8.132131643461706
+E::Jane_Goldman,entite,Jane Goldman,0.0
+E::Matthew_Vaughn,entite,Matthew Vaughn,0.0
+F::tt0440963,film,The Bourne Ultimatum,8.646231285906977
+E::Tony_Gilroy,entite,Tony Gilroy,0.0
+F::tt0783233,film,Atonement,8.111484515172787
+F::tt0431197,film,The Kingdom,7.93781145809031
+E::Chris_Cooper_(actor),entite,Chris Cooper (actor),0.0
+F::tt0427392,film,The Invasion,7.178156881300631
+F::tt0293564,film,Rush Hour 3,8.411657129425262
+E::Jackie_Chan,entite,Jackie Chan,0.0
+F::tt0478134,film,In the Valley of Elah,7.470436806601197
+E::Jason_Patric,entite,Jason Patric,0.0
+E::Susan_Sarandon,entite,Susan Sarandon,0.0
+E::Tommy_Lee_Jones,entite,Tommy Lee Jones,0.0
+F::tt0829482,film,Superbad,8.084444811574896
+E::Bill_Hader,entite,Bill Hader,0.0
+E::Emma_Stone,entite,Emma Stone,0.0
+E::Evan_Goldberg,entite,Evan Goldberg,0.0
+E::Michael_Cera,entite,Michael Cera,0.0
+F::tt0424823,film,Balls of Fury,7.613821374683726
+E::Dan_Fogler,entite,Dan Fogler,0.0
+E::George_Lopez,entite,George Lopez,0.0
+F::tt0787475,film,Hot Rod,7.156379549544105
+E::Andy_Samberg,entite,Andy Samberg,0.0
+E::Isla_Fisher,entite,Isla Fisher,0.0
+E::John_Goldwyn,entite,John Goldwyn,0.0
+F::tt0499556,film,War,7.606946901790502
+E::Jet_Li,entite,Jet Li,0.0
+F::tt0804461,film,Death Sentence,7.229795941594141
+E::Ashok_Amritraj,entite,Ashok Amritraj,0.0
+E::Kevin_Bacon,entite,Kevin Bacon,0.0
+F::tt0489237,film,The Nanny Diaries,7.678865120782004
+E::Terry_Stacey,entite,Terry Stacey,0.0
+F::tt0810900,film,High School Musical 2,6.845098040014257
+E::Vanessa_Hudgens,entite,Vanessa Hudgens,0.0
+F::tt0462244,film,Daddy Day Camp,7.260009293752743
+F::tt0871510,film,Chak De! India,7.285557309007774
+F::tt0765443,film,Eastern Promises,7.741248977092041
+E::Peter_Suschitzky,entite,Peter Suschitzky,0.0
+F::tt0469623,film,Things We Lost in the Fire,6.454714094827264
+E::Allan_Loeb,entite,Allan Loeb,0.0
+E::Benicio_del_Toro,entite,Benicio del Toro,0.0
+F::tt0476964,film,The Brave One,7.843647676895984
+E::Mary_Steenburgen,entite,Mary Steenburgen,0.0
+E::Susan_Downey,entite,Susan Downey,0.0
+E::Terrence_Howard,entite,Terrence Howard,0.0
+F::tt0443680,film,The Assassination of Jesse James by the Coward Robert Ford,7.167665605599909
+E::Mary-Louise_Parker,entite,Mary-Louise Parker,0.0
+E::Roger_Deakins,entite,Roger Deakins,0.0
+F::tt0414055,film,Elizabeth: The Golden Age,7.870623706839256
+F::tt0838221,film,The Darjeeling Limited,7.386982947497329
+E::Wes_Anderson,entite,Wes Anderson,0.0
+F::tt0465538,film,Michael Clayton,7.96844481769247
+E::Robert_Elswit,entite,Robert Elswit,0.0
+F::tt0465436,film,December Boys,4.667210053653096
+F::tt0804522,film,Rendition,7.3935518647976215
+F::tt0381849,film,3:10 to Yuma,7.845198660592758
+F::tt0421082,film,Control,6.911663972561831
+E::Samantha_Morton,entite,Samantha Morton,0.0
+F::tt0758758,film,Into the Wild,7.750162225275181
+E::Emile_Hirsch,entite,Emile Hirsch,0.0
+E::Michael_Brook,entite,Michael Brook,0.0
+E::Zach_Galifianakis,entite,Zach Galifianakis,0.0
+F::tt0432021,film,Resident Evil: Extinction,8.171469207883291
+E::Paul_W._S._Anderson,entite,Paul W. S. Anderson,0.0
+F::tt0425413,film,"Run, Fatboy, Run",7.518513939877887
+F::tt0292963,film,Before the Devil Knows You're Dead,7.398031322515291
+E::Carter_Burwell,entite,Carter Burwell,0.0
+E::Ethan_Hawke,entite,Ethan Hawke,0.0
+E::Marisa_Tomei,entite,Marisa Tomei,0.0
+F::tt0452625,film,Good Luck Chuck,7.772263953454618
+F::tt0815244,film,Sydney White,7.13417949905962
+F::tt0850253,film,Battle in Seattle,5.958490777998164
+F::tt0790623,film,Meet Bill,5.539818534154147
+E::Elizabeth_Banks,entite,Elizabeth Banks,0.0
+F::tt0906665,film,Sukiyaki Western Django,6.43540762318968
+F::tt0492956,film,The Game Plan,8.16991103658237
+F::tt0472071,film,Death Defying Acts,6.923261068759133
+E::Guy_Pearce,entite,Guy Pearce,0.0
+E::Haris_Zambarloukos,entite,Haris Zambarloukos,0.0
+F::tt0800027,film,Feast of Love,6.75903353834364
+F::tt0890870,film,Saw IV,8.144115178909157
+F::tt0368794,film,I'm Not There.,6.602181685304943
+E::Charlotte_Gainsbourg,entite,Charlotte Gainsbourg,0.0
+E::Richard_Gere,entite,Richard Gere,0.0
+F::tt0389722,film,30 Days of Night,7.87798130842833
+E::Ben_Foster_(actor),entite,Ben Foster (actor),0.0
+F::tt0891527,film,Lions for Lambs,7.800826132975343
+E::Andrew_Garfield,entite,Andrew Garfield,0.0
+E::Philippe_Rousselot,entite,Philippe Rousselot,0.0
+F::tt0857265,film,Sleuth,5.535085152606298
+E::Kenneth_Branagh,entite,Kenneth Branagh,0.0
+E::Mandate_Pictures,entite,Mandate Pictures,0.0
+F::tt0452623,film,Gone Baby Gone,7.539323287594622
+E::Ed_Harris,entite,Ed Harris,0.0
+E::William_Goldenberg,entite,William Goldenberg,0.0
+F::tt0389790,film,Bee Movie,8.458780692555141
+F::tt0805564,film,Lars and the Real Girl,7.052834824358536
+E::Emily_Mortimer,entite,Emily Mortimer,0.0
+F::tt0484740,film,Love in the Time of Cholera,6.663475523653312
+F::tt0480242,film,Dan in Real Life,7.8349154983464695
+E::Juliette_Binoche,entite,Juliette Binoche,0.0
+F::tt0419887,film,The Kite Runner,7.864962032543077
+F::tt0808279,film,Funny Games,6.899758799785195
+F::tt0408839,film,The Heartbreak Kid,8.106417507882654
+E::Rob_Corddry,entite,Rob Corddry,0.0
+F::tt0465494,film,Hitman,7.9998512416947
+F::tt0457419,film,Mr. Magorium's Wonder Emporium,7.841826436324709
+F::tt0442933,film,Beowulf,8.291670433838199
+E::Brendan_Gleeson,entite,Brendan Gleeson,0.0
+E::Crispin_Glover,entite,Crispin Glover,0.0
+F::tt0461770,film,Enchanted,8.532101366570386
+F::tt0765429,film,American Gangster,8.425640233122094
+E::Imagine_Entertainment,entite,Imagine Entertainment,0.0
+F::tt0426931,film,August Rush,7.8203461520249435
+E::Jonathan_Rhys_Meyers,entite,Jonathan Rhys Meyers,0.0
+F::tt0486583,film,Fred Claus,7.990509115468955
+E::David_Dobkin_(director),entite,David Dobkin (director),0.0
+F::tt0884328,film,The Mist,7.756607128960695
+F::tt0431308,film,P.S. I Love You,8.195443926993004
+F::tt0477348,film,No Country for Old Men,8.234517283512687
+E::Josh_Brolin,entite,Josh Brolin,0.0
+F::tt1024943,film,Om Shanti Om,7.5764270947414065
+E::Deepika_Padukone,entite,Deepika Padukone,0.0
+E::Vishal-Shekhar,entite,Vishal-Shekhar,0.0
+F::tt0804516,film,P2,6.890210807413366
+F::tt0211933,film,Awake,7.157572353057463
+F::tt0986213,film,Aaja Nachle,6.57978359661681
+F::tt0435528,film,Whisper,6.723061179802085
+E::Gold_Circle_Films,entite,Gold Circle Films,0.0
+E::Joel_Edgerton,entite,Joel Edgerton,0.0
+F::tt0758730,film,Aliens vs Predator: Requiem,7.621145796972843
+F::tt0385752,film,The Golden Compass,8.570817047284057
+F::tt0952640,film,Alvin and the Chipmunks,8.557948049240466
+F::tt0480249,film,I Am Legend,8.767414888169313
+E::Andrew_Lesnie,entite,Andrew Lesnie,0.0
+F::tt0472062,film,Charlie Wilson's War,8.075548457698673
+E::Playtone,entite,Playtone,0.0
+E::Stephen_Goldblatt,entite,Stephen Goldblatt,0.0
+F::tt0841046,film,Walk Hard: The Dewey Cox Story,7.262857925598344
+E::Apatow_Productions,entite,Apatow Productions,0.0
+E::Michael_Andrews_(musician),entite,Michael Andrews (musician),0.0
+F::tt0465234,film,National Treasure: Book of Secrets,8.660261187427647
+E::Justin_Bartha,entite,Justin Bartha,0.0
+F::tt0467406,film,Juno,8.364385095071041
+E::Diablo_Cody,entite,Diablo Cody,0.0
+E::Jason_Reitman,entite,Jason Reitman,0.0
+F::tt0469494,film,There Will Be Blood,7.88766630196539
+E::Jonny_Greenwood,entite,Jonny Greenwood,0.0
+F::tt0825232,film,The Bucket List,8.243961498004529
+E::John_Schwartzman,entite,John Schwartzman,0.0
+F::tt0408236,film,Sweeney Todd: The Demon Barber of Fleet Street,8.181843587944773
+E::John_Logan_(writer),entite,John Logan (writer),0.0
+E::Laurie_MacDonald,entite,Laurie MacDonald,0.0
+E::Walter_F._Parkes,entite,Walter F. Parkes,0.0
+F::tt0427309,film,The Great Debaters,7.480382747034384
+F::tt0437954,film,Virgin Territory,6.733257387851763
+F::tt0488798,film,Welcome,7.562292864456475
+E::Akshay_Kumar,entite,Akshay Kumar,0.0
+E::Katrina_Kaif,entite,Katrina Kaif,0.0
+F::tt0841032,film,The Perfect Holiday,6.763427993562937
+E::Christopher_Lennertz,entite,Christopher Lennertz,0.0
+F::tt0760329,film,The Water Horse,8.01313835621046
+F::tt0824747,film,Changeling,8.053156282832415
+E::J._Michael_Straczynski,entite,J. Michael Straczynski,0.0
+E::Joel_Cox,entite,Joel Cox,0.0
+E::Robert_Lorenz,entite,Robert Lorenz,0.0
+F::tt0988595,film,27 Dresses,8.20482329293409
+E::Jonathan_Glickman,entite,Jonathan Glickman,0.0
+E::Malin_%C3%85kerman,entite,Malin Åkerman,0.0
+F::tt1060277,film,Cloverfield,8.232396385350535
+E::Bryan_Burk,entite,Bryan Burk,0.0
+F::tt1073498,film,Meet the Spartans,7.9276107036738335
+E::Peter_Safran,entite,Peter Safran,0.0
+F::tt0462499,film,Rambo,8.054016313254323
+F::tt0880578,film,Untraceable,7.511661613747964
+F::tt1146325,film,Singh Is Kinng,7.3979400086720375
+F::tt0862846,film,Sunshine Cleaning,7.208827561632983
+F::tt0486578,film,First Sunday,7.58888337894076
+E::Ice_Cube,entite,Ice Cube,0.0
+F::tt0460810,film,The Great Buck Howard,5.954574858792972
+F::tt0443274,film,Vantage Point,8.179441166983262
+F::tt0443649,film,"10,000 BC",8.424881636631067
+E::Legendary_Pictures,entite,Legendary Pictures,0.0
+F::tt0416236,film,The Spiderwick Chronicles,8.211760205595041
+E::Caleb_Deschanel,entite,Caleb Deschanel,0.0
+E::Frank_Marshall_(film_producer),entite,Frank Marshall (film producer),0.0
+E::Nick_Nolte,entite,Nick Nolte,0.0
+E::Nickelodeon_Movies,entite,Nickelodeon Movies,0.0
+F::tt0489099,film,Jumper,8.346805004007868
+E::Jamie_Bell,entite,Jamie Bell,0.0
+F::tt0780536,film,In Bruges,7.5382441557034685
+F::tt1023481,film,Step Up 2: The Streets,8.17844943381681
+E::Offspring_Entertainment,entite,Offspring Entertainment,0.0
+F::tt0832266,film,"Definitely, Maybe",7.743885635200106
+F::tt0770752,film,Fool's Gold,8.046226001758543
+F::tt0936501,film,Taken,8.355701580287754
+E::Maggie_Grace,entite,Maggie Grace,0.0
+F::tt0200465,film,The Bank Job,7.811727759512962
+F::tt0406759,film,The Eye,7.75058372259727
+F::tt0839980,film,Semi-Pro,7.524692691341318
+F::tt0809504,film,The Accidental Husband,7.356160984020302
+E::Colin_Firth,entite,Colin Firth,0.0
+E::Isabella_Rossellini,entite,Isabella Rossellini,0.0
+E::Jeffrey_Dean_Morgan,entite,Jeffrey Dean Morgan,0.0
+F::tt0494652,film,Welcome Home Roscoe Jenkins,7.639992058307403
+F::tt0902272,film,Justice League: The New Frontier,6.718595346870022
+E::DC_Comics,entite,DC Comics,0.0
+E::Neil_Patrick_Harris,entite,Neil Patrick Harris,0.0
+E::Warner_Bros._Animation,entite,Warner Bros. Animation,0.0
+E::Warner_Home_Video,entite,Warner Home Video,0.0
+F::tt0449994,film,Jodhaa Akbar,7.113943352306837
+E::UTV_Motion_Pictures,entite,UTV Motion Pictures,0.0
+F::tt0489282,film,Strange Wilderness,6.8179143835370954
+E::Happy_Madison_Productions,entite,Happy Madison Productions,0.0
+F::tt0430922,film,Role Models,7.965582315877239
+F::tt0379865,film,Leatherheads,7.615944709696263
+F::tt0478087,film,21,7.843999742447525
+E::David_Sardy,entite,David Sardy,0.0
+E::Jim_Sturgess,entite,Jim Sturgess,0.0
+E::Russell_Carpenter,entite,Russell Carpenter,0.0
+F::tt0365675,film,The Red Baron,4.6046471793073565
+E::Til_Schweiger,entite,Til Schweiger,0.0
+F::tt1023111,film,Never Back Down,7.619379609614843
+E::Amber_Heard,entite,Amber Heard,0.0
+F::tt0489281,film,Stop-Loss,7.049494409673826
+F::tt0426592,film,Superhero Movie,7.412827216031896
+F::tt0970468,film,Miss Pettigrew Lives for a Day,7.205511916382369
+E::Amy_Adams,entite,Amy Adams,0.0
+E::Barney_Pilling,entite,Barney Pilling,0.0
+E::Simon_Beaufoy,entite,Simon Beaufoy,0.0
+F::tt0451079,film,Horton Hears a Who!,8.472958216308353
+E::Chris_Wedge,entite,Chris Wedge,0.0
+F::tt0460745,film,Chaos Theory,5.381071739388976
+F::tt0942903,film,Stargate: The Ark of Truth,6.949390006644912
+F::tt0483607,film,Doomsday,7.346576441666472
+F::tt0997047,film,College Road Trip,7.835041256722271
+F::tt0453548,film,Snow Angels,5.617423938748623
+E::David_Gordon_Green,entite,David Gordon Green,0.0
+E::Olivia_Thirlby,entite,Olivia Thirlby,0.0
+E::Sam_Rockwell,entite,Sam Rockwell,0.0
+F::tt1047494,film,Meet the Browns,7.622622130159869
+F::tt0421073,film,Street Kings,7.816704316003957
+E::Erwin_Stoff,entite,Erwin Stoff,0.0
+E::Terry_Crews,entite,Terry Crews,0.0
+F::tt0371746,film,Iron Man,8.767285186404509
+F::tt0865556,film,The Forbidden Kingdom,8.106893036207786
+E::David_Buckley,entite,David Buckley,0.0
+E::Li_Bingbing,entite,Li Bingbing,0.0
+F::tt0926129,film,Prom Night,7.170151249696637
+E::Johnathon_Schaech,entite,Johnathon Schaech,0.0
+F::tt0871426,film,Baby Mama,7.805048310530403
+E::Tina_Fey,entite,Tina Fey,0.0
+F::tt0800039,film,Forgetting Sarah Marshall,8.021904736972042
+E::Kristen_Wiig,entite,Kristen Wiig,0.0
+E::Mila_Kunis,entite,Mila Kunis,0.0
+E::Nicholas_Stoller,entite,Nicholas Stoller,0.0
+E::Rodney_Rothman,entite,Rodney Rothman,0.0
+E::Russell_Brand,entite,Russell Brand,0.0
+F::tt0410377,film,Nim's Island,8.000331422602143
+F::tt1045670,film,Happy-Go-Lucky,7.25841907514105
+E::Sally_Hawkins,entite,Sally Hawkins,0.0
+F::tt0462465,film,Outlander,6.847182791269371
+E::Ron_Perlman,entite,Ron Perlman,0.0
+F::tt0858479,film,Smart People,7.024073508156246
+E::Sarah_Jessica_Parker,entite,Sarah Jessica Parker,0.0
+F::tt0800240,film,Deception,7.248985390784073
+F::tt0884224,film,"War, Inc.",6.112666656251064
+F::tt0481536,film,Harold & Kumar Escape from Guantanamo Bay,7.638420593063625
+E::Irrfan_Khan,entite,Irrfan Khan,0.0
+F::tt0367882,film,Indiana Jones and the Kingdom of the Crystal Skull,8.895773836015566
+E::Janusz_Kami%C5%84ski,entite,Janusz Kamiński,0.0
+E::Kathleen_Kennedy_(film_producer),entite,Kathleen Kennedy (film producer),0.0
+E::Michael_Kahn_(film_editor),entite,Michael Kahn (film editor),0.0
+F::tt0499448,film,The Chronicles of Narnia: Prince Caspian,8.622888689755975
+E::Ben_Barnes_(actor),entite,Ben Barnes (actor),0.0
+F::tt1000774,film,Sex and the City,8.618312554887112
+F::tt0811080,film,Speed Racer,7.972877211852491
+F::tt0861689,film,Blindness,7.297650643672059
+F::tt1033643,film,What Happens in Vegas,8.230448921378274
+F::tt0482606,film,The Strangers,7.9158805383441155
+E::Kevin_Greutert,entite,Kevin Greutert,0.0
+E::Roy_Lee,entite,Roy Lee,0.0
+F::tt0866439,film,Made of Honor,7.92737899237438
+F::tt1010048,film,Slumdog Millionaire,8.577389009242061
+E::Anthony_Dod_Mantle,entite,Anthony Dod Mantle,0.0
+F::tt0800080,film,The Incredible Hulk,8.214080710433356
+F::tt0949731,film,The Happening,8.21326214929283
+F::tt0493464,film,Wanted,8.412073975989937
+E::Marc_E._Platt,entite,Marc E. Platt,0.0
+E::Spyglass_Entertainment,entite,Spyglass Entertainment,0.0
+E::Terence_Stamp,entite,Terence Stamp,0.0
+F::tt0441773,film,Kung Fu Panda,8.800541510865552
+E::Jack_Black,entite,Jack Black,0.0
+F::tt0960144,film,You Don't Mess with the Zohan,8.304482574252111
+F::tt0910970,film,WALL·E,8.717097605368156
+F::tt0425061,film,Get Smart,8.363020208820963
+F::tt0811138,film,The Love Guru,7.6213743081520455
+F::tt0468569,film,The Dark Knight,9.001975208549018
+E::Emma_Thomas,entite,Emma Thomas,0.0
+F::tt0859163,film,The Mummy: Tomb of the Dragon Emperor,8.603283669998733
+E::Brendan_Fraser,entite,Brendan Fraser,0.0
+F::tt0448157,film,Hancock,8.795205030969347
+E::James_Lassiter,entite,James Lassiter,0.0
+E::Paul_Rubell,entite,Paul Rubell,0.0
+F::tt0411477,film,Hellboy II: The Golden Army,8.205172042463458
+E::Guillermo_del_Toro,entite,Guillermo del Toro,0.0
+F::tt0765476,film,Meet Dave,7.704580127075121
+F::tt0795421,film,Mamma Mia!,8.785217072541709
+E::Amanda_Seyfried,entite,Amanda Seyfried,0.0
+F::tt0482603,film,Space Chimps,7.804823027172434
+F::tt0838283,film,Step Brothers,8.107575037468639
+E::Brent_White,entite,Brent White,0.0
+E::Jon_Brion,entite,Jon Brion,0.0
+E::Studio_Ghibli,entite,Studio Ghibli,0.0
+F::tt0412536,film,Brideshead Revisited,7.120715086871666
+F::tt0889588,film,The Children of Huang Shi,6.869231719730976
+E::David_Hirschfelder,entite,David Hirschfelder,0.0
+F::tt1082886,film,The Wackness,6.462394253964871
+F::tt0473367,film,Jaane Tu... Ya Jaane Na,7.045322978786658
+E::Priyanka_Chopra,entite,Priyanka Chopra,0.0
+F::tt0373051,film,Journey to the Center of the Earth,8.007329749752362
+F::tt0497465,film,Vicky Cristina Barcelona,7.9841160105340245
+E::Javier_Aguirresarobe,entite,Javier Aguirresarobe,0.0
+E::Pen%C3%A9lope_Cruz,entite,Penélope Cruz,0.0
+E::Rebecca_Hall,entite,Rebecca Hall,0.0
+F::tt0942385,film,Tropic Thunder,8.274325641631949
+E::Theodore_Shapiro_(composer),entite,Theodore Shapiro (composer),0.0
+F::tt0364970,film,Babylon A.D.,7.857987111928226
+E::Vin_Diesel,entite,Vin Diesel,0.0
+F::tt0805570,film,The Midnight Meat Train,6.548171540542806
+E::Bradley_Cooper,entite,Bradley Cooper,0.0
+F::tt1031969,film,The Rocker,6.942647360056461
+E::Christina_Applegate,entite,Christina Applegate,0.0
+F::tt1027862,film,Swing Vote,7.2455126678141495
+E::Madeline_Carroll,entite,Madeline Carroll,0.0
+F::tt1018785,film,The Sisterhood of the Traveling Pants 2,7.646917291837658
+E::America_Ferrera,entite,America Ferrera,0.0
+F::tt0910936,film,Pineapple Express,8.006999887662039
+F::tt0452608,film,Death Race,7.8678357218508985
+F::tt0974554,film,Elegy,7.173021467570312
+E::Samuel_Goldwyn_Films,entite,Samuel Goldwyn Films,0.0
+F::tt1185834,film,Star Wars: The Clone Wars,7.834311601308899
+E::Matt_Lanter,entite,Matt Lanter,0.0
+F::tt0852713,film,The House Bunny,7.847837473347648
+E::Happy_Madison,entite,Happy Madison,0.0
+E::Kat_Dennings,entite,Kat Dennings,0.0
+F::tt1029120,film,Henry Poole Is Here,6.262431391774435
+E::Overture_Films,entite,Overture Films,0.0
+F::tt0814022,film,Bangkok Dangerous,7.628260053202652
+F::tt0490181,film,Mutant Chronicles,6.308172624915331
+F::tt0988047,film,Traitor,7.371637264717108
+F::tt0411475,film,Hell Ride,5.288443742354052
+F::tt0790686,film,Mirrors,7.859957092102219
+F::tt1213644,film,Disaster Movie,7.149504975289509
+F::tt0914797,film,Bottle Shock,6.606444569708045
+F::tt1182972,film,Bachna Ae Haseeno,6.982271233039568
+E::Ranbir_Kapoor,entite,Ranbir Kapoor,0.0
+E::Roadside_Attractions,entite,Roadside Attractions,0.0
+E::Mark_Damon,entite,Mark Damon,0.0
+F::tt0887883,film,Burn After Reading,8.214101919007149
+E::J._K._Simmons,entite,J. K. Simmons,0.0
+F::tt0787523,film,Towelhead,5.565420394817928
+F::tt1007028,film,Zack and Miri Make a Porno,7.624334816604595
+F::tt1046997,film,Miracle at St. Anna,6.969594486231208
+E::Michael_Ealy,entite,Michael Ealy,0.0
+F::tt0808399,film,"New York, I Love You",6.905777860819267
+F::tt0800308,film,Appaloosa,7.305596268271838
+F::tt0416212,film,The Secret Life of Bees,7.580986467876632
+F::tt1059786,film,Eagle Eye,8.250582390762176
+F::tt0482572,film,Pride and Glory,7.493434739282106
+F::tt0947802,film,Lakeview Terrace,7.441538478652933
+F::tt1034331,film,Righteous Kill,7.864360155303109
+E::Boaz_Davidson,entite,Boaz Davidson,0.0
+F::tt1020530,film,Eden Lake,6.600319002722561
+E::Michael_Fassbender,entite,Michael Fassbender,0.0
+F::tt1046163,film,My Best Friend's Girl,7.563724364544229
+F::tt1032755,film,RockNRolla,7.410591922978241
+E::Gemma_Arterton,entite,Gemma Arterton,0.0
+E::Ludacris,entite,Ludacris,0.0
+E::Tom_Wilkinson,entite,Tom Wilkinson,0.0
+F::tt0976247,film,"Surfer, Dude",4.841966057661102
+E::Gary_Goetzman,entite,Gary Goetzman,0.0
+F::tt0449487,film,Passengers,6.301029995663981
+F::tt0430770,film,The Women,7.699035543113796
+F::tt1024715,film,Choke,6.5832143085064585
+F::tt0465502,film,Igor,7.477121254719663
+E::Alliance_Films,entite,Alliance Films,0.0
+F::tt0956038,film,Nights in Rodanthe,7.926214099817793
+F::tt1280558,film,A Wednesday!,6.544068044350276
+F::tt0844286,film,The Brothers Bloom,6.742785127338372
+F::tt0486674,film,What Just Happened,6.824348588731566
+F::tt1175491,film,W.,7.469917167571801
+F::tt0479952,film,Madagascar: Escape 2 Africa,8.780965284187223
+F::tt1132626,film,Saw V,8.056361769532668
+E::Marcus_Dunstan,entite,Marcus Dunstan,0.0
+E::Patrick_Melton,entite,Patrick Melton,0.0
+F::tt0758774,film,Body of Lies,8.054153616059331
+F::tt0887912,film,The Hurt Locker,7.623249290397901
+E::Barry_Ackroyd,entite,Barry Ackroyd,0.0
+F::tt0981227,film,Nick and Norah's Infinite Playlist,7.5181708038400705
+F::tt0467197,film,Max Payne,7.9315438311299875
+F::tt0455538,film,How to Lose Friends & Alienate People,7.237702020692695
+F::tt1135985,film,Sex Drive,7.273138742146665
+E::Clark_Duke,entite,Clark Duke,0.0
+E::Sean_Anders,entite,Sean Anders,0.0
+F::tt0970411,film,City of Ember,7.252101415440165
+E::Saoirse_Ronan,entite,Saoirse Ronan,0.0
+F::tt1082868,film,Quarantine,7.611249668841802
+F::tt0464041,film,The Lazarus Project,5.746634198937579
+F::tt1190617,film,An American Carol,6.845098040014257
+F::tt0469903,film,The Express,6.990937750279404
+F::tt1014775,film,Beverly Hills Chihuahua,8.174006298650456
+F::tt1060249,film,Drona,6.511883360978874
+F::tt0421715,film,The Curious Case of Benjamin Button,8.523658146519187
+F::tt0455824,film,Australia,7.695078734024766
+F::tt1099212,film,Twilight,8.59396868546494
+E::Robert_Pattinson,entite,Robert Pattinson,0.0
+E::Stephenie_Meyer,entite,Stephenie Meyer,0.0
+F::tt1013753,film,Milk,7.737085917233803
+E::Gus_Van_Sant,entite,Gus Van Sant,0.0
+F::tt1103275,film,Two Lovers,6.498059831473215
+F::tt0369436,film,Four Christmases,8.214138068020032
+E::Jon_Lucas,entite,Jon Lucas,0.0
+F::tt0397892,film,Bolt,8.491333665525321
+F::tt1129442,film,Transporter 3,8.037345006291373
+E::EuropaCorp,entite,EuropaCorp,0.0
+E::Robert_Mark_Kamen,entite,Robert Mark Kamen,0.0
+F::tt1185420,film,Dostana,7.301029995663981
+F::tt0918927,film,Doubt,7.706779500667842
+E::Dylan_Tichenor,entite,Dylan Tichenor,0.0
+E::Viola_Davis,entite,Viola Davis,0.0
+F::tt0443559,film,Killshot,6.471437380687183
+E::Hossein_Amini,entite,Hossein Amini,0.0
+F::tt0865554,film,The Informers,5.5822611378717495
+F::tt0985699,film,Valkyrie,8.30162890889386
+E::Christopher_McQuarrie,entite,Christopher McQuarrie,0.0
+E::Newton_Thomas_Sigel,entite,Newton Thomas Sigel,0.0
+F::tt0494238,film,Inkheart,7.759595133930509
+F::tt0959337,film,Revolutionary Road,7.876366197272067
+F::tt0976051,film,The Reader,8.05315257468325
+F::tt0831887,film,The Spirit,7.591413428088249
+F::tt0420238,film,The Tale of Despereaux,7.706522732641648
+E::Kevin_Kline,entite,Kevin Kline,0.0
+F::tt0970416,film,The Day the Earth Stood Still,8.367530831918067
+F::tt1068680,film,Yes Man,8.354091101611889
+E::Robert_D._Yeoman,entite,Robert D. Yeoman,0.0
+F::tt0960731,film,Bedtime Stories,8.328123522571886
+F::tt0814314,film,Seven Pounds,8.225742561210806
+E::Barry_Pepper,entite,Barry Pepper,0.0
+F::tt0450314,film,Punisher: War Zone,7.003864178020751
+E::Ray_Stevenson_(actor),entite,Ray Stevenson (actor),0.0
+F::tt1205489,film,Gran Torino,8.431296568779073
+E::Tom_Stern_(cinematographer),entite,Tom Stern (cinematographer),0.0
+F::tt1034303,film,Defiance,7.708889948258844
+F::tt1166100,film,Ghajini,7.880813592280791
+E::Ravi_K._Chandran,entite,Ravi K. Chandran,0.0
+F::tt0822832,film,Marley & Me,8.387536422259172
+F::tt1073241,film,Nothing But the Truth,5.271148970248551
+F::tt1133991,film,What Doesn't Kill You,4.65197542700146
+F::tt1046947,film,Last Chance Harvey,7.172586090297582
+F::tt0765010,film,Brothers,7.636671895925272
+F::tt1045772,film,I Love You Phillip Morris,7.027432584755441
+F::tt0901476,film,Bride Wars,8.059425046373917
+F::tt0834001,film,Underworld: Rise of the Lycans,7.960725195759119
+F::tt1139668,film,The Unborn,7.883741190411228
+E::Platinum_Dunes,entite,Platinum Dunes,0.0
+F::tt0815245,film,The Uninvited,7.619344292840294
+F::tt0472198,film,Notorious,7.633988761863827
+F::tt1095174,film,New in Town,7.462559959536738
+E::Paul_Brooks,entite,Paul Brooks,0.0
+F::tt1114740,film,Paul Blart: Mall Cop,8.263146189868417
+E::Kevin_James_(actor),entite,Kevin James (actor),0.0
+F::tt0785006,film,Hotel for Dogs,7.863527822539931
+F::tt1103982,film,The Girlfriend Experience,6.003444159588284
+F::tt1226774,film,In the Loop,6.788860356573943
+E::BBC_Films,entite,BBC Films,0.0
+E::Optimum_Releasing,entite,Optimum Releasing,0.0
+F::tt0433362,film,Daybreakers,7.711102206144026
+F::tt1091229,film,Chandni Chowk To China,6.973127853599698
+F::tt1210042,film,Brooklyn's Finest,7.470356075790591
+F::tt0843358,film,My Dog Tulip,5.391947280484234
+F::tt0963178,film,The International,7.779317869083594
+F::tt1001508,film,He's Just Not That Into You,8.24860937539255
+E::John_Bailey_(cinematographer),entite,John Bailey (cinematographer),0.0
+F::tt0758746,film,Friday the 13th,7.960846643459198
+F::tt0465580,film,Push,7.657680051546103
+F::tt0489049,film,Fanboys,5.97715316216455
+F::tt0327597,film,Coraline,8.09550548733651
+E::Keith_David,entite,Keith David,0.0
+F::tt0838232,film,The Pink Panther 2,7.880075991390509
+F::tt0891592,film,Street Fighter: The Legend of Chun-Li,7.105993634482892
+F::tt1247640,film,District 13: Ultimatum,6.943809734890518
+F::tt0924129,film,Crossing Over,6.015919031371339
+E::Alice_Eve,entite,Alice Eve,0.0
+F::tt1230448,film,Billu,7.0
+F::tt1083456,film,Fired Up!,7.269491976160955
+F::tt0892767,film,Horsemen,6.007492160162122
+F::tt1043451,film,Delhi-6,6.9164539485499255
+F::tt1093908,film,Confessions of a Shopaholic,8.03475973968191
+F::tt1082853,film,Management,6.386437963848663
+F::tt0865559,film,My Life in Ruins,7.310805343744847
+F::tt0978762,film,Mary and Max,6.236885011251074
+F::tt0409459,film,Watchmen,8.267779275613554
+F::tt0448011,film,Knowing,8.19158056245632
+F::tt1075417,film,Race to Witch Mountain,8.026549557410465
+F::tt0892782,film,Monsters vs Aliens,8.581505778021144
+E::Henry_Jackman,entite,Henry Jackman,0.0
+F::tt1155056,film,"I Love You, Man",7.962070796524621
+E::Donald_De_Line,entite,Donald De Line,0.0
+E::Lawrence_Sher,entite,Lawrence Sher,0.0
+F::tt1135487,film,Duplicity,7.778151250383644
+F::tt1127180,film,Drag Me to Hell,7.958137941602623
+F::tt0974661,film,17 Again,8.134392211819593
+E::Rolfe_Kent,entite,Rolfe Kent,0.0
+E::Tim_Suhrstedt,entite,Tim Suhrstedt,0.0
+F::tt1160368,film,12 Rounds,7.23755193135269
+F::tt0962736,film,The Young Victoria,7.437907276809652
+F::tt0844708,film,The Last House on the Left,7.514834995908135
+F::tt0492044,film,The Haunting in Connecticut,7.889457079283681
+F::tt0458525,film,X-Men Origins: Wolverine,8.571782019980066
+F::tt1013752,film,Fast & Furious,8.560103107809296
+E::Amir_Mokri,entite,Amir Mokri,0.0
+E::Relativity_Media,entite,Relativity Media,0.0
+F::tt1121931,film,Crank: High Voltage,7.538580984554084
+F::tt1091722,film,Adventureland,7.2346280448504725
+E::Jesse_Eisenberg,entite,Jesse Eisenberg,0.0
+E::Sidney_Kimmel,entite,Sidney Kimmel,0.0
+F::tt1197628,film,Observe and Report,7.380343753692909
+E::Tim_Orr,entite,Tim Orr,0.0
+F::tt0473705,film,State of Play,7.943416325968351
+E::Rodrigo_Prieto,entite,Rodrigo Prieto,0.0
+F::tt0821642,film,The Soloist,7.501335341897686
+F::tt1198138,film,Obsessed,7.868234868419537
+F::tt1082601,film,Fighting,7.511537391174711
+F::tt1114677,film,Hannah Montana: The Movie,8.191856834246629
+F::tt1131729,film,The Boat That Rocked,7.560489886696477
+E::Rhys_Ifans,entite,Rhys Ifans,0.0
+E::Sun_Pictures,entite,Sun Pictures,0.0
+F::tt0438488,film,Terminator Salvation,8.569786937912244
+E::Anton_Yelchin,entite,Anton Yelchin,0.0
+E::Sam_Worthington,entite,Sam Worthington,0.0
+F::tt1053859,film,The Grudge 3,7.586699902858182
+E::Stage_6_Films,entite,Stage 6 Films,0.0
+F::tt0821640,film,Ghosts of Girlfriends Past,8.009549765153366
+F::tt0808151,film,Angels & Demons,8.552197705562742
+F::tt0796366,film,Star Trek,8.586227620692403
+E::Bad_Robot_Productions,entite,Bad Robot Productions,0.0
+E::Damon_Lindelof,entite,Damon Lindelof,0.0
+E::Daniel_Mindel,entite,Daniel Mindel,0.0
+E::Mary_Jo_Markey,entite,Mary Jo Markey,0.0
+E::Maryann_Brandon,entite,Maryann Brandon,0.0
+F::tt1049413,film,Up,8.866345880398107
+F::tt0870984,film,Antichrist,5.8986522446999325
+F::tt1078912,film,Night at the Museum: Battle of the Smithsonian,8.616061681485768
+E::1492_Pictures,entite,1492 Pictures,0.0
+E::Michael_Barnathan,entite,Michael Barnathan,0.0
+F::tt1186830,film,Agora,7.591526550813228
+E::CJ_Entertainment,entite,CJ Entertainment,0.0
+F::tt1080016,film,Ice Age: Dawn of the Dinosaurs,8.94777025154953
+F::tt1055369,film,Transformers: Revenge of the Fallen,8.922360657269904
+E::Ian_Bryce,entite,Ian Bryce,0.0
+F::tt1078588,film,My Sister's Keeper,7.980979436506305
+F::tt0971209,film,A Perfect Getaway,7.358936340192102
+F::tt1182345,film,Moon,6.9894544453701215
+F::tt1045778,film,Year One,7.794891481215831
+F::tt0457400,film,Land of the Lost,7.836886125277737
+F::tt1041829,film,The Proposal,8.501572756302034
+F::tt1111422,film,The Taking of Pelham 1 2 3,8.176571976939664
+E::Brian_Helgeland,entite,Brian Helgeland,0.0
+F::tt1119646,film,The Hangover,8.662068663109382
+F::tt1176740,film,Away We Go,7.173169275215193
+E::Maya_Rudolph,entite,Maya Rudolph,0.0
+F::tt1178663,film,Whatever Works,7.545280080483486
+F::tt1028532,film,Hachi: A Dog's Tale,7.679440516408582
+F::tt0417741,film,Harry Potter and the Half-Blood Prince,8.970327903098585
+E::Heyday_Films,entite,Heyday Films,0.0
+F::tt1152836,film,Public Enemies,8.330626038704333
+F::tt0436339,film,G-Force,8.466597534175294
+F::tt1032815,film,"I Love You, Beth Cooper",7.185972581436408
+F::tt1022603,film,(500) Days of Summer,7.783351317142745
+F::tt1201167,film,Funny People,7.788585362372619
+F::tt0775552,film,Aliens in the Attic,7.762536445922973
+F::tt1142988,film,The Ugly Truth,8.312386637217001
+F::tt1148204,film,Orphan,7.619054190160816
+E::Dark_Castle_Entertainment,entite,Dark Castle Entertainment,0.0
+F::tt1185836,film,Adam,6.357438553523237
+F::tt1331064,film,Paper Heart,6.112930265458961
+F::tt1468843,film,Pokémon: Arceus and the Jewel of Life,7.704777285143554
+F::tt0472033,film,9,7.685097098713384
+E::Deborah_Lurie,entite,Deborah Lurie,0.0
+F::tt1046173,film,G.I. Joe: The Rise of Cobra,8.480680894905612
+E::Adewale_Akinnuoye-Agbaje,entite,Adewale Akinnuoye-Agbaje,0.0
+E::Hasbro,entite,Hasbro,0.0
+F::tt0361748,film,Inglourious Basterds,8.503969061127496
+E::Christoph_Waltz,entite,Christoph Waltz,0.0
+E::Robert_Richardson_(cinematographer),entite,Robert Richardson (cinematographer),0.0
+F::tt1136608,film,District 9,8.323911007645526
+E::Sharlto_Copley,entite,Sharlto Copley,0.0
+F::tt1144884,film,The Final Destination,8.269903024602154
+F::tt1262981,film,World's Greatest Dad,5.470924753299968
+F::tt1274295,film,Kaminey,7.258397804095509
+F::tt1229360,film,It Might Get Loud,6.27789421962418
+F::tt0976222,film,Bandslam,6.716920073063176
+F::tt1311067,film,Halloween II,7.595732781743281
+F::tt0452694,film,The Time Traveler's Wife,8.005308344491063
+E::Nick_Wechsler_(producer),entite,Nick Wechsler (producer),0.0
+F::tt1135503,film,Julie & Julia,8.11240556565696
+F::tt1100119,film,Shorts,7.461986091455595
+E::Media_Rights_Capital,entite,Media Rights Capital,0.0
+E::Troublemaker_Studios,entite,Troublemaker Studios,0.0
+F::tt1142433,film,Post Grad,6.806535746120222
+F::tt1185431,film,My One and Only,6.394370768430256
+F::tt0795351,film,Case 39,7.4623979978989565
+F::tt1130080,film,The Informant!,7.549307725752937
+E::Participant_Media,entite,Participant Media,0.0
+F::tt1095217,film,The Bad Lieutenant: Port of Call - New Orleans,7.024859131686243
+F::tt1225822,film,Extract,7.0353810224215465
+F::tt1151359,film,Leaves of Grass,5.993487813682207
+F::tt1034032,film,Gamer,7.610963850134107
+F::tt1188729,film,Pandorum,7.3148217660274275
+F::tt1078940,film,Couples Retreat,8.235136496070735
+F::tt0986263,film,Surrogates,8.08794024687174
+F::tt1131734,film,Jennifer's Body,7.499082786909741
+F::tt1232207,film,Capitalism: A Love Story,7.24145953829155
+F::tt0365929,film,Whiteout,7.086574361870905
+E::Stuart_Baird,entite,Stuart Baird,0.0
+F::tt0844471,film,Cloudy with a Chance of Meatballs,8.385585659312559
+F::tt1172233,film,Whip It,7.220971501383745
+E::Juliette_Lewis,entite,Juliette Lewis,0.0
+F::tt0362478,film,The Box,7.522881320638979
+F::tt1186367,film,Ninja Assassin,7.7814850014154935
+E::Silver_Pictures,entite,Silver Pictures,0.0
+F::tt1193138,film,Up in the Air,8.2139690824147
+E::Anna_Kendrick,entite,Anna Kendrick,0.0
+F::tt1058017,film,The Invention of Lying,7.503964815205931
+F::tt1235124,film,Dorian Gray,6.672736724723485
+F::tt0881891,film,All About Steve,7.6032043899197985
+F::tt1216487,film,The Girl Who Played with Fire,7.82604403152259
+E::Michael_Nyqvist,entite,Michael Nyqvist,0.0
+E::Noomi_Rapace,entite,Noomi Rapace,0.0
+F::tt0899106,film,Love Happens,7.557904189328165
+F::tt0806203,film,Carriers,6.763609311093096
+F::tt1232783,film,Sorority Row,7.434666609301196
+E::E1_Entertainment,entite,E1 Entertainment,0.0
+F::tt0485947,film,Mr. Nobody,6.549886777666381
+E::Wild_Bunch_(film_company),entite,Wild Bunch (film company),0.0
+F::tt1303828,film,Defendor,4.64798899433751
+F::tt1054606,film,The Imaginarium of Doctor Parnassus,7.808566145378409
+F::tt1129445,film,Amelia,7.28462288637844
+F::tt0458455,film,Pope Joan,7.437944208640856
+E::Constantin_Film,entite,Constantin Film,0.0
+F::tt1234548,film,The Men Who Stare at Goats,7.837142287189147
+E::Tatiana_S._Riegel,entite,Tatiana S. Riegel,0.0
+F::tt0432283,film,Fantastic Mr. Fox,7.667182233020396
+E::Noah_Baumbach,entite,Noah Baumbach,0.0
+F::tt1019452,film,A Serious Man,7.4973489961491815
+F::tt1190080,film,2012,8.88629530227602
+E::Oliver_Platt,entite,Oliver Platt,0.0
+F::tt0386117,film,Where the Wild Things Are,8.00037677372671
+F::tt0375568,film,Astro Boy,7.644350608842315
+F::tt1156398,film,Zombieland,8.010263404810232
+F::tt1324059,film,Wake Up Sid,7.041392685158225
+F::tt1197624,film,Law Abiding Citizen,8.102744824872097
+F::tt1233227,film,Saw VI,7.8339984698108
+F::tt0450405,film,Cirque du Freak: The Vampire's Assistant,7.449781774791278
+E::Salma_Hayek,entite,Salma Hayek,0.0
+F::tt1174732,film,An Education,7.4165881226070836
+E::Carey_Mulligan,entite,Carey Mulligan,0.0
+F::tt1210071,film,Janky Promoters,3.9575594018974796
+F::tt1288403,film,Universal Soldier: Regeneration,5.942199596684948
+E::Dolph_Lundgren,entite,Dolph Lundgren,0.0
+F::tt1132193,film,(Untitled),5.362859302958681
+F::tt1175506,film,Me and Orson Welles,6.368504814425373
+F::tt0762125,film,Planet 51,8.020964917675533
+F::tt1067106,film,A Christmas Carol,8.51219575755057
+F::tt0898367,film,The Road,7.4414642620817535
+E::Kodi_Smit-McPhee,entite,Kodi Smit-McPhee,0.0
+F::tt1300851,film,The Boondock Saints II: All Saints Day,7.026505522719755
+F::tt1220198,film,The Fourth Kind,7.626682072977333
+E::Atli_%C3%96rvarsson,entite,Atli Örvarsson,0.0
+F::tt0878804,film,The Blind Side,8.49025115570025
+E::Alcon_Entertainment,entite,Alcon Entertainment,0.0
+E::Andrew_Kosove,entite,Andrew Kosove,0.0
+E::Broderick_Johnson,entite,Broderick Johnson,0.0
+F::tt0976238,film,Old Dogs,7.964821868433014
+F::tt1252596,film,Ajab Prem Ki Ghazab Kahani,7.414973347970818
+F::tt0929632,film,Precious,7.677031395907902
+E::Andrew_Dunn_(cinematographer),entite,Andrew Dunn (cinematographer),0.0
+F::tt1289406,film,Harry Brown,7.014089684748132
+E::UK_Film_Council,entite,UK Film Council,0.0
+F::tt0790712,film,The Messenger,6.1822037315648455
+F::tt1247704,film,Women in Trouble,4.257606586392311
+F::tt1241316,film,Dare,4.257390549337304
+E::Rooney_Mara,entite,Rooney Mara,0.0
+F::tt1343097,film,The Girl Who Kicked the Hornet's Nest,7.63847036722982
+F::tt1251725,film,Bunny and the Bull,4.908538632171959
+E::Warp_Films,entite,Warp Films,0.0
+F::tt0913354,film,Armored,7.360635458959916
+F::tt0380510,film,The Lovely Bones,7.970930438022545
+E::Film4_Productions,entite,Film4 Productions,0.0
+F::tt0875034,film,Nine,7.730988193824613
+E::Judi_Dench,entite,Judi Dench,0.0
+F::tt0780521,film,The Princess and the Frog,8.42658569501171
+E::Walt_Disney_Animation_Studios,entite,Walt Disney Animation Studios,0.0
+F::tt0988045,film,Sherlock Holmes,8.719355055668114
+E::Mark_Strong,entite,Mark Strong,0.0
+"E::Robert_Downey,_Jr.",entite,"Robert Downey, Jr.",0.0
+F::tt0499549,film,Avatar,9.44528733089721
+F::tt1230414,film,It's Complicated,8.340649622348892
+F::tt1057500,film,Invictus,8.087191920861821
+E::Gary_D._Roach,entite,Gary D. Roach,0.0
+E::Malpaso_Productions,entite,Malpaso Productions,0.0
+F::tt1231580,film,Alvin and the Chipmunks: The Squeakquel,8.646540958261125
+F::tt1314228,film,Did You Hear About the Morgans?,7.93084846482346
+F::tt1263670,film,Crazy Heart,7.5961839125745465
+E::Mads_Mikkelsen,entite,Mads Mikkelsen,0.0
+F::tt1226273,film,Edge of Darkness,7.87448958158616
+F::tt1185416,film,When in Rome,7.564658999513274
+F::tt1037705,film,The Book of Eli,8.196197622790342
+E::Atticus_Ross,entite,Atticus Ross,0.0
+E::Don_Burgess_(cinematographer),entite,Don Burgess (cinematographer),0.0
+F::tt1038686,film,Legion,7.831989096126463
+E::John_Frizzell_(composer),entite,John Frizzell (composer),0.0
+F::tt0808510,film,Tooth Fairy,8.051007764380707
+F::tt1273678,film,The Spy Next Door,7.655489408512708
+F::tt1216492,film,Leap Year,7.475997469259673
+F::tt1106860,film,Ca$h,4.667340862430716
+E::Chris_Hemsworth,entite,Chris Hemsworth,0.0
+F::tt1244659,film,Extraordinary Measures,7.179962137656619
+E::CBS_Films,entite,CBS Films,0.0
+F::tt1196134,film,Crazy on the Outside,4.94613281337535
+F::tt1126618,film,Morning Glory,7.76926785234389
+F::tt1130884,film,Shutter Island,8.46953365914763
+E::Steven_Knight,entite,Steven Knight,0.0
+F::tt1139328,film,The Ghost Writer,7.7797573235725865
+E::Olivia_Williams,entite,Olivia Williams,0.0
+F::tt0989757,film,Dear John,8.060611365601842
+F::tt1385867,film,Cop Out,7.744948265357452
+F::tt1020558,film,Centurion,6.833452413721053
+E::Olga_Kurylenko,entite,Olga Kurylenko,0.0
+F::tt1188996,film,My Name Is Khan,7.626805829382289
+F::tt1179034,film,From Paris with Love,7.722852610408871
+F::tt0455407,film,The Crazies,7.740016221220866
+F::tt1480660,film,Halo Legends,6.0
+F::tt0814255,film,Percy Jackson & the Olympians: The Lightning Thief,8.355062854810805
+F::tt0817230,film,Valentine's Day,8.33542912195927
+E::Taylor_Lautner,entite,Taylor Lautner,0.0
+F::tt1373156,film,Karthik Calling Karthik,5.467608105583634
+F::tt0892769,film,How to Train Your Dragon,8.694498813586748
+E::Christopher_Mintz-Plasse,entite,Christopher Mintz-Plasse,0.0
+F::tt1014759,film,Alice in Wonderland,9.0109318998144
+E::Mia_Wasikowska,entite,Mia Wasikowska,0.0
+F::tt0947810,film,Green Zone,7.9771878996464185
+F::tt1231587,film,Hot Tub Time Machine,7.8100460002344185
+F::tt1403981,film,Remember Me,7.74844301483617
+F::tt1250777,film,Kick-Ass,7.983124971789868
+E::Plan_B_Entertainment,entite,Plan B Entertainment,0.0
+F::tt1038919,film,The Bounty Hunter,8.133538908370218
+E::Original_Film,entite,Original Film,0.0
+F::tt1234654,film,Greenberg,6.789155163059258
+F::tt1017451,film,The Runaways,6.47651441108143
+F::tt1053424,film,Repo Men,7.265051217171116
+F::tt1196141,film,Diary of a Wimpy Kid,7.879098736540239
+E::Nina_Jacobson,entite,Nina Jacobson,0.0
+F::tt0815236,film,She's Out of My League,7.697052519262896
+F::tt1305583,film,Our Family Wedding,7.330596950161369
+F::tt1415283,film,Nanny McPhee and the Big Bang,7.96963201793863
+F::tt1179069,film,Shelter,5.930193322800667
+F::tt0411951,film,TEKKEN,5.985426474083002
+F::tt0798817,film,13,6.5208321384658845
+E::50_Cent,entite,50 Cent,0.0
+F::tt1228705,film,Iron Man 2,8.795138186596422
+E::Kevin_Feige,entite,Kevin Feige,0.0
+E::Marvel_Studios,entite,Marvel Studios,0.0
+F::tt0800320,film,Clash of the Titans,8.366820904275594
+F::tt1179056,film,A Nightmare on Elm Street,8.063198346330246
+E::Kellan_Lutz,entite,Kellan Lutz,0.0
+F::tt1321509,film,Death at a Funeral,7.690646856393557
+E::Zoe_Saldana,entite,Zoe Saldana,0.0
+F::tt1212436,film,The Back-Up Plan,7.889172840826374
+E::Melissa_McCarthy,entite,Melissa McCarthy,0.0
+F::tt0480255,film,The Losers,7.37254380075907
+F::tt1279935,film,Date Night,8.18259689232397
+F::tt0492389,film,Furry Vengeance,7.594836309572905
+F::tt1179025,film,The Extraordinary Adventures of Adèle Blanc-Sec,7.532754378992498
+F::tt1391137,film,Why Did I Get Married Too?,7.778676400119723
+F::tt0838247,film,After.Life,6.557073292249243
+F::tt1226753,film,The Debt,7.659311073512958
+E::Ciar%C3%A1n_Hinds,entite,Ciarán Hinds,0.0
+E::Jessica_Chastain,entite,Jessica Chastain,0.0
+F::tt0473075,film,Prince of Persia: The Sands of Time,8.525245240185995
+F::tt0892791,film,Shrek Forever After,8.87656471429357
+E::Pacific_Data_Images,entite,Pacific Data Images,0.0
+F::tt0955308,film,Robin Hood,8.49229867437372
+E::Kevin_Durand,entite,Kevin Durand,0.0
+E::Oscar_Isaac,entite,Oscar Isaac,0.0
+F::tt1294688,film,Last Night,6.883373910851662
+F::tt1341167,film,Four Lions,6.630427875025024
+F::tt1261945,film,Sex and the City 2,8.459916479569785
+F::tt1602476,film,Badmaash Company,6.929418925714293
+F::tt1470023,film,MacGruber,6.786041210242554
+F::tt1438254,film,Charlie St. Cloud,7.6829632707934685
+F::tt1407061,film,Just Wright,7.33285677686964
+F::tt0977855,film,Fair Game,7.383616514088067
+F::tt1185344,film,Princess Kaiulani,5.887335367476596
+F::tt0889573,film,The Switch,7.697496177460941
+F::tt1447972,film,StreetDance 3D,7.258733755291719
+F::tt1221208,film,Frankie & Alice,5.840846650250415
+F::tt0435761,film,Toy Story 3,9.028152087646843
+F::tt0938283,film,The Last Airbender,8.503113422344668
+E::The_Kennedy/Marshall_Company,entite,The Kennedy/Marshall Company,0.0
+F::tt1075747,film,Jonah Hex,7.022799404511688
+F::tt1325004,film,The Twilight Saga: Eclipse,8.844161030388026
+F::tt1226229,film,Get Him to the Greek,7.954385590724464
+F::tt0429493,film,The A-Team,8.24855879116587
+E::Dune_Entertainment,entite,Dune Entertainment,0.0
+F::tt1334470,film,Raavan,6.623249290397901
+F::tt1103153,film,Killers,7.991934386017859
+F::tt1013743,film,Knight and Day,8.418185957560905
+F::tt1375670,film,Grown Ups,8.433658149097397
+F::tt1155076,film,The Karate Kid,8.553703928163916
+F::tt1392197,film,Marmaduke,7.923046229680927
+E::Davis_Entertainment,entite,Davis Entertainment,0.0
+E::John_Davis_(producer),entite,John Davis (producer),0.0
+E::Jennifer_Lawrence,entite,Jennifer Lawrence,0.0
+F::tt1181791,film,Black Death,5.423766714872993
+F::tt1235189,film,Wild Target,6.5382019865586765
+F::tt1313092,film,Animal Kingdom,6.0
+E::Ben_Mendelsohn,entite,Ben Mendelsohn,0.0
+F::tt1323594,film,Despicable Me,8.735210723270868
+F::tt0446029,film,Scott Pilgrim vs. the World,7.6781955792158785
+E::Big_Talk_Productions,entite,Big Talk Productions,0.0
+F::tt0963966,film,The Sorcerer's Apprentice,8.333011233602909
+F::tt1375666,film,Inception,8.916734314354759
+E::Tom_Hardy,entite,Tom Hardy,0.0
+F::tt0944835,film,Salt,8.467355109750867
+F::tt1424381,film,Predators,8.101227303543384
+F::tt0427152,film,Dinner for Schmucks,7.9364527007136445
+E::Ron_Livingston,entite,Ron Livingston,0.0
+F::tt1287468,film,Cats & Dogs 2 : The Revenge of Kitty Galore,8.051089840544519
+F::tt0842926,film,The Kids Are All Right,7.540402685412893
+F::tt1569923,film,Batman: Under the Red Hood,6.821459680411394
+F::tt1219342,film,Legend of the Guardians: The Owls of Ga'Hoole,8.146355639398509
+F::tt0804497,film,It's Kind of a Funny Story,6.812327666556602
+F::tt1322264,film,The Dry Land,4.079181246047625
+E::Melissa_Leo,entite,Melissa Leo,0.0
+F::tt1568921,film,The Secret World of Arrietty,8.163074349273973
+F::tt0980970,film,The Chronicles of Narnia: The Voyage of the Dawn Treader,8.61876562474658
+F::tt1135084,film,Takers,7.839199500511829
+F::tt1320253,film,The Expendables,8.438495505741079
+E::Arnold_Schwarzenegger,entite,Arnold Schwarzenegger,0.0
+E::Millennium_Films,entite,Millennium Films,0.0
+E::Nu_Image,entite,Nu Image,0.0
+F::tt1440728,film,The American,7.816004687609931
+F::tt1386588,film,The Other Guys,8.231553502595952
+E::Gary_Sanchez_Productions,entite,Gary Sanchez Productions,0.0
+F::tt0879870,film,Eat Pray Love,8.310892927244252
+F::tt1320244,film,The Last Exorcism,7.8308329467497835
+E::Strike_Entertainment,entite,Strike Entertainment,0.0
+F::tt1049402,film,Howl,5.790285164033242
+E::Jon_Hamm,entite,Jon Hamm,0.0
+F::tt1028576,film,Secretariat,7.779966933586497
+F::tt1666186,film,Vampires Suck,7.906054038899232
+E::Ken_Jeong,entite,Ken Jeong,0.0
+F::tt1193631,film,Step Up 3D,8.202193444366351
+F::tt0464154,film,Piranha 3D,7.920061544550394
+E::Entertainment_Film_Distributors,entite,Entertainment Film Distributors,0.0
+E::Mark_Canton,entite,Mark Canton,0.0
+F::tt1456941,film,"Tomorrow, When the War Began",7.217613844637204
+F::tt0817177,film,Flipped,6.244329579417035
+F::tt1447508,film,PEEPLI [Live],6.838849090737256
+F::tt1361313,film,The Extra Man,5.6561739332993035
+E::Katie_Holmes,entite,Katie Holmes,0.0
+F::tt1213012,film,Alpha and Omega,7.594392550375427
+F::tt0840361,film,The Town,8.187594420560478
+E::GK_Films,entite,GK Films,0.0
+F::tt0985694,film,Machete,7.495931269975784
+F::tt1462758,film,Buried,7.282225017499421
+F::tt1027718,film,Wall Street: Money Never Sleeps,8.129522395564965
+F::tt1220634,film,Resident Evil: Afterlife,8.477451314675266
+F::tt1282140,film,Easy A,7.87478499320015
+F::tt1285016,film,The Social Network,8.352028683065473
+E::Michael_De_Luca,entite,Michael De Luca,0.0
+F::tt1322312,film,Going the Distance,7.623723095297008
+E::Charlie_Day,entite,Charlie Day,0.0
+E::Jason_Sudeikis,entite,Jason Sudeikis,0.0
+F::tt1414382,film,You Again,7.505221196775184
+F::tt1403988,film,The Romantics,5.092790799676886
+F::tt1334260,film,Never Let Me Go,6.975672189456434
+E::Film4,entite,Film4,0.0
+E::Rachel_Portman,entite,Rachel Portman,0.0
+F::tt1584016,film,Catfish,6.483721771942542
+E::Rogue_(company),entite,Rogue (company),0.0
+F::tt1695994,film,The Virginity Hit,5.751052657408486
+F::tt1452628,film,Vanishing on 7th Street,6.028848494553251
+F::tt1499201,film,Anjaana Anjaani,6.770852011642144
+F::tt1244754,film,Conviction,6.828207324418556
+F::tt1512235,film,Super,5.510729948103814
+F::tt1504320,film,The King's Speech,8.617222203676333
+F::tt1194417,film,Casino Jack,6.034902260537535
+F::tt1369706,film,The Ward,5.698077916463649
+E::Jared_Harris,entite,Jared Harris,0.0
+F::tt1023114,film,The Way Back,7.308527043420903
+E::Imagenation_Abu_Dhabi,entite,Imagenation Abu Dhabi,0.0
+F::tt1591095,film,Insidious,7.986812699287867
+E::Oren_Peli,entite,Oren Peli,0.0
+E::Michelle_Williams_(actress),entite,Michelle Williams (actress),0.0
+F::tt0968264,film,The Conspirator,7.189737288803006
+F::tt1107319,film,Dirty Girl,4.741348602475895
+F::tt0926084,film,Harry Potter and the Deathly Hallows: Part 1,8.979687594299817
+F::tt1116184,film,Jackass 3D,8.06901754060763
+F::tt1183923,film,Welcome to the Rileys,4.624746058172765
+F::tt1001526,film,Megamind,8.50770371789282
+F::tt1055292,film,Life As We Know It,8.023705552540456
+E::Christina_Hendricks,entite,Christina Hendricks,0.0
+F::tt1245526,film,RED,7.855306874924338
+F::tt1228987,film,Let Me In,7.3828382355859405
+F::tt1536044,film,Paranormal Activity 2,8.249227795442431
+F::tt1477076,film,Saw: The Final Chapter,8.134019030057216
+F::tt0872230,film,My Soul to Take,7.297321772466374
+F::tt1423995,film,Stone,6.976795418259427
+F::tt1172991,film,The Company Men,6.688649100994489
+F::tt1212419,film,Hereafter,8.02200597633868
+F::tt1645089,film,Inside Job,6.896058713590805
+F::tt1366409,film,Miral,5.930610832067103
+E::Canal%2B,entite,Canal+,0.0
+F::tt1164999,film,Biutiful,7.4004997559801
+F::tt1423894,film,Barney's Version,6.927077706032858
+F::tt1183911,film,Mr. Nice,5.9299264980680455
+F::tt1440232,film,Little White Lies,7.686023446131268
+F::tt1320239,film,Burke & Hare,6.638408081227569
+F::tt1032825,film,The Other Woman,8.008600171761918
+F::tt0756727,film,Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him?),4.450249108319361
+F::tt1305797,film,Enthiran,7.7923916894982534
+F::tt0398286,film,Tangled,8.772171244574757
+F::tt1433108,film,Faster,7.363268281270897
+F::tt1231583,film,Due Date,8.325886633731757
+F::tt1126591,film,Burlesque,7.951918972258315
+F::tt1564585,film,Skyline,7.82491320469923
+F::tt0758752,film,Love & Other Drugs,8.012077633321676
+F::tt1458175,film,The Next Three Days,7.70883418407004
+F::tt1431181,film,Another Year,7.258260331609765
+F::tt0477080,film,Unstoppable,8.224806103185026
+F::tt1542344,film,127 Hours,7.552582078580854
+F::tt1405500,film,For Colored Girls,7.568201724066995
+E::Loretta_Devine,entite,Loretta Devine,0.0
+F::tt1270761,film,Don't Be Afraid of the Dark,7.568121524773223
+F::tt1213648,film,London Boulevard,6.6669023108207695
+F::tt1104001,film,TRON: Legacy,8.602128130043784
+F::tt0935075,film,Rabbit Hole,6.710037610147354
+F::tt1243957,film,The Tourist,8.445185847855653
+F::tt1320261,film,Gulliver's Travels,8.375449109123707
+F::tt0970866,film,Little Fockers,8.492272175789251
+F::tt1302067,film,Yogi Bear,8.304456362361252
+F::tt1341188,film,How Do You Know,7.687251593023887
+F::tt0947798,film,Black Swan,8.515613892320175
+F::tt1403865,film,True Grit,8.401877532187022
+E::Hailee_Steinfeld,entite,Hailee Steinfeld,0.0
+F::tt1555064,film,Country Strong,7.312371898799533
+E::Leighton_Meester,entite,Leighton Meester,0.0
+F::tt0964517,film,The Fighter,7.9713547615986675
+F::tt1032751,film,The Warrior's Way,7.044836335543368
+F::tt1120985,film,Blue Valentine,7.219223948820604
+F::tt1316622,film,Wrecked,3.9041743682841634
+F::tt1437366,film,Beyond,6.681248475556634
+E::Nordisk_Film,entite,Nordisk Film,0.0
+F::tt0479997,film,Season of the Witch,7.944975908412048
+F::tt0472399,film,The Mechanic,7.708172720453501
+F::tt1152398,film,Beastly,7.635137490191205
+F::tt0990407,film,The Green Hornet,8.357586601339467
+F::tt1411238,film,No Strings Attached,8.169616955288706
+E::Dana_E._Glauberman,entite,Dana E. Glauberman,0.0
+F::tt1578275,film,The Dilemma,7.826804478237198
+E::Lorne_Balfe,entite,Lorne Balfe,0.0
+F::tt0377981,film,Gnomeo & Juliet,8.278095791469
+F::tt1161864,film,The Rite,7.982486666566736
+F::tt1439572,film,Perfect Sense,5.958085848521085
+F::tt1464174,film,"Big Mommas: Like Father, Like Son",7.922286344401779
+F::tt1092026,film,Paul,7.989236400274189
+E::Chris_Dickens,entite,Chris Dickens,0.0
+F::tt1440161,film,A Little Bit of Heaven,6.112918880311619
+E::Rosemarie_DeWitt,entite,Rosemarie DeWitt,0.0
+F::tt1464540,film,I Am Number Four,8.159846297136218
+F::tt1502404,film,Drive Angry,7.461369464821053
+F::tt1401152,film,Unknown,8.116562575677431
+F::tt0881320,film,Sanctum,8.035867054611266
+F::tt0480687,film,Hall Pass,7.919918313881449
+F::tt1034389,film,The Eagle,7.43332235213541
+F::tt1265990,film,The Roommate,7.607377368708496
+F::tt1564367,film,Just Go with It,8.332273612867837
+F::tt1321860,film,The Beaver,5.987136925317962
+F::tt1477837,film,Cedar Rapids,6.836393875777056
+F::tt1702443,film,Justin Bieber: Never Say Never,7.993180225540674
+F::tt1482393,film,Beverly Hills Chihuahua 2,7.079181246047625
+F::tt1372686,film,Coriolanus,6.030438602423948
+F::tt0978764,film,Sucker Punch,7.95324007301497
+F::tt1385826,film,The Adjustment Bureau,8.106766556022757
+F::tt1229822,film,Jane Eyre,7.54046245867806
+F::tt1192628,film,Rango,8.390448642081257
+F::tt1217613,film,Battle: Los Angeles,8.306353724484078
+F::tt0945513,film,Source Code,8.168299138905546
+F::tt1440292,film,Submarine,5.936844866289244
+F::tt1486185,film,Red Riding Hood,7.9501805906884835
+F::tt1305591,film,Mars Needs Moms,7.590983954393418
+F::tt1189340,film,The Lincoln Lawyer,7.931523457425181
+F::tt1411704,film,Hop,8.264708581849092
+F::tt1324999,film,The Twilight Saga: Breaking Dawn - Part 1,8.852584806988602
+F::tt0810922,film,Take Me Home Tonight,6.840612141694025
+F::tt1416801,film,Kill the Irishman,6.0748873549978555
+F::tt1563738,film,One Day,7.773709179020973
+F::tt1219289,film,Limitless,8.209111241329627
+F::tt1606392,film,Win Win,7.02752838611828
+F::tt1067583,film,Water for Elephants,8.057499617804277
+F::tt1650043,film,Diary of a Wimpy Kid: Rodrick Rules,7.859842892314969
+F::tt0800369,film,Thor,8.652562146855
+E::Tom_Hiddleston,entite,Tom Hiddleston,0.0
+F::tt1240982,film,Your Highness,7.4170004066021535
+F::tt1262416,film,Scream 4,7.9873922244529645
+F::tt1596346,film,Soul Surfer,7.672919375468613
+F::tt1436562,film,Rio,8.685415456433114
+F::tt1334512,film,Arthur,7.66025245327262
+F::tt1680059,film,Born to Be Wild,6.888310099720238
+F::tt0993842,film,Hanna,7.804698664314784
+F::tt1486193,film,5 Days of War,4.242516582365605
+F::tt1787759,film,Madea's Big Happy Family,7.726022910080371
+F::tt1449283,film,Winnie the Pooh,7.160168292958512
+F::tt1596343,film,Fast Five,8.796669836275678
+F::tt1478338,film,Bridesmaids,8.45997044302866
+F::tt0844993,film,Hoodwinked Too! Hood VS. Evil,7.131035439452045
+F::tt1743720,film,The Greatest Movie Ever Sold,5.793756170433787
+F::tt1720254,film,Thank You,6.6127838567197355
+F::tt1787777,film,Page One: Inside the New York Times,5.633232054253471
+F::tt1683526,film,Detachment,4.861468694204957
+E::Bryan_Cranston,entite,Bryan Cranston,0.0
+F::tt1298650,film,Pirates of the Caribbean: On Stranger Tides,9.019412840153226
+E::Sam_Claflin,entite,Sam Claflin,0.0
+E::Walt_Disney_Studios_Motion_Pictures,entite,Walt Disney Studios Motion Pictures,0.0
+F::tt0478304,film,The Tree of Life,7.737782643629047
+F::tt0822847,film,Priest,7.8938124046085205
+F::tt1411697,film,The Hangover Part II,8.405612671975634
+F::tt1640459,film,Hobo with a Shotgun,5.874164533494664
+E::Magnet_Releasing,entite,Magnet Releasing,0.0
+F::tt0491152,film,Something Borrowed,7.777440692040023
+F::tt1302011,film,Kung Fu Panda 2,8.823273521141934
+F::tt1270798,film,X-Men: First Class,8.54854188462924
+F::tt1284575,film,Bad Teacher,8.33485065161138
+F::tt1297919,film,Blitz,5.8703307362986665
+F::tt1640484,film,Jumping the Broom,7.576463557531351
+F::tt1605783,film,Midnight in Paris,8.179319700440068
+F::tt1478964,film,Attack the Block,6.598208359072614
+F::tt1527186,film,Melancholia,7.338800963651411
+F::tt1535970,film,The Ledge,5.786031259027488
+F::tt1650062,film,Super 8,8.41513365155304
+E::Amblin_Entertainment,entite,Amblin Entertainment,0.0
+F::tt1399103,film,Transformers: Dark of the Moon,9.05066854378701
+F::tt1133985,film,Green Lantern,8.342128785133237
+F::tt1216475,film,Cars 2,8.748073541198416
+F::tt1554091,film,A Better Life,6.245328053426004
+F::tt1396218,film,Mr. Popper's Penguins,8.272680943425105
+F::tt1436559,film,"Love, Wedding, Marriage",3.139249217571607
+F::tt1583420,film,Larry Crowne,7.558232925663565
+F::tt1547230,film,Judy Moody and the Not Bummer Summer,7.151273387542857
+F::tt1645080,film,The Art of Getting By,6.148054505758786
+F::tt0458339,film,Captain America: The First Avenger,8.568869992639772
+E::Dominic_Cooper,entite,Dominic Cooper,0.0
+E::Jeffrey_Ford_(film_editor),entite,Jeffrey Ford (film editor),0.0
+F::tt1201607,film,Harry Potter and the Deathly Hallows: Part 2,9.127752515832974
+F::tt1222817,film,Zookeeper,8.230072605717345
+F::tt0472181,film,The Smurfs,8.751086033347143
+E::Sof%C3%ADa_Vergara,entite,Sofía Vergara,0.0
+E::Sony_Pictures_Animation,entite,Sony Pictures Animation,0.0
+F::tt0409847,film,Cowboys & Aliens,8.242596891714925
+F::tt1772240,film,Apollo 18,7.407610528846114
+F::tt1632708,film,Friends with Benefits,8.177489648426622
+F::tt1570728,film,"Crazy, Stupid, Love.",8.154883883838936
+F::tt1499658,film,Horrible Bosses,8.068185861746162
+F::tt1541995,film,Snow Flower and the Secret Fan,6.124579535140011
+F::tt1067774,film,Monte Carlo,7.241172786770047
+E::Selena_Gomez,entite,Selena Gomez,0.0
+F::tt1657507,film,Colombiana,7.785086661708074
+F::tt1934231,film,Delhi Belly,7.2561161466543815
+F::tt1540133,film,The Guard,7.29137493408423
+E::Reliance_Entertainment,entite,Reliance Entertainment,0.0
+F::tt1772230,film,1911,5.034820899070877
+F::tt0816462,film,Conan the Barbarian,7.688375509245664
+F::tt0873886,film,Red State,6.043237277549388
+F::tt1488555,film,The Change-Up,7.877661759501125
+F::tt1454029,film,The Help,8.094373721154165
+E::Octavia_Spencer,entite,Octavia Spencer,0.0
+F::tt1562568,film,Higher Ground,5.925174353951427
+F::tt1509767,film,The Three Musketeers,8.121476076033694
+E::Entertainment_One,entite,Entertainment One,0.0
+E::Luke_Evans_(actor),entite,Luke Evans (actor),0.0
+F::tt1622979,film,Final Destination 5,8.198348141490792
+F::tt1517489,film,Spy Kids: All the Time in the World,7.9322926525015625
+F::tt1438176,film,Fright Night,7.396587021661026
+E::Imogen_Poots,entite,Imogen Poots,0.0
+F::tt1637706,film,Our Idiot Brother,7.237382682545707
+F::tt1318514,film,Rise of the Planet of the Apes,8.683821396438503
+E::Peter_Chernin,entite,Peter Chernin,0.0
+F::tt1541160,film,Flypaper,6.497227466417266
+F::tt1622547,film,30 Minutes or Less,7.607963439830282
+F::tt1189073,film,The Skin I Live In,6.761541008859267
+F::tt0780504,film,Drive,7.8923997543697055
+E::FilmDistrict,entite,FilmDistrict,0.0
+F::tt1922612,film,Glee: The Concert Movie,7.270986994369552
+F::tt1716772,film,The Inbetweeners Movie,7.944609886993976
+F::tt1124035,film,The Ides of March,7.880773938241426
+F::tt0433035,film,Real Steel,8.476061018472656
+F::tt1598778,film,Contagion,8.138465627523907
+F::tt1306980,film,50/50,7.59315069450384
+E::Zene_Baker,entite,Zene Baker,0.0
+F::tt0466893,film,Margaret,4.667406252047724
+F::tt1586752,film,Machine Gun Preacher,6.402760577101681
+F::tt1498569,film,Restless,5.212893092660513
+F::tt1571222,film,A Dangerous Method,7.438732811200007
+F::tt1448755,film,Killer Elite,7.761755784657585
+E::Open_Road_Films,entite,Open Road Films,0.0
+F::tt1615147,film,Margin Call,7.290124556684266
+F::tt1634122,film,Johnny English Reborn,8.204333239451808
+F::tt1291584,film,Warrior,7.362804965666249
+E::Frank_Grillo,entite,Frank Grillo,0.0
+F::tt1600195,film,Abduction,7.91427520402492
+E::Lily_Collins,entite,Lily Collins,0.0
+F::tt1210166,film,Moneyball,8.04220609087117
+F::tt1564349,film,Dolphin Tale,7.979568390939227
+F::tt0770703,film,What's Your Number?,7.48324623121366
+F::tt0999913,film,Straw Dogs,7.0138665467993855
+E::Alexander_Skarsg%C3%A5rd,entite,Alexander Skarsgård,0.0
+F::tt1633356,film,Shark Night,7.005457565789767
+F::tt1033575,film,The Descendants,8.248569545554433
+F::tt1462041,film,Dream House,7.585487124786566
+F::tt1742650,film,I Don't Know How She Does It,7.485032466767266
+F::tt1242460,film,We Need to Talk About Kevin,6.7809608585202374
+F::tt1692486,film,Carnage,7.440957371038656
+F::tt1740710,film,Mere Brother Ki Dulhan,7.2564772062416765
+F::tt1788391,film,Kill List,5.234922031428193
+F::tt1214962,film,Seeking Justice,7.091870799580655
+F::tt1349451,film,Butter,5.2447865920155
+F::tt1720616,film,Friends with Kids,7.085883447470604
+F::tt1536048,film,W.E.,5.938739318587626
+F::tt1441952,film,Salmon Fishing in the Yemen,7.538632176160174
+E::Kristin_Scott_Thomas,entite,Kristin Scott Thomas,0.0
+F::tt1313139,film,The Oranges,5.563928202204849
+F::tt1407065,film,The Moth Diaries,3.5841049703994527
+E::Sarah_Gadon,entite,Sarah Gadon,0.0
+F::tt1674775,film,Keyhole,4.328196059948549
+F::tt1649780,film,"Peace, Love & Misunderstanding",5.732310109867311
+E::Elizabeth_Olsen,entite,Elizabeth Olsen,0.0
+F::tt0983193,film,The Adventures of Tintin,8.57047296963812
+F::tt0376136,film,The Rum Diary,7.380211241711606
+F::tt1637688,film,In Time,8.240375985137776
+F::tt1441326,film,Martha Marcy May Marlene,6.548812572251303
+F::tt1440345,film,This Must Be the Place,7.071549865879336
+F::tt1758692,film,Like Crazy,6.549291837010265
+F::tt0905372,film,The Thing,7.449149198026692
+F::tt1521197,film,Anonymous,7.187382147510939
+F::tt1068242,film,Footloose,7.803069956701176
+F::tt1674784,film,Trespass,6.982834952221643
+F::tt1389127,film,Texas Killing Fields,5.981020838098854
+E::Chlo%C3%AB_Grace_Moretz,entite,Chloë Grace Moretz,0.0
+F::tt1778304,film,Paranormal Activity 3,8.31324235256465
+F::tt1646980,film,The Double,6.567759222601551
+F::tt1053810,film,The Big Year,6.872062116825886
+F::tt1655420,film,My Week with Marilyn,7.54478337076046
+F::tt1723811,film,Shame,7.247818045824393
+E::James_Badge_Dale,entite,James Badge Dale,0.0
+E::Sean_Bobbitt,entite,Sean Bobbitt,0.0
+F::tt1204340,film,Tyrannosaur,4.348713647467753
+E::StudioCanal_UK,entite,StudioCanal UK,0.0
+E::Mathieu_Amalric,entite,Mathieu Amalric,0.0
+F::tt1253864,film,Immortals,8.355842184494417
+F::tt0970179,film,Hugo,8.26897595514683
+F::tt1268799,film,A Very Harold & Kumar Christmas,7.548846347867479
+F::tt1515091,film,Sherlock Holmes: A Game of Shadows,8.524545405458454
+F::tt0471042,film,Tower Heist,8.184494457735976
+F::tt1719071,film,Another Happy Day,5.551069213452034
+F::tt1204342,film,The Muppets,8.217968601637248
+F::tt1675192,film,Take Shelter,6.491265578033136
+F::tt1402488,film,Happy Feet Two,8.177266507051884
+F::tt1506999,film,Haywire,7.523390121165725
+F::tt1748197,film,Setup,6.328009581914159
+E::Cheetah_Vision,entite,Cheetah Vision,0.0
+F::tt0810913,film,Jack and Jill,8.175145750084512
+F::tt1412386,film,The Best Exotic Marigold Hotel,8.136200865487908
+E::Ben_Davis_(cinematographer),entite,Ben Davis (cinematographer),0.0
+F::tt1640548,film,Rampart,5.987894968868316
+E::Millennium_Entertainment,entite,Millennium Entertainment,0.0
+E::Gaumont_Film_Company,entite,Gaumont Film Company,0.0
+F::tt1802197,film,The Lady,6.575139561633823
+F::tt1839596,film,Rockstar,7.293583513496117
+E::Eros_International,entite,Eros International,0.0
+F::tt1616195,film,J. Edgar,7.927401316968112
+F::tt1615918,film,Alvin and the Chipmunks: Chipwrecked,8.53490831928976
+F::tt1229238,film,Mission: Impossible - Ghost Protocol,8.841805663354288
+E::Skydance_Productions,entite,Skydance Productions,0.0
+F::tt1625346,film,Young Adult,7.360574992576026
+F::tt1568911,film,War Horse,8.249405983703646
+E::Benedict_Cumberbatch,entite,Benedict Cumberbatch,0.0
+F::tt1366344,film,The Sitter,7.543350096026848
+F::tt1598822,film,New Year's Eve,8.152424844317569
+F::tt0477302,film,Extremely Loud & Incredibly Close,7.74231562556701
+F::tt1568346,film,The Girl with the Dragon Tattoo,8.366642253252326
+F::tt1093357,film,The Darkest Hour,7.810412558256379
+F::tt1071875,film,Ghost Rider: Spirit of Vengeance,8.173819337495923
+F::tt1007029,film,The Iron Lady,8.0605342844697
+F::tt1602098,film,Albert Nobbs,6.750880663986217
+F::tt1389137,film,We Bought a Zoo,8.079477337546441
+F::tt1701210,film,Black Gold,6.7360776370039455
+F::tt1714209,film,In the Land of Blood and Honey,5.482697830217844
+F::tt1568338,film,Man on a Ledge,7.664841113135675
+F::tt1496025,film,Underworld: Awakening,8.204425702485374
+F::tt1598828,film,One for the Money,7.566952459191868
+F::tt0485985,film,Red Tails,7.702132089123908
+F::tt1397514,film,Journey 2: The Mysterious Island,8.551075025365568
+F::tt1456635,film,Goon,6.811840527931308
+F::tt1601913,film,The Grey,7.888057733939043
+E::Scott_Free_Productions,entite,Scott Free Productions,0.0
+F::tt1560985,film,The Devil Inside,8.007570653831724
+F::tt1524137,film,Contraband,7.800029359244134
+F::tt1849718,film,Agneepath,7.6904441774256656
+F::tt1655460,film,Wanderlust,7.383095743546985
+F::tt1599348,film,Safe House,8.318222418375683
+F::tt1596350,film,This Means War,8.195829266103841
+F::tt1596365,film,The Woman in Black,8.106295414640371
+F::tt1606389,film,The Vow,8.292509860039756
+F::tt1706593,film,Chronicle,8.161368002234974
+F::tt1430615,film,Big Miracle,7.3930346748884
+F::tt1838544,film,Gone,7.257683109743689
+F::tt1603257,film,ATM,3.4785664955938436
+F::tt1781840,film,Jayne Mansfield's Car,4.171316824656572
+F::tt1945062,film,About Cherry,3.477555332198981
+F::tt0401729,film,John Carter,8.453531000515715
+E::Taylor_Kitsch,entite,Taylor Kitsch,0.0
+F::tt1646987,film,Wrath of the Titans,8.478566495593844
+F::tt1636826,film,Project X,8.0
+F::tt1507563,film,Dark Tide,5.635759114793188
+F::tt1667353,film,Mirror Mirror,8.262495043803337
+F::tt1232829,film,21 Jump Street,8.304458919635994
+F::tt1392170,film,The Hunger Games,8.839610447411644
+E::Liam_Hemsworth,entite,Liam Hemsworth,0.0
+F::tt1486192,film,The Raven,7.472138214618109
+E::Lucas_Vidal,entite,Lucas Vidal,0.0
+F::tt1430626,film,The Pirates! In an Adventure with Scientists!,8.073125549953794
+F::tt0763831,film,A Thousand Words,7.34329585956699
+F::tt1482459,film,The Lorax,8.542626671227621
+F::tt1748179,film,Red Lights,7.131976921751774
+F::tt0455323,film,Being Flynn,5.73251598847539
+F::tt1821480,film,Kahaani,7.204119982655925
+E::Viacom_18_Motion_Pictures,entite,Viacom 18 Motion Pictures,0.0
+F::tt1440732,film,Bel Ami,6.919248689504396
+F::tt1276419,film,A Royal Affair,6.880510223083509
+E::Alicia_Vikander,entite,Alicia Vikander,0.0
+F::tt1867093,film,The Samaritan,3.401572845676446
+F::tt1259521,film,The Cabin in the Woods,7.822730727829484
+F::tt0848228,film,The Avengers,9.181717255593462
+F::tt1440129,film,Battleship,8.481479155002104
+F::tt1605630,film,American Reunion,8.371048612435237
+F::tt1195478,film,The Five-Year Engagement,7.731667325900688
+F::tt1656190,film,Safe,7.605802486333362
+E::IM_Global,entite,IM Global,0.0
+F::tt0383010,film,The Three Stooges,7.738933493557032
+F::tt1327194,film,The Lucky One,7.997199073083021
+F::tt1366365,film,The Cold Light of Day,7.22694985450031
+F::tt1592525,film,Lockout,7.507910222542024
+F::tt1859650,film,To Rome with Love,7.864777277747814
+F::tt1704573,film,Bernie,6.96409314231509
+F::tt1409024,film,Men in Black 3,8.79520322497018
+F::tt1480656,film,Cosmopolis,6.7827273928532845
+F::tt1735898,film,Snow White and the Huntsman,8.598352709869284
+F::tt1077368,film,Dark Shadows,8.390099520935538
+F::tt1446714,film,Prometheus,8.605488361620033
+F::tt1714203,film,Piranha 3DD,6.929098349191687
+F::tt1645170,film,The Dictator,8.25377288903005
+F::tt1586265,film,What to Expect When You're Expecting,7.901458321396112
+F::tt1748122,film,Moonrise Kingdom,7.834186426697439
+F::tt0337692,film,On the Road,6.9437080492309535
+F::tt1991245,film,Chernobyl Diaries,7.257988684752597
+F::tt2345561,film,Grandmaster,5.113943352306837
+F::tt1866249,film,The Sessions,6.960867217280658
+F::tt1656186,film,Stolen,6.323573214922897
+F::tt0948470,film,The Amazing Spider-Man,8.876342484277837
+F::tt1667889,film,Ice Age: Continental Drift,8.94312079363826
+F::tt1217209,film,Brave,8.731575234164756
+F::tt1637725,film,Ted,8.739863607728381
+F::tt1611224,film,Abraham Lincoln: Vampire Hunter,8.050244918413316
+F::tt1915581,film,Magic Mike,8.223292299191591
+F::tt1277953,film,Madagascar 3: Europe's Most Wanted,8.873274829299794
+F::tt1336608,film,Rock of Ages,7.77392250991334
+F::tt1132449,film,Lay the Favorite,6.1977454868199615
+F::tt1232200,film,That's My Boy,7.7638648163240624
+F::tt1307068,film,Seeking a Friend for the End of the World,6.9839098163598425
+F::tt1566501,film,For Greater Glory - The True Story of Cristiada,6.983303535582603
+F::tt1716777,film,People Like Us,7.09463803614913
+F::tt2215719,film,Katy Perry: Part of Me,7.514905612583238
+F::tt2077833,film,Rowdy Rathore,7.491361693834273
+F::tt1924394,film,The Angels' Share,6.8472027961759565
+F::tt1345836,film,The Dark Knight Rises,9.03540536057113
+E::Anne_Hathaway,entite,Anne Hathaway,0.0
+F::tt1298649,film,The Watch,7.8342163019121465
+F::tt1615065,film,Savages,7.918900947824006
+F::tt1800741,film,Step Up Revolution,8.147585888841682
+F::tt1680045,film,360,6.221135312976
+F::tt1839654,film,The Magic of Belle Isle,5.010249059772917
+F::tt1839492,film,Ruby Sparks,6.960388144315866
+F::tt2168910,film,Cocktail,7.27415784926368
+F::tt1194173,film,The Bourne Legacy,8.441809683176597
+F::tt1547234,film,Premium Rush,7.492531297624043
+F::tt1386703,film,Total Recall,8.29842091085635
+F::tt1462769,film,The Odd Life of Timothy Green,7.714789591700476
+F::tt1764651,film,The Expendables 2,8.494952048746732
+F::tt1623288,film,ParaNorman,8.029949205862529
+F::tt0431021,film,The Possession,7.931692118022329
+F::tt1790886,film,The Campaign,8.020807556075917
+F::tt1433822,film,The Apparition,6.983513166416317
+F::tt1212450,film,Lawless,7.729784836996171
+E::Jason_Clarke_(actor),entite,Jason Clarke (actor),0.0
+E::Megan_Ellison,entite,Megan Ellison,0.0
+F::tt2023453,film,Diary of a Wimpy Kid: Dog Days,7.887122958493303
+F::tt1535438,film,Hope Springs,8.057974225772673
+F::tt1920849,film,Bachelorette,7.077293541887847
+F::tt1996264,film,"For a Good Time, Call...",6.094806764799897
+F::tt1990314,film,Robot & Frank,6.521796612976269
+F::tt1876451,film,Sparkle,7.391596090838493
+F::tt2106476,film,The Hunt,7.225309281725863
+F::tt2097307,film,Hit & Run,7.158362492095249
+F::tt1925431,film,Fire with Fire,6.666159258704349
+F::tt1343727,film,Dredd,7.613183456784116
+F::tt1374992,film,Upside Down,6.9088320476952125
+F::tt1276104,film,Looper,7.672485777576998
+F::tt1764183,film,Arbitrage,7.550045494938213
+F::tt1764234,film,Killing Them Softly,7.578988166870896
+E::Scoot_McNairy,entite,Scoot McNairy,0.0
+F::tt1560747,film,The Master,7.451142342926008
+F::tt1491044,film,The Iceman,6.294288283292686
+F::tt1855325,film,Resident Evil: Retribution,8.380499327672801
+F::tt0837562,film,Hotel Transylvania,8.554338436695671
+F::tt1855199,film,End of Watch,7.682383231969446
+F::tt1649419,film,The Impossible,8.255933391476411
+F::tt1496422,film,The Paperboy,6.131576323384458
+F::tt1582507,film,House at the End of the Street,7.646277546818367
+F::tt1870529,film,Won't Back Down,6.72513982929104
+F::tt1397280,film,Taken 2,8.575351028138828
+F::tt1045658,film,Silver Linings Playbook,8.31331602088573
+F::tt1840417,film,The Words,7.121607801043602
+F::tt1872818,film,Liberal Arts,5.51500571171901
+F::tt2063781,film,Smashed,5.575876856071949
+E::Aaron_Paul,entite,Aaron Paul,0.0
+F::tt1659337,film,The Perks of Being a Wallflower,7.523746466811565
+F::tt1931533,film,Seven Psychopaths,7.288299785956444
+F::tt1781769,film,Anna Karenina,7.838402923023627
+F::tt1531901,film,Byzantium,4.9505449615967185
+F::tt1731697,film,The Lords of Salem,6.066654597299374
+F::tt2205697,film,Stuck in Love,4.908865530014975
+F::tt1981677,film,Pitch Perfect,8.062019202750546
+F::tt0857190,film,The Sweeney,6.798937847652084
+F::tt1441951,film,Quartet,7.774665096923434
+F::tt1780762,film,Aftershock,4.767230098110718
+F::tt1713476,film,The Bay,4.4866854545841965
+F::tt1047011,film,Song for Marion,6.22975707597628
+F::tt2103264,film,Emperor,6.524560330972016
+F::tt2082197,film,Barfi,6.4479133567387805
+F::tt2091473,film,Promised Land,6.91055973608056
+F::tt1748227,film,The Collection,6.835186751370994
+F::tt1074638,film,Skyfall,9.044759600815436
+F::tt0938330,film,Silent Hill: Revelation 3D,7.718524905978444
+E::Kit_Harington,entite,Kit Harington,0.0
+F::tt1142977,film,Frankenweenie,7.547624435648079
+F::tt1024648,film,Argo,8.36609431575422
+F::tt1663143,film,Fun Size,7.057565771056292
+F::tt2109184,film,Paranormal Activity 4,8.154782922665019
+F::tt1371111,film,Cloud Atlas,8.115553493885113
+F::tt1907731,film,Nobody Walks,4.397853141088609
+F::tt1648179,film,Here Comes the Boom,7.863918398826027
+F::tt1712170,film,Alex Cross,7.482204941376132
+F::tt1714866,film,Midnight's Children,5.946501390569588
+F::tt1659343,film,Universal Soldier: Day of Reckoning,6.146843101940498
+E::Sony_Pictures_Worldwide_Acquisitions,entite,Sony Pictures Worldwide Acquisitions,0.0
+F::tt0903624,film,The Hobbit: An Unexpected Journey,9.009069793732131
+F::tt1673434,film,The Twilight Saga: Breaking Dawn - Part 2,8.918554530550274
+F::tt1234719,film,Red Dawn,7.651343763919696
+F::tt0443272,film,Lincoln,8.439795878437657
+F::tt1446192,film,Rise of the Guardians,8.487055851685616
+F::tt1772341,film,Wreck-It Ralph,8.673226377545106
+F::tt1907668,film,Flight,8.208904361470513
+F::tt0454876,film,Life of Pi,8.784629105424754
+F::tt1258972,film,The Man with the Iron Fists,7.19336242081242
+F::tt1667310,film,Deadfall,4.821847472659522
+F::tt0975645,film,Hitchcock,7.372369550730447
+F::tt2023690,film,Sightseers,4.790861963125431
+F::tt1836808,film,Great Expectations,5.412722557118457
+F::tt2083379,film,A Dark Truth,3.7596678446896306
+F::tt1853728,film,Django Unchained,8.628765058259896
+F::tt0790724,film,Jack Reacher,8.339134489467472
+F::tt1694020,film,The Guilt Trip,7.621837879263678
+F::tt1707386,film,Les Misérables,8.645235315451608
+F::tt1477855,film,Hyde Park on Hudson,6.9487846468824
+F::tt1047540,film,Parental Guidance,8.078356142869639
+F::tt1758830,film,This Is 40,7.944772693874639
+F::tt1790885,film,Zero Dark Thirty,8.123265817071406
+F::tt2103217,film,Maniac,4.492494983343012
+F::tt1428538,film,Hansel & Gretel: Witch Hunters,8.351803020249605
+F::tt1308729,film,Bullet to the Head,6.977258386818705
+F::tt1572315,film,Texas Chainsaw 3D,7.674327769664983
+F::tt1588173,film,Warm Bodies,8.068114074730616
+F::tt1321870,film,Gangster Squad,8.022019467633633
+F::tt1333125,film,Movie 43,7.511067297053568
+F::tt1235522,film,Broken City,7.294491886255142
+F::tt1904996,film,Parker,7.664798378006448
+F::tt2101441,film,Spring Breakers,7.50139182908485
+F::tt2023587,film,Mama,8.165831016841906
+F::tt2243537,film,A Haunted House,7.779175577196257
+F::tt1922685,film,Phantom,6.014767856573839
+E::William_Fichtner,entite,William Fichtner,0.0
+F::tt1924396,film,The Best Offer,7.284563212934761
+F::tt1196948,film,Charlie Countryman,4.066325925362038
+F::tt1606378,film,A Good Day to Die Hard,8.483807144078927
+F::tt1595656,film,To the Wonder,5.769092873459406
+F::tt0765446,film,Escape from Planet Earth,7.872725105646059
+F::tt1351685,film,Jack the Giant Slayer,8.295979435537737
+F::tt1682180,film,Stoker,7.081974924574039
+F::tt2053463,film,Side Effects,7.801902601299789
+F::tt2024432,film,Identity Thief,8.24046190637444
+F::tt1559547,film,Beautiful Creatures,7.778528473938314
+F::tt1702439,film,Safe Haven,7.989423741415994
+F::tt0882977,film,Snitch,7.632765562203431
+F::tt2387433,film,Dark Skies,7.400957679366224
+F::tt2034139,film,The Last Exorcism Part II,7.1812518015648665
+F::tt2244901,film,I Give It a Year,7.450782516212721
+F::tt2377938,film,Special 26,7.2552725051033065
+F::tt0481499,film,The Croods,8.767288679008143
+F::tt1924429,film,Trance,7.384918883340457
+F::tt1623205,film,Oz: The Great and Powerful,8.691849052958286
+F::tt1583421,film,G.I. Joe: Retaliation,8.570398475583264
+F::tt1517260,film,The Host,7.8015902930625565
+F::tt1827578,film,The End of Love,3.9204364065507584
+F::tt1684233,film,Welcome to the Punch,3.988870966064645
+E::Worldview_Entertainment,entite,Worldview Entertainment,0.0
+F::tt1817273,film,The Place Beyond the Pines,7.550052250702933
+F::tt2101341,film,Dead Man Down,7.2570672292136305
+F::tt1711425,film,21 & Over,7.68183501850603
+E::Miles_Teller,entite,Miles Teller,0.0
+F::tt2018086,film,Camille Claudel 1915,5.063933524163039
+F::tt2302755,film,Olympus Has Fallen,8.20689503394449
+F::tt2032557,film,The Reluctant Fundamentalist,5.715614810401085
+F::tt1763264,film,No One Lives,4.874586174995811
+F::tt0790628,film,The Incredible Burt Wonderstone,7.438350568203009
+F::tt1814621,film,Admission,7.2552725051033065
+F::tt1911644,film,The Call,7.836149210488716
+F::tt0795461,film,Scary Movie 5,7.894198299736115
+F::tt1300854,film,Iron Man 3,9.084733522687404
+F::tt1483013,film,Oblivion,8.456621936354436
+F::tt1931435,film,The Big Wedding,7.338841768973093
+F::tt0453562,film,42,7.977815999611086
+F::tt1288558,film,Evil Dead,7.989195894764988
+F::tt2103267,film,Adore,5.503766176721026
+F::tt2209418,film,Before Midnight,7.048304617859019
+F::tt1980209,film,Pain & Gain,7.935382758624584
+F::tt1408101,film,Star Trek Into Darkness,8.669656414449882
+F::tt1343092,film,The Great Gatsby,8.54535712426654
+F::tt1670345,film,Now You See Me,8.070772381858271
+F::tt1602613,film,Only God Forgives,7.0144107752285905
+F::tt1815862,film,After Earth,8.387110519008823
+F::tt1905041,film,Fast & Furious 6,8.896900745167853
+F::tt1869716,film,The East,6.380484399401288
+F::tt1935179,film,Mud,7.334206374130536
+F::tt1951261,film,The Hangover Part III,8.55870865691217
+F::tt0848537,film,Epic,8.42882560548115
+F::tt1291580,film,Behind the Candelabra,7.193124598354461
+F::tt2347569,film,Frances Ha,6.609575841938926
+F::tt1932767,film,What Maisie Knew,6.02794905039847
+F::tt1893256,film,Hummingbird,6.921836502211649
+F::tt1821641,film,The Congress,5.658788612880422
+E::Max_Richter,entite,Max Richter,0.0
+F::tt2184339,film,The Purge,7.950990658841529
+F::tt2617456,film,Superman: Unbound,6.464752816402704
+F::tt2055765,film,The English Teacher,5.020402720983878
+F::tt2406252,film,Venus in Fur,5.534258429548778
+F::tt0770828,film,Man of Steel,8.82141232403436
+F::tt0884726,film,Legends of Oz: Dorothy's Return,7.270958813424673
+F::tt1453405,film,Monsters University,8.871315789204372
+F::tt0816711,film,World War Z,8.725801412003241
+F::tt1690953,film,Despicable Me 2,8.987112716301084
+F::tt2132285,film,The Bling Ring,7.2820719754099255
+E::A24_Films,entite,A24 Films,0.0
+F::tt1245492,film,This Is the End,8.100512949677256
+F::tt2234155,film,The Internship,7.643452676486188
+F::tt2334879,film,White House Down,8.312530102809538
+F::tt2404463,film,The Heat,8.200506262634992
+F::tt1727388,film,The Way Way Back,7.365462750150814
+F::tt2359810,film,Raanjhanaa,7.2552725051033065
+F::tt0790736,film,R.I.P.D.,7.7899225140274835
+F::tt1210819,film,The Lone Ranger,7.950802385216612
+F::tt1650554,film,Kick-Ass 2,7.7831886910752575
+F::tt1663662,film,Pacific Rim,8.610237271642694
+F::tt1430132,film,The Wolverine,8.61850901313011
+F::tt2016940,film,Man of Tai Chi,6.312799357237748
+F::tt1480295,film,Killing Season,4.6007660395352294
+F::tt2017020,film,The Smurfs 2,8.540872538885665
+F::tt1860353,film,Turbo,8.45112709981214
+F::tt1213663,film,The World's End,7.663599989652819
+F::tt2191701,film,Grown Ups 2,8.392669308744846
+F::tt2292959,film,The Canyons,4.754539444397008
+F::tt1758795,film,The To Do List,6.552208740178599
+F::tt1457767,film,The Conjuring,8.502427312548924
+F::tt2013293,film,The Wind Rises,8.071633140483586
+F::tt1951181,film,The Immigrant,6.768466865206006
+F::tt2388637,film,Ain't Them Bodies Saints,6.013361013609675
+F::tt2334649,film,Fruitvale Station,7.240195428744647
+F::tt2334873,film,Blue Jasmine,7.996538880376521
+F::tt1487931,film,Khumba,7.434367277537883
+F::tt0469021,film,Alan Partridge: Alpha Papa,6.991226075692495
+F::tt2005374,film,The Frozen Ground,6.740121865667848
+F::tt2356180,film,Bhaag Milkha Bhaag,7.3979400086720375
+F::tt1535108,film,Elysium,8.45657963525466
+F::tt1854564,film,Percy Jackson: Sea of Monsters,8.241991382066917
+F::tt1426329,film,Lovelace,6.200188706928633
+F::tt1706620,film,Snowpiercer,7.938314097107035
+F::tt1413495,film,Paranoia,7.139407243014421
+F::tt2357129,film,Jobs,7.555474259876636
+F::tt2194499,film,About Time,7.940020393787454
+F::tt1538403,film,The Mortal Instruments: City of Bones,7.956962410309784
+F::tt1327773,film,The Butler,8.06416652102796
+F::tt1272878,film,2 Guns,8.12037783259235
+E::Bill_Paxton,entite,Bill Paxton,0.0
+F::tt1723121,film,We're the Millers,8.431354304478749
+F::tt2218003,film,Closed Circuit,6.759698130953095
+F::tt2167202,film,Getaway,7.021269450026323
+F::tt1691917,film,Planes,8.342005383983754
+F::tt1985019,film,Austenland,6.334260889626815
+F::tt2294677,film,In a World...,6.471863839805656
+F::tt1714206,film,The Spectacular Now,6.835982813560678
+F::tt2265398,film,Drinking Buddies,5.53572566771518
+F::tt1709143,film,The Last Days on Mars,4.38172861853511
+F::tt1747958,film,Blood Ties,6.383002007537309
+F::tt2112124,film,Chennai Express,7.7923916894982534
+F::tt1454468,film,Gravity,8.855151154795118
+F::tt1450321,film,Filth,6.959721604022895
+F::tt1411250,film,Riddick,7.992718257821025
+F::tt1645131,film,Romeo & Juliet,6.065443392831679
+F::tt1979320,film,Rush,7.955435776812904
+F::tt2002718,film,Machete Kills,7.176327479952669
+F::tt1532958,film,Battle of the Year,7.2187842736644265
+F::tt1985966,film,Cloudy with a Chance of Meatballs 2,8.395124702528689
+F::tt2404311,film,The Family,7.566958391987962
+F::tt1758595,film,Diana,7.337784032034195
+F::tt1821549,film,Nebraska,7.246865557186023
+F::tt1392214,film,Prisoners,8.08681057590579
+F::tt2364841,film,Runner Runner,7.796689801340575
+F::tt0790636,film,Dallas Buyers Club,7.741925584493566
+F::tt2210834,film,Jimmy P.,4.481198896551556
+F::tt2171867,film,Empire State,6.5610232274725275
+E::Lionsgate_Films,entite,Lionsgate Films,0.0
+F::tt1171222,film,Baggage Claim,7.351342243471504
+F::tt2350496,film,The Lunchbox,6.626868899270666
+F::tt2343793,film,Third Person,6.242839716954524
+F::tt1980929,film,Begin Again,7.802533333201297
+F::tt2404181,film,Belle,7.217627632433541
+F::tt1663207,film,Life of Crime,5.423986001802592
+F::tt2172985,film,The Art of the Steal,4.8066208304825055
+F::tt2390361,film,Enough Said,7.402929458245118
+F::tt1196956,film,One Chance,7.037443789688592
+F::tt2511428,film,Cold Comes the Night,4.229707433460072
+F::tt1486834,film,What If,6.89470365260923
+F::tt2380331,film,Words and Pictures,6.524559292692021
+F::tt2024544,film,12 Years a Slave,8.2718416065365
+F::tt1981115,film,Thor: The Dark World,8.809271033057932
+F::tt1731141,film,Ender's Game,8.098772406719917
+F::tt2042568,film,Inside Llewyn Davis,7.517661874222616
+F::tt1211956,film,Escape Plan,8.089605277683036
+F::tt2193215,film,The Counselor,7.851315439398761
+F::tt1535109,film,Captain Phillips,7.977723605288848
+F::tt1786751,film,CBGB,4.606381365110605
+F::tt1311060,film,A.C.O.D.,5.244784120297302
+F::tt1939659,film,Carrie,7.915897105191463
+F::tt1204975,film,Last Vegas,8.128407185472142
+F::tt2387559,film,Delivery Man,7.7089653900206105
+F::tt2278871,film,Blue Is the Warmest Color,7.0071370327607845
+F::tt2017038,film,All Is Lost,6.785950219215856
+F::tt1981107,film,The Young and Prodigious T.S. Spivet,6.977485317977314
+F::tt1837703,film,The Fifth Estate,6.932220419996842
+F::tt1621039,film,Free Birds,8.041392685158225
+F::tt3063516,film,Bad Grandpa,8.18136198844049
+F::tt2345112,film,Parkland,5.81534592992963
+F::tt1839642,film,The Face of Love,5.544075489334723
+F::tt1715336,film,Mindscape,6.079181246047625
+F::tt1657510,film,Gimme Shelter,6.133510167343209
+F::tt1321511,film,Oldboy,6.686727586607762
+F::tt1951264,film,The Hunger Games: Catching Fire,8.928100478703506
+F::tt2294629,film,Frozen,9.105244079667878
+F::tt2140373,film,Saving Mr. Banks,8.051324584785043
+F::tt2083355,film,The Best Man Holiday,7.855065817346248
+F::tt2576852,film,The Tale of the Princess Kaguya,7.383568214411025
+F::tt1462411,film,Big Sur,4.526610626653219
+F::tt1425922,film,Black Nativity,6.846225059597803
+F::tt2402105,film,Dom Hemingway,5.7189258114954935
+F::tt0816442,film,The Book Thief,7.884151179337839
+F::tt2312718,film,Homefront,7.634062910795334
+F::tt2431286,film,Philomena,8.000563660989812
+F::tt2215477,film,Goliyon Ki Raasleela Ram-Leela,7.505149978319906
+F::tt1833673,film,Dhoom 3,7.959041392321094
+F::tt1170358,film,The Hobbit: The Desolation of Smaug,8.981546805045236
+F::tt1335975,film,47 Ronin,8.178869007387608
+F::tt1661382,film,Grudge Match,7.65231655755253
+F::tt1762399,film,Walking With Dinosaurs,8.102250199796995
+F::tt0993846,film,The Wolf of Wall Street,8.593286835898272
+F::tt1229340,film,Anchorman 2: The Legend Continues,8.239672324178438
+F::tt1700845,film,The Invisible Woman,6.091404543365835
+F::tt0359950,film,The Secret Life of Walter Mitty,8.27446572420033
+F::tt2058107,film,The Railway Man,7.348484444659061
+F::tt1967545,film,Labor Day,7.306978255734383
+F::tt1798709,film,Her,7.675331457367167
+F::tt1322269,film,August: Osage County,7.870339148431794
+F::tt1206543,film,Out of the Furnace,7.187520720836463
+F::tt1800241,film,American Hustle,8.3999708900354
+F::tt2316411,film,Enemy,6.531060515522545
+F::tt2304771,film,Mandela: Long Walk to Freedom,7.43663963169266
+F::tt1091191,film,Lone Survivor,8.174047011411753
+F::tt1376213,film,The Adventurer: The Curse of the Midas Box,3.8061121101690913
+F::tt2382009,film,Nymphomaniac: Vol. II,6.347752783023823
+F::tt2752758,film,Devil's Due,7.561506555990477
+F::tt1234721,film,RoboCop,8.385050029531104
+F::tt1418377,film,"I, Frankenstein",7.8522029327535225
+F::tt1205537,film,Jack Ryan: Shadow Recruit,7.7037134877529745
+F::tt2177771,film,The Monuments Men,8.190286963534783
+F::tt2333804,film,The Zero Theorem,5.886888740012022
+F::tt1408253,film,Ride Along,8.187514570167812
+F::tt1043726,film,The Legend of Hercules,7.787314872903265
+F::tt1224378,film,Forbidden Kingdom,7.538977153733134
+F::tt1800246,film,That Awkward Moment,7.415792422861673
+F::tt2024469,film,Non-Stop,8.347933898966714
+F::tt2473682,film,Paranormal Activity: The Marked Ones,7.936324562012866
+F::tt2870708,film,Wish I Was Here,6.739041928267141
+F::tt1969062,film,Infinitely Polar Bear,6.155534917015807
+F::tt1571249,film,The Skeleton Twins,6.722988205057411
+F::tt2182972,film,Song One,4.508543185258071
+F::tt1921064,film,Pompeii,8.071261889133368
+F::tt2012665,film,Repentance,6.075405336404531
+F::tt0864835,film,Mr. Peabody & Sherman,8.43602331638618
+F::tt2278388,film,The Grand Budapest Hotel,8.242045030351907
+F::tt1490017,film,The Lego Movie,8.671321618186415
+F::tt1837709,film,Winter's Tale,7.4885539736968445
+F::tt2483260,film,Tinker Bell and the Pirate Fairy,7.307496037913213
+F::tt2172934,film,3 Days to Kill,7.72096922248476
+F::tt2316801,film,Beauty and the Beast,7.691081492122969
+F::tt3060952,film,Justice League: War,6.712256049106926
+F::tt1826590,film,About Last Night,7.690219868078843
+F::tt2318092,film,Endless Love,7.532473079049769
+F::tt3210686,film,Son of God,7.8312301038203636
+F::tt2212008,film,The Bag Man,4.752616886120886
+F::tt2494384,film,Aloft,4.724980002730992
+F::tt1253863,film,300: Rise of an Empire,8.528376774456571
+F::tt1959490,film,Noah,8.559472679727062
+F::tt1441395,film,Under the Skin,6.730802536887986
+F::tt1843866,film,Captain America: The Winter Soldier,8.854164233347579
+F::tt2369135,film,Need for Speed,8.308089601480896
+F::tt0458413,film,A Long Way Down,6.855903430111528
+F::tt1742334,film,Sabotage,7.243249386993723
+F::tt2281587,film,Muppets Most Wanted,7.905165777417161
+F::tt1609479,film,Better Living Through Chemistry,4.875888529793606
+F::tt1840309,film,Divergent,8.460518826863087
+F::tt2357291,film,Rio 2,8.69913364606352
+F::tt2771372,film,Veronica Mars,6.542218608659062
+F::tt2265171,film,The Raid 2,6.419494623199564
+F::tt2465140,film,The Single Moms Club,7.21319572847036
+F::tt2910814,film,The Signal,5.7787993130435105
+F::tt2495104,film,Parts Per Billion,7.176091259055681
+F::tt1872181,film,The Amazing Spider-Man 2,8.848630845119986
+F::tt1825157,film,The Double,5.301910719829358
+F::tt2209764,film,Transcendence,8.013002722612148
+F::tt2382396,film,Joe,6.373916893700216
+F::tt2203939,film,The Other Woman,8.293983589183641
+F::tt2235779,film,The Quiet Ones,7.251269875021081
+F::tt2223990,film,Draft Day,7.459861890300362
+F::tt2692904,film,Locke,6.666077847246061
+F::tt1929263,film,Heaven is for Real,8.005750737425474
+F::tt1430612,film,Brick Mansions,7.838199233816284
+F::tt2624412,film,Boulevard,5.1008872548535935
+F::tt1100089,film,Foxcatcher,7.0826525492160695
+F::tt1587310,film,Maleficent,8.879978364229979
+F::tt0831387,film,Godzilla,8.723518118106822
+F::tt1877832,film,X-Men: Days of Future Past,8.873821916677867
+F::tt1631867,film,Edge of Tomorrow,8.568836569280682
+F::tt3729920,film,The Disappearance of Eleanor Rigby: Them,5.993439316843369
+F::tt2345737,film,The Rover,6.360862728931277
+F::tt2172584,film,Maps to the Stars,6.126574570732567
+F::tt1605717,film,Frank,5.809684934989843
+F::tt1464191,film,Decoding Annie Parker,4.684755622108624
+F::tt2463288,film,Walk of Shame,4.772387726203612
+F::tt1976000,film,The Two Faces of January,6.653932170455608
+F::tt2004420,film,Neighbors,8.428389786138998
+F::tt1647668,film,Million Dollar Arm,7.583285250058645
+F::tt2319580,film,The Grand Seduction,6.5352963991331965
+F::tt2883512,film,Chef,7.66245499454325
+F::tt1086772,film,Blended,8.091648002953251
+F::tt1179031,film,Cold in July,5.630852807804807
+F::tt2398231,film,The Homesman,6.536918479965277
+F::tt2720680,film,The Salvation,7.623972512016996
+F::tt1646971,film,How to Train Your Dragon 2,8.784705032648432
+F::tt1065073,film,Boyhood,7.646883831622578
+F::tt2109248,film,Transformers: Age of Extinction,9.037985977662085
+F::tt2103281,film,Dawn of the Planet of the Apes,8.851652439518324
+F::tt2239832,film,Think Like a Man Too,7.846222200673498
+F::tt2294449,film,22 Jump Street,8.275176815308777
+F::tt1742044,film,Jersey Boys,7.828318338494271
+F::tt2326612,film,The Captive,6.031480369385018
+F::tt2402985,film,Ping Pong Summer,4.41129975886917
+F::tt2910274,film,Obvious Child,6.4947058814821546
+F::tt3268458,film,The Internet's Own Boy: The Story of Aaron Swartz,4.689406542192418
+F::tt3433074,film,Mrs. Brown's Boys D'Movie,7.361727836017593
+F::tt2509850,film,The Rewrite,6.648703797067013
+F::tt2015381,film,Guardians of the Galaxy,8.888364088267503
+F::tt1972571,film,A Most Wanted Man,7.499066188857346
+F::tt1267297,film,Hercules,8.386320573894047
+F::tt2980706,film,Planes: Fire & Rescue,8.179453509429544
+F::tt1956620,film,Sex Tape,8.100610061400413
+F::tt2103254,film,Tammy,8.002275948124742
+F::tt2870756,film,Magic in the Moonlight,7.707820130042765
+F::tt2975578,film,The Purge: Anarchy,8.036560420724879
+F::tt2872732,film,Lucy,8.102251253387772
+F::tt3398268,film,When Marnie Was There,5.749028658465878
+F::tt2626350,film,Step Up All In,7.935334148348288
+F::tt2465146,film,And So It Goes,7.403333101778062
+F::tt0458481,film,Sin City: A Dame to Kill For,7.595580162615877
+F::tt1291150,film,Teenage Mutant Ninja Turtles,8.678700434998305
+F::tt2333784,film,The Expendables 3,8.314230829797067
+F::tt1924435,film,Let's Be Cops,8.135518321298296
+F::tt2562232,film,Birdman,8.013743212422712
+F::tt2397535,film,Predestination,6.477121254719663
+F::tt2106361,film,Into the Storm,8.205751473916417
+F::tt0435651,film,The Giver,7.8259480998716535
+F::tt2980648,film,The Hundred-Foot Journey,7.948808057567857
+F::tt2247476,film,When the Game Stands Tall,7.478969769318046
+F::tt2473602,film,Get on Up,7.503948552398005
+F::tt1085492,film,The Prince,8.425838641592899
+F::tt3139086,film,Batman: Assault on Arkham,6.660013596553465
+F::tt2581244,film,Life After Beth,4.945827886543222
+F::tt2452254,film,Clouds of Sils Maria,6.267527703948139
+F::tt1355630,film,If I Stay,7.896938507791949
+F::tt1626146,film,Hector and the Search for Happiness,6.050938217636775
+F::tt2402157,film,The November Man,7.512632627256969
+F::tt2870612,film,"As Above, So Below",7.603144372620182
+F::tt1865505,film,Song of the Sea,5.933245270820977
+F::tt2011159,film,No Good Deed,7.731027727976848
+F::tt1600196,film,The Drop,7.279998332079413
+F::tt0455944,film,The Equalizer,8.284048698055392
+F::tt0365907,film,A Walk Among the Tombstones,7.7257613991993495
+F::tt0787474,film,The Boxtrolls,8.034451053407649
+F::tt2403021,film,The Green Inferno,6.834639703285492
+F::tt1790864,film,The Maze Runner,8.54197823838815
+F::tt1726592,film,Before I Go to Sleep,7.1888484762560205
+F::tt2978462,film,Dolphin Tale 2,7.719534570440645
+F::tt2667960,film,Miss Julie,6.698970004336019
+F::tt3169706,film,Pride,6.876427660396875
+F::tt1371150,film,This Is Where I Leave You,7.6159113525062585
+F::tt3125324,film,Beyond the Lights,7.164909555867657
+F::tt2034031,film,Laggies,6.02815668590186
+F::tt3099498,film,Tusk,6.261668417513134
+F::tt2883434,film,Black or White,7.3338740839948695
+F::tt2717860,film,The Riot Club,6.331638014882339
+F::tt2788556,film,Gemma Bovery,5.189493121023726
+F::tt2725962,film,What We Did on Our Holiday,6.110589036973949
+F::tt2908856,film,My Old Lady,6.876635301814406
+F::tt0443465,film,Before We Go,4.569970508234867
+F::tt3442006,film,Cake,6.3729637103788646
+F::tt3001638,film,Mary Kom,7.1913483814031665
+F::tt2933544,film,5 Flights Up,6.008992137198095
+F::tt0829150,film,Dracula Untold,8.333506118923792
+F::tt1850397,film,The Loft,7.003322207971715
+F::tt1247690,film,Serena,5.2464764223488
+F::tt2245084,film,Big Hero 6,8.814317825195957
+F::tt1638002,film,"Love, Rosie",6.647327310340803
+F::tt1872194,film,The Judge,7.922826044927108
+F::tt2267998,film,Gone Girl,8.567415012880609
+F::tt2467046,film,Left Behind,7.294089615575862
+F::tt1698641,film,"Alexander and the Terrible, Horrible, No Good, Very Bad Day",8.002831681367422
+F::tt2713180,film,Fury,8.325962670352636
+F::tt2262227,film,The Book of Life,7.988724376408511
+F::tt2170593,film,St. Vincent,7.739075540777718
+F::tt1972779,film,The Best of Me,7.555411440419711
+F::tt2490326,film,Cooties,5.764184354755353
+F::tt1204977,film,Ouija,8.015318969217882
+F::tt2872718,film,Nightcrawler,7.587679732848286
+F::tt3179568,film,"Men, Women & Children",5.663853513995104
+F::tt2994190,film,Camp X-Ray,4.7762942962689845
+F::tt2582802,film,Whiplash,7.1170059966359664
+F::tt2473794,film,Mr. Turner,6.7328358716839185
+F::tt2911666,film,John Wick,7.948225420603515
+F::tt1767372,film,She's Funny That Way,5.049202511875991
+F::tt1216491,film,Kill the Messenger,6.389316023022201
+F::tt3322940,film,Annabelle,8.407006265439133
+F::tt2614684,film,'71,6.211079673987369
+F::tt3060492,film,Before I Disappear,3.9165065871151556
+F::tt2515030,film,Escobar: Paradise Lost,6.574994679536177
+F::tt3399024,film,Samba,5.180498623232012
+F::tt2891174,film,99 Homes,6.149812243233676
+F::tt1441953,film,Testament of Youth,6.260607958900626
+F::tt1198156,film,You're Not You,4.060168811945148
+F::tt2096672,film,Dumb and Dumber To,8.230032335421182
+F::tt1109624,film,Paddington,8.413647106004365
+F::tt1951265,film,The Hunger Games: Mockingjay - Part 1,8.876275720912185
+F::tt0816692,film,Interstellar,8.82938098481265
+F::tt2084970,film,The Imitation Game,8.368390485721896
+F::tt2170439,film,Horrible Bosses 2,8.032096153035004
+F::tt2980516,film,The Theory of Everything,8.09246338759198
+F::tt1911658,film,Penguins of Madagascar,8.572351175252177
+F::tt0900387,film,Suite Française,6.959266403556915
+F::tt1121096,film,Seventh Son,8.057584763052297
+F::tt1126590,film,Big Eyes,7.4606499837468565
+F::tt2310332,film,The Hobbit: The Battle of the Five Armies,8.980466881533703
+F::tt1528100,film,Exodus: Gods and Kings,8.42818636829757
+F::tt1791528,film,Inherent Vice,7.045752170420686
+F::tt2692250,film,Night at the Museum: Secret of the Tomb,8.543353081448826
+F::tt2179136,film,American Sniper,8.734245549015716
+F::tt1823664,film,Annie,8.126526919082702
+F::tt2180411,film,Into the Woods,8.328180500051626
+F::tt1809398,film,Unbroken,8.21336615778147
+F::tt2788710,film,The Interview,7.091407780539336
+F::tt2305051,film,Wild,7.720172050795953
+F::tt2937898,film,A Most Violent Year,7.079437042533895
+F::tt2261331,film,Black Sea,6.0687641646608705
+F::tt3007512,film,The Water Diviner,7.190892360528206
+F::tt2870808,film,Life Partners,3.9172428579074663
+F::tt2446042,film,Taken 3,8.512912986223546
+F::tt1020072,film,Selma,7.824697840256392
+F::tt2799166,film,The Pyramid,7.141933499239242
+F::tt3316960,film,Still Alice,7.642312658803378
+F::tt2784678,film,Top Five,7.405419635850633
+F::tt2039393,film,The Gambler,7.592966100158688
+F::tt2339741,film,The Woman in Black 2: Angel of Death,7.423267555342749
+F::tt2338151,film,PK,8.079181246047625
