@@ -1,4 +1,4 @@
-# Outils du notebook 04_text_mining_rahima (écrit automatiquement par le notebook)
+# Outils du notebook 04_text_mining (écrit automatiquement par le notebook)
 import zlib
 
 import numpy as np
