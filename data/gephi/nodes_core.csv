@@ -1,6 +1,6 @@
 Id,Label,kind,log_revenue
 FILM:tt0361089,Valiant,film,7.28954672493793
-Buena_Vista_Pictures,Buena Vista Pictures,personne,0.0
+Buena_Vista_Pictures,Buena Vista Pictures,société,0.0
 Ewan_McGregor,Ewan McGregor,personne,0.0
 Hugh_Laurie,Hugh Laurie,personne,0.0
 Jim_Broadbent,Jim Broadbent,personne,0.0
@@ -15,7 +15,7 @@ Mickey_Rourke,Mickey Rourke,personne,0.0
 Quentin_Tarantino,Quentin Tarantino,personne,0.0
 Robert_Rodriguez,Robert Rodriguez,personne,0.0
 FILM:tt0320661,Kingdom of Heaven,film,8.325604233164977
-20th_Century_Fox,20th Century Fox,personne,0.0
+20th_Century_Fox,20th Century Fox,société,0.0
 Eva_Green,Eva Green,personne,0.0
 Jeremy_Irons,Jeremy Irons,personne,0.0
 John_Debney,John Debney,personne,0.0
@@ -31,14 +31,14 @@ Samuel_L._Jackson,Samuel L. Jackson,personne,0.0
 FILM:tt0407304,War of the Worlds,film,8.772130471614913
 Dakota_Fanning,Dakota Fanning,personne,0.0
 David_Koepp,David Koepp,personne,0.0
-Paramount_Pictures,Paramount Pictures,personne,0.0
+Paramount_Pictures,Paramount Pictures,société,0.0
 Steven_Spielberg,Steven Spielberg,personne,0.0
 Tim_Robbins,Tim Robbins,personne,0.0
 Tom_Cruise,Tom Cruise,personne,0.0
 FILM:tt0374536,Bewitched,film,8.118681848638847
 Douglas_Wick,Douglas Wick,personne,0.0
 Nicole_Kidman,Nicole Kidman,personne,0.0
-Sony_Pictures_Entertainment,Sony Pictures Entertainment,personne,0.0
+Sony_Pictures_Entertainment,Sony Pictures Entertainment,société,0.0
 Will_Ferrell,Will Ferrell,personne,0.0
 FILM:tt0400497,Herbie Fully Loaded,film,7.819557122101397
 Justin_Long,Justin Long,personne,0.0
@@ -51,7 +51,7 @@ Alex_Kurtzman,Alex Kurtzman,personne,0.0
 Michael_Bay,Michael Bay,personne,0.0
 Scarlett_Johansson,Scarlett Johansson,personne,0.0
 Steve_Jablonsky,Steve Jablonsky,personne,0.0
-Warner_Bros.,Warner Bros.,personne,0.0
+Warner_Bros.,Warner Bros.,société,0.0
 FILM:tt0382992,Stealth,film,7.886112346297271
 Jamie_Foxx,Jamie Foxx,personne,0.0
 Jessica_Biel,Jessica Biel,personne,0.0
@@ -66,7 +66,7 @@ Reese_Witherspoon,Reese Witherspoon,personne,0.0
 FILM:tt0404030,Everything is Illuminated,film,6.431030677356599
 Elijah_Wood,Elijah Wood,personne,0.0
 Liev_Schreiber,Liev Schreiber,personne,0.0
-Warner_Independent_Pictures,Warner Independent Pictures,personne,0.0
+Warner_Independent_Pictures,Warner Independent Pictures,société,0.0
 FILM:tt0433383,"Good Night, and Good Luck.",film,7.737192642704737
 David_Strathairn,David Strathairn,personne,0.0
 Frank_Langella,Frank Langella,personne,0.0
@@ -87,15 +87,15 @@ FILM:tt0421054,Domino,film,7.360678635968395
 Christopher_Walken,Christopher Walken,personne,0.0
 Keira_Knightley,Keira Knightley,personne,0.0
 Lucy_Liu,Lucy Liu,personne,0.0
-New_Line_Cinema,New Line Cinema,personne,0.0
+New_Line_Cinema,New Line Cinema,société,0.0
 Samuel_Hadida,Samuel Hadida,personne,0.0
-Summit_Entertainment,Summit Entertainment,personne,0.0
+Summit_Entertainment,Summit Entertainment,société,0.0
 Tony_Scott,Tony Scott,personne,0.0
 Leigh_Whannell,Leigh Whannell,personne,0.0
 FILM:tt0386140,The Legend of Zorro,film,8.153510187539144
 Antonio_Banderas,Antonio Banderas,personne,0.0
 Catherine_Zeta-Jones,Catherine Zeta-Jones,personne,0.0
-Columbia_Pictures,Columbia Pictures,personne,0.0
+Columbia_Pictures,Columbia Pictures,société,0.0
 Gary_Barber,Gary Barber,personne,0.0
 Roberto_Orci,Roberto Orci,personne,0.0
 Roger_Birnbaum,Roger Birnbaum,personne,0.0
@@ -118,7 +118,7 @@ Bobby_Cohen,Bobby Cohen,personne,0.0
 Jake_Gyllenhaal,Jake Gyllenhaal,personne,0.0
 Peter_Sarsgaard,Peter Sarsgaard,personne,0.0
 Sam_Mendes,Sam Mendes,personne,0.0
-Universal_Pictures,Universal Pictures,personne,0.0
+Universal_Pictures,Universal Pictures,société,0.0
 FILM:tt0330373,Harry Potter and the Goblet of Fire,film,8.952269733835454
 Daniel_Radcliffe,Daniel Radcliffe,personne,0.0
 David_Heyman,David Heyman,personne,0.0
@@ -132,18 +132,18 @@ Gary_Lucchesi,Gary Lucchesi,personne,0.0
 FILM:tt0398017,Derailed,film,7.759509778054277
 Jennifer_Aniston,Jennifer Aniston,personne,0.0
 Lorenzo_di_Bonaventura,Lorenzo di Bonaventura,personne,0.0
-Miramax_Films,Miramax Films,personne,0.0
+Miramax_Films,Miramax Films,société,0.0
 Stuart_Beattie,Stuart Beattie,personne,0.0
 Vincent_Cassel,Vincent Cassel,personne,0.0
 FILM:tt0371606,Chicken Little,film,8.49752765661786
 Joan_Cusack,Joan Cusack,personne,0.0
 Steve_Zahn,Steve Zahn,personne,0.0
-Walt_Disney_Pictures,Walt Disney Pictures,personne,0.0
+Walt_Disney_Pictures,Walt Disney Pictures,société,0.0
 Zach_Braff,Zach Braff,personne,0.0
 FILM:tt0424205,Joyeux Noël,film,7.248197839135171
 Daniel_Br%C3%BChl,Daniel Brühl,personne,0.0
 Diane_Kruger,Diane Kruger,personne,0.0
-Sony_Pictures_Classics,Sony Pictures Classics,personne,0.0
+Sony_Pictures_Classics,Sony Pictures Classics,société,0.0
 FILM:tt0360717,King Kong,film,8.740362689494244
 Adrien_Brody,Adrien Brody,personne,0.0
 Fran_Walsh,Fran Walsh,personne,0.0
@@ -151,14 +151,14 @@ James_Newton_Howard,James Newton Howard,personne,0.0
 Naomi_Watts,Naomi Watts,personne,0.0
 Peter_Jackson,Peter Jackson,personne,0.0
 Philippa_Boyens,Philippa Boyens,personne,0.0
-Universal_Studios,Universal Studios,personne,0.0
+Universal_Studios,Universal Studios,société,0.0
 FILM:tt0363771,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",film,8.874369870682873
 Andrew_Adamson,Andrew Adamson,personne,0.0
 Tilda_Swinton,Tilda Swinton,personne,0.0
 FILM:tt0407265,Transamerica,film,7.1254932696293665
-IFC_Films,IFC Films,personne,0.0
+IFC_Films,IFC Films,société,0.0
 Kevin_Zegers,Kevin Zegers,personne,0.0
-The_Weinstein_Company,The Weinstein Company,personne,0.0
+The_Weinstein_Company,The Weinstein Company,société,0.0
 William_H._Macy,William H. Macy,personne,0.0
 FILM:tt0408306,Munich,film,8.115140723773267
 Barry_Mendel,Barry Mendel,personne,0.0
@@ -185,14 +185,14 @@ FILM:tt0401855,Underworld: Evolution,film,8.046654341352353
 Bill_Nighy,Bill Nighy,personne,0.0
 Danny_McBride,Danny McBride,personne,0.0
 Kate_Beckinsale,Kate Beckinsale,personne,0.0
-Lakeshore_Entertainment,Lakeshore Entertainment,personne,0.0
+Lakeshore_Entertainment,Lakeshore Entertainment,société,0.0
 Len_Wiseman,Len Wiseman,personne,0.0
 Marco_Beltrami,Marco Beltrami,personne,0.0
 Michael_Sheen,Michael Sheen,personne,0.0
 Scott_Speedman,Scott Speedman,personne,0.0
-Screen_Gems,Screen Gems,personne,0.0
+Screen_Gems,Screen Gems,société,0.0
 FILM:tt0409904,Day Watch,film,7.589533160053229
-Fox_Searchlight_Pictures,Fox Searchlight Pictures,personne,0.0
+Fox_Searchlight_Pictures,Fox Searchlight Pictures,société,0.0
 Timur_Bekmambetov,Timur Bekmambetov,personne,0.0
 FILM:tt0405508,Rang De Basanti,film,7.060779064708091
 Aamir_Khan,Aamir Khan,personne,0.0
@@ -213,7 +213,7 @@ Priscilla_Nedd-Friendly,Priscilla Nedd-Friendly,personne,0.0
 FILM:tt0417433,Annapolis,film,7.2429633932527775
 Brian_Tyler,Brian Tyler,personne,0.0
 James_Franco,James Franco,personne,0.0
-Touchstone_Pictures,Touchstone Pictures,personne,0.0
+Touchstone_Pictures,Touchstone Pictures,société,0.0
 Tyrese_Gibson,Tyrese Gibson,personne,0.0
 FILM:tt0408985,Last Holiday,film,7.5843307832869735
 George_Fenton,George Fenton,personne,0.0
@@ -271,14 +271,14 @@ Will_Arnett,Will Arnett,personne,0.0
 FILM:tt0430912,Basic Instinct 2,film,7.586918839564669
 David_Thewlis,David Thewlis,personne,0.0
 Moritz_Borman,Moritz Borman,personne,0.0
-Sony_Pictures,Sony Pictures,personne,0.0
+Sony_Pictures,Sony Pictures,société,0.0
 FILM:tt0465142,American Dreamz,film,6.864156559219057
 Dennis_Quaid,Dennis Quaid,personne,0.0
 Hugh_Grant,Hugh Grant,personne,0.0
 FILM:tt0454945,She's the Man,film,7.530060791434274
 Andy_Fickman,Andy Fickman,personne,0.0
 Channing_Tatum,Channing Tatum,personne,0.0
-DreamWorks,DreamWorks,personne,0.0
+DreamWorks,DreamWorks,société,0.0
 Lauren_Shuler_Donner,Lauren Shuler Donner,personne,0.0
 FILM:tt0454841,The Hills Have Eyes,film,7.842757180287148
 Alexandre_Aja,Alexandre Aja,personne,0.0
@@ -297,7 +297,7 @@ Don_Carmody,Don Carmody,personne,0.0
 Jeff_Danna,Jeff Danna,personne,0.0
 Radha_Mitchell,Radha Mitchell,personne,0.0
 Sean_Bean,Sean Bean,personne,0.0
-TriStar_Pictures,TriStar Pictures,personne,0.0
+TriStar_Pictures,TriStar Pictures,société,0.0
 FILM:tt0362120,Scary Movie 4,film,8.251060285241167
 Craig_Mazin,Craig Mazin,personne,0.0
 Regina_Hall,Regina Hall,personne,0.0
@@ -307,7 +307,7 @@ Christophe_Beck,Christophe Beck,personne,0.0
 Kim_Basinger,Kim Basinger,personne,0.0
 Michael_Douglas,Michael Douglas,personne,0.0
 FILM:tt0327084,Over the Hedge,film,8.535796809119885
-DreamWorks_Animation,DreamWorks Animation,personne,0.0
+DreamWorks_Animation,DreamWorks Animation,société,0.0
 Thomas_Haden_Church,Thomas Haden Church,personne,0.0
 FILM:tt0375154,Tristan & Isolde,film,7.447158031342219
 Henry_Cavill,Henry Cavill,personne,0.0
@@ -323,7 +323,7 @@ Tim_Bevan,Tim Bevan,personne,0.0
 FILM:tt0437800,Akeelah and the Bee,film,7.277573117088473
 Angela_Bassett,Angela Bassett,personne,0.0
 Laurence_Fishburne,Laurence Fishburne,personne,0.0
-Lions_Gate_Films,Lions Gate Films,personne,0.0
+Lions_Gate_Films,Lions Gate Films,société,0.0
 FILM:tt0409182,Poseidon,film,8.25929473140318
 Akiva_Goldsman,Akiva Goldsman,personne,0.0
 Emmy_Rossum,Emmy Rossum,personne,0.0
@@ -348,7 +348,7 @@ Molly_Shannon,Molly Shannon,personne,0.0
 Steve_Coogan,Steve Coogan,personne,0.0
 FILM:tt0424345,Clerks II,film,7.429564572564049
 Kevin_Smith,Kevin Smith,personne,0.0
-Metro-Goldwyn-Mayer,Metro-Goldwyn-Mayer,personne,0.0
+Metro-Goldwyn-Mayer,Metro-Goldwyn-Mayer,société,0.0
 Rosario_Dawson,Rosario Dawson,personne,0.0
 FILM:tt0405296,A Scanner Darkly,film,6.884224120502299
 Keanu_Reeves,Keanu Reeves,personne,0.0
@@ -359,7 +359,7 @@ Amy_Poehler,Amy Poehler,personne,0.0
 Mandy_Moore,Mandy Moore,personne,0.0
 FILM:tt0439662,Fanaa,film,7.345881411201229
 Aditya_Chopra,Aditya Chopra,personne,0.0
-Yash_Raj_Films,Yash Raj Films,personne,0.0
+Yash_Raj_Films,Yash Raj Films,société,0.0
 FILM:tt0397078,Just My Luck,film,7.58160728484686
 Chris_Pine,Chris Pine,personne,0.0
 FILM:tt0470705,Bug,film,6.906288700219275
@@ -424,13 +424,13 @@ Vince_Vaughn,Vince Vaughn,personne,0.0
 FILM:tt0430357,Miami Vice,film,8.214299338505157
 Dion_Beebe,Dion Beebe,personne,0.0
 FILM:tt0457513,Scoop,film,7.499479519975959
-Focus_Features,Focus Features,personne,0.0
+Focus_Features,Focus Features,société,0.0
 Ian_McShane,Ian McShane,personne,0.0
 Letty_Aronson,Letty Aronson,personne,0.0
 Woody_Allen,Woody Allen,personne,0.0
 FILM:tt0449059,Little Miss Sunshine,film,8.002266223144657
 Abigail_Breslin,Abigail Breslin,personne,0.0
-Fox_Searchlight,Fox Searchlight,personne,0.0
+Fox_Searchlight,Fox Searchlight,société,0.0
 Greg_Kinnear,Greg Kinnear,personne,0.0
 Paul_Dano,Paul Dano,personne,0.0
 Steve_Carell,Steve Carell,personne,0.0
@@ -461,7 +461,7 @@ Seamus_McGarvey,Seamus McGarvey,personne,0.0
 Stacey_Sher,Stacey Sher,personne,0.0
 FILM:tt0479884,Crank,film,7.632771419461836
 Jason_Statham,Jason Statham,personne,0.0
-Lions_Gate_Entertainment,Lions Gate Entertainment,personne,0.0
+Lions_Gate_Entertainment,Lions Gate Entertainment,société,0.0
 Tom_Rosenberg,Tom Rosenberg,personne,0.0
 FILM:tt0468489,Half Nelson,film,6.691234043327362
 Anthony_Mackie,Anthony Mackie,personne,0.0
@@ -470,7 +470,7 @@ FILM:tt0430304,Little Man,film,8.00687285190798
 Kerry_Washington,Kerry Washington,personne,0.0
 Tracy_Morgan,Tracy Morgan,personne,0.0
 FILM:tt0454919,Pulse,film,7.475782797831195
-Dimension_Films,Dimension Films,personne,0.0
+Dimension_Films,Dimension Films,société,0.0
 Kristen_Bell,Kristen Bell,personne,0.0
 FILM:tt0415306,Talladega Nights: The Ballad of Ricky Bobby,film,8.212097477615655
 Adam_McKay,Adam McKay,personne,0.0
@@ -500,7 +500,7 @@ FILM:tt0383060,Zoom,film,7.097124952950832
 Kate_Mara,Kate Mara,personne,0.0
 FILM:tt0449999,Kabhi Alvida Naa Kehna,film,7.230448921378274
 Abhishek_Bachchan,Abhishek Bachchan,personne,0.0
-Dharma_Productions,Dharma Productions,personne,0.0
+Dharma_Productions,Dharma Productions,société,0.0
 Karan_Johar,Karan Johar,personne,0.0
 Shahrukh_Khan,Shahrukh Khan,personne,0.0
 Shankar-Ehsaan-Loy,Shankar-Ehsaan-Loy,personne,0.0
@@ -511,8 +511,8 @@ Gustavo_Santaolalla,Gustavo Santaolalla,personne,0.0
 Steve_Golin,Steve Golin,personne,0.0
 FILM:tt0436697,The Queen,film,8.091259296120565
 Helen_Mirren,Helen Mirren,personne,0.0
-Icon_Productions,Icon Productions,personne,0.0
-Path%C3%A9,Pathé,personne,0.0
+Icon_Productions,Icon Productions,société,0.0
+Path%C3%A9,Pathé,société,0.0
 FILM:tt0420223,Stranger Than Fiction,film,7.729595823661544
 Dustin_Hoffman,Dustin Hoffman,personne,0.0
 Emma_Thompson,Emma Thompson,personne,0.0
@@ -539,7 +539,7 @@ Sean_Penn,Sean Penn,personne,0.0
 FILM:tt0460829,INLAND EMPIRE,film,5.928935823839758
 Justin_Theroux,Justin Theroux,personne,0.0
 Laura_Dern,Laura Dern,personne,0.0
-StudioCanal,StudioCanal,personne,0.0
+StudioCanal,StudioCanal,société,0.0
 FILM:tt0406816,The Guardian,film,7.740455318576404
 Ashton_Kutcher,Ashton Kutcher,personne,0.0
 FILM:tt0400717,Open Season,film,8.295146954925821
@@ -551,7 +551,7 @@ FILM:tt0398913,DOA: Dead or Alive,film,5.681525245464978
 Jeremy_Bolt,Jeremy Bolt,personne,0.0
 Carice_van_Houten,Carice van Houten,personne,0.0
 FILM:tt0454824,Flyboys,film,7.250420002308894
-MGM,MGM,personne,0.0
+MGM,MGM,société,0.0
 FILM:tt0387877,The Black Dahlia,film,7.691180563648585
 Aaron_Eckhart,Aaron Eckhart,personne,0.0
 Hilary_Swank,Hilary Swank,personne,0.0
@@ -581,7 +581,7 @@ Tomandandy,Tomandandy,personne,0.0
 FILM:tt0457572,Fido,film,5.629637900502789
 Billy_Connolly,Billy Connolly,personne,0.0
 FILM:tt0493430,Jackass Number Two,film,7.862004365399126
-MTV_Films,MTV Films,personne,0.0
+MTV_Films,MTV Films,société,0.0
 Spike_Jonze,Spike Jonze,personne,0.0
 FILM:tt0479537,Seraphim Falls,film,6.077842643947465
 John_Toll,John Toll,personne,0.0
@@ -633,7 +633,7 @@ Clint_Eastwood,Clint Eastwood,personne,0.0
 Paul_Haggis,Paul Haggis,personne,0.0
 Ryan_Phillippe,Ryan Phillippe,personne,0.0
 FILM:tt0469263,The Astronaut Farmer,film,7.046529851879722
-Warner_Bros._Pictures,Warner Bros. Pictures,personne,0.0
+Warner_Bros._Pictures,Warner Bros. Pictures,société,0.0
 FILM:tt0439289,Running with Scissors,film,6.829618795494007
 Annette_Bening,Annette Bening,personne,0.0
 Gwyneth_Paltrow,Gwyneth Paltrow,personne,0.0
@@ -659,7 +659,7 @@ FILM:tt0454987,Let's Go to Prison,film,6.665585212002124
 David_Koechner,David Koechner,personne,0.0
 Marc_Abraham,Marc Abraham,personne,0.0
 FILM:tt0366548,Happy Feet,film,8.584710622927833
-Village_Roadshow_Pictures,Village Roadshow Pictures,personne,0.0
+Village_Roadshow_Pictures,Village Roadshow Pictures,société,0.0
 FILM:tt0790604,Deck the Halls,film,7.674227784446737
 Danny_DeVito,Danny DeVito,personne,0.0
 Kristin_Davis,Kristin Davis,personne,0.0
@@ -682,7 +682,7 @@ Tobey_Maguire,Tobey Maguire,personne,0.0
 FILM:tt0443489,Dreamgirls,film,8.190157048657028
 Eddie_Murphy,Eddie Murphy,personne,0.0
 Stephen_Trask,Stephen Trask,personne,0.0
-United_International_Pictures,United International Pictures,personne,0.0
+United_International_Pictures,United International Pictures,société,0.0
 FILM:tt0479143,Rocky Balboa,film,8.192347552120145
 Sylvester_Stallone,Sylvester Stallone,personne,0.0
 FILM:tt0343737,The Good Shepherd,film,7.777488916985701
@@ -727,7 +727,7 @@ Taraji_P._Henson,Taraji P. Henson,personne,0.0
 FILM:tt0462200,Black Snake Moan,film,7.037579709130496
 Christina_Ricci,Christina Ricci,personne,0.0
 Justin_Timberlake,Justin Timberlake,personne,0.0
-Paramount_Vantage,Paramount Vantage,personne,0.0
+Paramount_Vantage,Paramount Vantage,société,0.0
 FILM:tt0454082,Black Christmas,film,7.332657592037549
 FILM:tt0413895,Charlotte's Web,film,8.15836249209525
 Jennifer_Garner,Jennifer Garner,personne,0.0
@@ -742,7 +742,7 @@ FILM:tt0480271,Van Wilder 2: The Rise of Taj,film,6.7843681971824585
 FILM:tt0758794,We Are Marshall,film,7.638941925213011
 Matthew_McConaughey,Matthew McConaughey,personne,0.0
 FILM:tt0482546,Miss Potter,film,7.54503780752334
-Momentum_Pictures,Momentum Pictures,personne,0.0
+Momentum_Pictures,Momentum Pictures,société,0.0
 Ren%C3%A9e_Zellweger,Renée Zellweger,personne,0.0
 FILM:tt0446013,Pathfinder,film,7.488872947777771
 FILM:tt0463998,Freedom Writers,film,7.61458913718529
@@ -752,9 +752,9 @@ Scott_Glenn,Scott Glenn,personne,0.0
 FILM:tt0829459,A Mighty Heart,film,7.277124711528924
 FILM:tt0455960,The Hitcher,film,7.404832776217483
 Neal_McDonough,Neal McDonough,personne,0.0
-Rogue_Pictures,Rogue Pictures,personne,0.0
+Rogue_Pictures,Rogue Pictures,société,0.0
 FILM:tt0799949,Epic Movie,film,7.938847643781752
-Regency_Enterprises,Regency Enterprises,personne,0.0
+Regency_Enterprises,Regency Enterprises,société,0.0
 FILM:tt0484111,The Good Night,film,4.309204179670408
 Martin_Freeman,Martin Freeman,personne,0.0
 FILM:tt0462229,Code Name: The Cleaner,film,7.0144145562936915
@@ -770,7 +770,7 @@ FILM:tt0490084,Because I Said So,film,7.841894124434145
 Diane_Keaton,Diane Keaton,personne,0.0
 FILM:tt0398808,Bridge to Terabithia,film,8.138577600092443
 AnnaSophia_Robb,AnnaSophia Robb,personne,0.0
-Walden_Media,Walden Media,personne,0.0
+Walden_Media,Walden Media,société,0.0
 Zooey_Deschanel,Zooey Deschanel,personne,0.0
 FILM:tt0768212,The Last Mimzy,film,7.4361220950876925
 Edward_Shearmur,Edward Shearmur,personne,0.0
@@ -785,7 +785,7 @@ Edgar_Wright,Edgar Wright,personne,0.0
 Nick_Frost,Nick Frost,personne,0.0
 Nira_Park,Nira Park,personne,0.0
 Paddy_Considine,Paddy Considine,personne,0.0
-Working_Title_Films,Working Title Films,personne,0.0
+Working_Title_Films,Working Title Films,société,0.0
 FILM:tt0477051,Norbit,film,7.9807921476499475
 Brian_Robbins,Brian Robbins,personne,0.0
 FILM:tt0477071,Premonition,film,7.925037770094165
@@ -823,7 +823,7 @@ Matthew_Goode,Matthew Goode,personne,0.0
 FILM:tt0486946,Wild Hogs,film,8.404192791213754
 FILM:tt0374563,Captivity,film,6.419427007615557
 Laz_Alonso,Laz Alonso,personne,0.0
-Lionsgate,Lionsgate,personne,0.0
+Lionsgate,Lionsgate,société,0.0
 FILM:tt0770772,I Think I Love My Wife,film,7.120450370010646
 Chris_Rock,Chris Rock,personne,0.0
 FILM:tt0448134,Sunshine,film,7.505391528154431
@@ -848,7 +848,7 @@ Marcia_Gay_Harden,Marcia Gay Harden,personne,0.0
 FILM:tt0452702,Vacancy,film,7.547782640724415
 FILM:tt0419843,In the Land of Women,film,7.243038048686294
 Adam_Brody,Adam Brody,personne,0.0
-Castle_Rock_Entertainment,Castle Rock Entertainment,personne,0.0
+Castle_Rock_Entertainment,Castle Rock Entertainment,société,0.0
 FILM:tt0443473,The Condemned,film,6.9366573777087375
 FILM:tt0483756,Nobel Son,film,5.523632026841542
 FILM:tt0449088,Pirates of the Caribbean: At World's End,film,8.982723387668546
@@ -870,7 +870,7 @@ FILM:tt0498399,We Own the Night,film,7.739784978024601
 FILM:tt0386032,Sicko,film,7.389848241542519
 FILM:tt0473308,Waitress,film,7.345950380810635
 FILM:tt0466839,I Could Never Be Your Woman,film,6.981206586250955
-Freestyle_Releasing,Freestyle Releasing,personne,0.0
+Freestyle_Releasing,Freestyle Releasing,société,0.0
 Michelle_Pfeiffer,Michelle Pfeiffer,personne,0.0
 Paul_Rudd,Paul Rudd,personne,0.0
 FILM:tt0496806,Ocean's Thirteen,film,8.493196732061818
@@ -886,7 +886,7 @@ FILM:tt0498353,Hostel: Part II,film,7.551688074912302
 Eli_Roth,Eli Roth,personne,0.0
 FILM:tt0418279,Transformers,film,8.85108078997
 Don_Murphy,Don Murphy,personne,0.0
-DreamWorks_Pictures,DreamWorks Pictures,personne,0.0
+DreamWorks_Pictures,DreamWorks Pictures,société,0.0
 Josh_Duhamel,Josh Duhamel,personne,0.0
 Megan_Fox,Megan Fox,personne,0.0
 FILM:tt0486576,Fantastic 4: Rise of the Silver Surfer,film,8.460969612629953
@@ -906,7 +906,7 @@ Seth_Rogen,Seth Rogen,personne,0.0
 FILM:tt0423294,Surf's Up,film,8.173315992326478
 Jeff_Bridges,Jeff Bridges,personne,0.0
 FILM:tt0441007,Gracie,film,6.470563216984796
-Picturehouse_(company),Picturehouse (company),personne,0.0
+Picturehouse_(company),Picturehouse (company),société,0.0
 FILM:tt0462538,The Simpsons Movie,film,8.721867350803182
 Hank_Azaria,Hank Azaria,personne,0.0
 FILM:tt0762114,License to Wed,film,7.840778504161973
@@ -931,8 +931,8 @@ Mike_Epps,Mike Epps,personne,0.0
 FILM:tt0473188,The Death and Life of Bobby Z,film,5.616427197909229
 Jason_Flemyng,Jason Flemyng,personne,0.0
 Olivia_Wilde,Olivia Wilde,personne,0.0
-Magnolia_Pictures,Magnolia Pictures,personne,0.0
-Toho,Toho,personne,0.0
+Magnolia_Pictures,Magnolia Pictures,société,0.0
+Toho,Toho,société,0.0
 FILM:tt0373883,Halloween,film,7.904466189756175
 Malcolm_McDowell,Malcolm McDowell,personne,0.0
 FILM:tt0486655,Stardust,film,8.132131643461706
@@ -1028,7 +1028,7 @@ Andrew_Garfield,Andrew Garfield,personne,0.0
 Philippe_Rousselot,Philippe Rousselot,personne,0.0
 FILM:tt0857265,Sleuth,film,5.535085152606298
 Kenneth_Branagh,Kenneth Branagh,personne,0.0
-Mandate_Pictures,Mandate Pictures,personne,0.0
+Mandate_Pictures,Mandate Pictures,société,0.0
 FILM:tt0452623,Gone Baby Gone,film,7.539323287594622
 Ed_Harris,Ed Harris,personne,0.0
 William_Goldenberg,William Goldenberg,personne,0.0
@@ -1049,7 +1049,7 @@ Brendan_Gleeson,Brendan Gleeson,personne,0.0
 Crispin_Glover,Crispin Glover,personne,0.0
 FILM:tt0461770,Enchanted,film,8.532101366570386
 FILM:tt0765429,American Gangster,film,8.425640233122094
-Imagine_Entertainment,Imagine Entertainment,personne,0.0
+Imagine_Entertainment,Imagine Entertainment,société,0.0
 FILM:tt0426931,August Rush,film,7.8203461520249435
 Jonathan_Rhys_Meyers,Jonathan Rhys Meyers,personne,0.0
 FILM:tt0486583,Fred Claus,film,7.990509115468955
@@ -1065,7 +1065,7 @@ FILM:tt0804516,P2,film,6.890210807413366
 FILM:tt0211933,Awake,film,7.157572353057463
 FILM:tt0986213,Aaja Nachle,film,6.57978359661681
 FILM:tt0435528,Whisper,film,6.723061179802085
-Gold_Circle_Films,Gold Circle Films,personne,0.0
+Gold_Circle_Films,Gold Circle Films,société,0.0
 Joel_Edgerton,Joel Edgerton,personne,0.0
 FILM:tt0758730,Aliens vs Predator: Requiem,film,7.621145796972843
 FILM:tt0385752,The Golden Compass,film,8.570817047284057
@@ -1073,10 +1073,10 @@ FILM:tt0952640,Alvin and the Chipmunks,film,8.557948049240466
 FILM:tt0480249,I Am Legend,film,8.767414888169313
 Andrew_Lesnie,Andrew Lesnie,personne,0.0
 FILM:tt0472062,Charlie Wilson's War,film,8.075548457698673
-Playtone,Playtone,personne,0.0
+Playtone,Playtone,société,0.0
 Stephen_Goldblatt,Stephen Goldblatt,personne,0.0
 FILM:tt0841046,Walk Hard: The Dewey Cox Story,film,7.262857925598344
-Apatow_Productions,Apatow Productions,personne,0.0
+Apatow_Productions,Apatow Productions,société,0.0
 Michael_Andrews_(musician),Michael Andrews (musician),personne,0.0
 FILM:tt0465234,National Treasure: Book of Secrets,film,8.660261187427647
 Justin_Bartha,Justin Bartha,personne,0.0
@@ -1119,17 +1119,17 @@ Ice_Cube,Ice Cube,personne,0.0
 FILM:tt0460810,The Great Buck Howard,film,5.954574858792972
 FILM:tt0443274,Vantage Point,film,8.179441166983262
 FILM:tt0443649,"10,000 BC",film,8.424881636631067
-Legendary_Pictures,Legendary Pictures,personne,0.0
+Legendary_Pictures,Legendary Pictures,société,0.0
 FILM:tt0416236,The Spiderwick Chronicles,film,8.211760205595041
 Caleb_Deschanel,Caleb Deschanel,personne,0.0
 Frank_Marshall_(film_producer),Frank Marshall (film producer),personne,0.0
 Nick_Nolte,Nick Nolte,personne,0.0
-Nickelodeon_Movies,Nickelodeon Movies,personne,0.0
+Nickelodeon_Movies,Nickelodeon Movies,société,0.0
 FILM:tt0489099,Jumper,film,8.346805004007868
 Jamie_Bell,Jamie Bell,personne,0.0
 FILM:tt0780536,In Bruges,film,7.5382441557034685
 FILM:tt1023481,Step Up 2: The Streets,film,8.17844943381681
-Offspring_Entertainment,Offspring Entertainment,personne,0.0
+Offspring_Entertainment,Offspring Entertainment,société,0.0
 FILM:tt0832266,"Definitely, Maybe",film,7.743885635200106
 FILM:tt0770752,Fool's Gold,film,8.046226001758543
 FILM:tt0936501,Taken,film,8.355701580287754
@@ -1143,14 +1143,14 @@ Isabella_Rossellini,Isabella Rossellini,personne,0.0
 Jeffrey_Dean_Morgan,Jeffrey Dean Morgan,personne,0.0
 FILM:tt0494652,Welcome Home Roscoe Jenkins,film,7.639992058307403
 FILM:tt0902272,Justice League: The New Frontier,film,6.718595346870022
-DC_Comics,DC Comics,personne,0.0
+DC_Comics,DC Comics,société,0.0
 Neil_Patrick_Harris,Neil Patrick Harris,personne,0.0
-Warner_Bros._Animation,Warner Bros. Animation,personne,0.0
-Warner_Home_Video,Warner Home Video,personne,0.0
+Warner_Bros._Animation,Warner Bros. Animation,société,0.0
+Warner_Home_Video,Warner Home Video,société,0.0
 FILM:tt0449994,Jodhaa Akbar,film,7.113943352306837
-UTV_Motion_Pictures,UTV Motion Pictures,personne,0.0
+UTV_Motion_Pictures,UTV Motion Pictures,société,0.0
 FILM:tt0489282,Strange Wilderness,film,6.8179143835370954
-Happy_Madison_Productions,Happy Madison Productions,personne,0.0
+Happy_Madison_Productions,Happy Madison Productions,société,0.0
 FILM:tt0430922,Role Models,film,7.965582315877239
 FILM:tt0379865,Leatherheads,film,7.615944709696263
 FILM:tt0478087,21,film,7.843999742447525
@@ -1226,7 +1226,7 @@ FILM:tt0800080,The Incredible Hulk,film,8.214080710433356
 FILM:tt0949731,The Happening,film,8.21326214929283
 FILM:tt0493464,Wanted,film,8.412073975989937
 Marc_E._Platt,Marc E. Platt,personne,0.0
-Spyglass_Entertainment,Spyglass Entertainment,personne,0.0
+Spyglass_Entertainment,Spyglass Entertainment,société,0.0
 Terence_Stamp,Terence Stamp,personne,0.0
 FILM:tt0441773,Kung Fu Panda,film,8.800541510865552
 Jack_Black,Jack Black,personne,0.0
@@ -1250,7 +1250,7 @@ FILM:tt0482603,Space Chimps,film,7.804823027172434
 FILM:tt0838283,Step Brothers,film,8.107575037468639
 Brent_White,Brent White,personne,0.0
 Jon_Brion,Jon Brion,personne,0.0
-Studio_Ghibli,Studio Ghibli,personne,0.0
+Studio_Ghibli,Studio Ghibli,société,0.0
 FILM:tt0412536,Brideshead Revisited,film,7.120715086871666
 FILM:tt0889588,The Children of Huang Shi,film,6.869231719730976
 David_Hirschfelder,David Hirschfelder,personne,0.0
@@ -1277,14 +1277,14 @@ America_Ferrera,America Ferrera,personne,0.0
 FILM:tt0910936,Pineapple Express,film,8.006999887662039
 FILM:tt0452608,Death Race,film,7.8678357218508985
 FILM:tt0974554,Elegy,film,7.173021467570312
-Samuel_Goldwyn_Films,Samuel Goldwyn Films,personne,0.0
+Samuel_Goldwyn_Films,Samuel Goldwyn Films,société,0.0
 FILM:tt1185834,Star Wars: The Clone Wars,film,7.834311601308899
 Matt_Lanter,Matt Lanter,personne,0.0
 FILM:tt0852713,The House Bunny,film,7.847837473347648
-Happy_Madison,Happy Madison,personne,0.0
+Happy_Madison,Happy Madison,société,0.0
 Kat_Dennings,Kat Dennings,personne,0.0
 FILM:tt1029120,Henry Poole Is Here,film,6.262431391774435
-Overture_Films,Overture Films,personne,0.0
+Overture_Films,Overture Films,société,0.0
 FILM:tt0814022,Bangkok Dangerous,film,7.628260053202652
 FILM:tt0490181,Mutant Chronicles,film,6.308172624915331
 FILM:tt0988047,Traitor,film,7.371637264717108
@@ -1294,7 +1294,7 @@ FILM:tt1213644,Disaster Movie,film,7.149504975289509
 FILM:tt0914797,Bottle Shock,film,6.606444569708045
 FILM:tt1182972,Bachna Ae Haseeno,film,6.982271233039568
 Ranbir_Kapoor,Ranbir Kapoor,personne,0.0
-Roadside_Attractions,Roadside Attractions,personne,0.0
+Roadside_Attractions,Roadside Attractions,société,0.0
 Mark_Damon,Mark Damon,personne,0.0
 FILM:tt0887883,Burn After Reading,film,8.214101919007149
 J._K._Simmons,J. K. Simmons,personne,0.0
@@ -1323,7 +1323,7 @@ FILM:tt0449487,Passengers,film,6.301029995663981
 FILM:tt0430770,The Women,film,7.699035543113796
 FILM:tt1024715,Choke,film,6.5832143085064585
 FILM:tt0465502,Igor,film,7.477121254719663
-Alliance_Films,Alliance Films,personne,0.0
+Alliance_Films,Alliance Films,société,0.0
 FILM:tt0956038,Nights in Rodanthe,film,7.926214099817793
 FILM:tt1280558,A Wednesday!,film,6.544068044350276
 FILM:tt0844286,The Brothers Bloom,film,6.742785127338372
@@ -1362,7 +1362,7 @@ FILM:tt0369436,Four Christmases,film,8.214138068020032
 Jon_Lucas,Jon Lucas,personne,0.0
 FILM:tt0397892,Bolt,film,8.491333665525321
 FILM:tt1129442,Transporter 3,film,8.037345006291373
-EuropaCorp,EuropaCorp,personne,0.0
+EuropaCorp,EuropaCorp,société,0.0
 Robert_Mark_Kamen,Robert Mark Kamen,personne,0.0
 FILM:tt1185420,Dostana,film,7.301029995663981
 FILM:tt0918927,Doubt,film,7.706779500667842
@@ -1402,7 +1402,7 @@ FILM:tt1045772,I Love You Phillip Morris,film,7.027432584755441
 FILM:tt0901476,Bride Wars,film,8.059425046373917
 FILM:tt0834001,Underworld: Rise of the Lycans,film,7.960725195759119
 FILM:tt1139668,The Unborn,film,7.883741190411228
-Platinum_Dunes,Platinum Dunes,personne,0.0
+Platinum_Dunes,Platinum Dunes,société,0.0
 FILM:tt0815245,The Uninvited,film,7.619344292840294
 FILM:tt0472198,Notorious,film,7.633988761863827
 FILM:tt1095174,New in Town,film,7.462559959536738
@@ -1412,8 +1412,8 @@ Kevin_James_(actor),Kevin James (actor),personne,0.0
 FILM:tt0785006,Hotel for Dogs,film,7.863527822539931
 FILM:tt1103982,The Girlfriend Experience,film,6.003444159588284
 FILM:tt1226774,In the Loop,film,6.788860356573943
-BBC_Films,BBC Films,personne,0.0
-Optimum_Releasing,Optimum Releasing,personne,0.0
+BBC_Films,BBC Films,société,0.0
+Optimum_Releasing,Optimum Releasing,société,0.0
 FILM:tt0433362,Daybreakers,film,7.711102206144026
 FILM:tt1091229,Chandni Chowk To China,film,6.973127853599698
 FILM:tt1210042,Brooklyn's Finest,film,7.470356075790591
@@ -1459,7 +1459,7 @@ FILM:tt0492044,The Haunting in Connecticut,film,7.889457079283681
 FILM:tt0458525,X-Men Origins: Wolverine,film,8.571782019980066
 FILM:tt1013752,Fast & Furious,film,8.560103107809296
 Amir_Mokri,Amir Mokri,personne,0.0
-Relativity_Media,Relativity Media,personne,0.0
+Relativity_Media,Relativity Media,société,0.0
 FILM:tt1121931,Crank: High Voltage,film,7.538580984554084
 FILM:tt1091722,Adventureland,film,7.2346280448504725
 Jesse_Eisenberg,Jesse Eisenberg,personne,0.0
@@ -1474,16 +1474,16 @@ FILM:tt1082601,Fighting,film,7.511537391174711
 FILM:tt1114677,Hannah Montana: The Movie,film,8.191856834246629
 FILM:tt1131729,The Boat That Rocked,film,7.560489886696477
 Rhys_Ifans,Rhys Ifans,personne,0.0
-Sun_Pictures,Sun Pictures,personne,0.0
+Sun_Pictures,Sun Pictures,société,0.0
 FILM:tt0438488,Terminator Salvation,film,8.569786937912244
 Anton_Yelchin,Anton Yelchin,personne,0.0
 Sam_Worthington,Sam Worthington,personne,0.0
 FILM:tt1053859,The Grudge 3,film,7.586699902858182
-Stage_6_Films,Stage 6 Films,personne,0.0
+Stage_6_Films,Stage 6 Films,société,0.0
 FILM:tt0821640,Ghosts of Girlfriends Past,film,8.009549765153366
 FILM:tt0808151,Angels & Demons,film,8.552197705562742
 FILM:tt0796366,Star Trek,film,8.586227620692403
-Bad_Robot_Productions,Bad Robot Productions,personne,0.0
+Bad_Robot_Productions,Bad Robot Productions,société,0.0
 Damon_Lindelof,Damon Lindelof,personne,0.0
 Daniel_Mindel,Daniel Mindel,personne,0.0
 Mary_Jo_Markey,Mary Jo Markey,personne,0.0
@@ -1491,10 +1491,10 @@ Maryann_Brandon,Maryann Brandon,personne,0.0
 FILM:tt1049413,Up,film,8.866345880398107
 FILM:tt0870984,Antichrist,film,5.8986522446999325
 FILM:tt1078912,Night at the Museum: Battle of the Smithsonian,film,8.616061681485768
-1492_Pictures,1492 Pictures,personne,0.0
+1492_Pictures,1492 Pictures,société,0.0
 Michael_Barnathan,Michael Barnathan,personne,0.0
 FILM:tt1186830,Agora,film,7.591526550813228
-CJ_Entertainment,CJ Entertainment,personne,0.0
+CJ_Entertainment,CJ Entertainment,société,0.0
 FILM:tt1080016,Ice Age: Dawn of the Dinosaurs,film,8.94777025154953
 FILM:tt1055369,Transformers: Revenge of the Fallen,film,8.922360657269904
 Ian_Bryce,Ian Bryce,personne,0.0
@@ -1512,7 +1512,7 @@ Maya_Rudolph,Maya Rudolph,personne,0.0
 FILM:tt1178663,Whatever Works,film,7.545280080483486
 FILM:tt1028532,Hachi: A Dog's Tale,film,7.679440516408582
 FILM:tt0417741,Harry Potter and the Half-Blood Prince,film,8.970327903098585
-Heyday_Films,Heyday Films,personne,0.0
+Heyday_Films,Heyday Films,société,0.0
 FILM:tt1152836,Public Enemies,film,8.330626038704333
 FILM:tt0436339,G-Force,film,8.466597534175294
 FILM:tt1032815,"I Love You, Beth Cooper",film,7.185972581436408
@@ -1521,7 +1521,7 @@ FILM:tt1201167,Funny People,film,7.788585362372619
 FILM:tt0775552,Aliens in the Attic,film,7.762536445922973
 FILM:tt1142988,The Ugly Truth,film,8.312386637217001
 FILM:tt1148204,Orphan,film,7.619054190160816
-Dark_Castle_Entertainment,Dark Castle Entertainment,personne,0.0
+Dark_Castle_Entertainment,Dark Castle Entertainment,société,0.0
 FILM:tt1185836,Adam,film,6.357438553523237
 FILM:tt1331064,Paper Heart,film,6.112930265458961
 FILM:tt1468843,Pokémon: Arceus and the Jewel of Life,film,7.704777285143554
@@ -1529,7 +1529,7 @@ FILM:tt0472033,9,film,7.685097098713384
 Deborah_Lurie,Deborah Lurie,personne,0.0
 FILM:tt1046173,G.I. Joe: The Rise of Cobra,film,8.480680894905612
 Adewale_Akinnuoye-Agbaje,Adewale Akinnuoye-Agbaje,personne,0.0
-Hasbro,Hasbro,personne,0.0
+Hasbro,Hasbro,société,0.0
 FILM:tt0361748,Inglourious Basterds,film,8.503969061127496
 Christoph_Waltz,Christoph Waltz,personne,0.0
 Robert_Richardson_(cinematographer),Robert Richardson (cinematographer),personne,0.0
@@ -1545,13 +1545,13 @@ FILM:tt0452694,The Time Traveler's Wife,film,8.005308344491063
 Nick_Wechsler_(producer),Nick Wechsler (producer),personne,0.0
 FILM:tt1135503,Julie & Julia,film,8.11240556565696
 FILM:tt1100119,Shorts,film,7.461986091455595
-Media_Rights_Capital,Media Rights Capital,personne,0.0
-Troublemaker_Studios,Troublemaker Studios,personne,0.0
+Media_Rights_Capital,Media Rights Capital,société,0.0
+Troublemaker_Studios,Troublemaker Studios,société,0.0
 FILM:tt1142433,Post Grad,film,6.806535746120222
 FILM:tt1185431,My One and Only,film,6.394370768430256
 FILM:tt0795351,Case 39,film,7.4623979978989565
 FILM:tt1130080,The Informant!,film,7.549307725752937
-Participant_Media,Participant Media,personne,0.0
+Participant_Media,Participant Media,société,0.0
 FILM:tt1095217,The Bad Lieutenant: Port of Call - New Orleans,film,7.024859131686243
 FILM:tt1225822,Extract,film,7.0353810224215465
 FILM:tt1151359,Leaves of Grass,film,5.993487813682207
@@ -1568,7 +1568,7 @@ FILM:tt1172233,Whip It,film,7.220971501383745
 Juliette_Lewis,Juliette Lewis,personne,0.0
 FILM:tt0362478,The Box,film,7.522881320638979
 FILM:tt1186367,Ninja Assassin,film,7.7814850014154935
-Silver_Pictures,Silver Pictures,personne,0.0
+Silver_Pictures,Silver Pictures,société,0.0
 FILM:tt1193138,Up in the Air,film,8.2139690824147
 Anna_Kendrick,Anna Kendrick,personne,0.0
 FILM:tt1058017,The Invention of Lying,film,7.503964815205931
@@ -1580,14 +1580,14 @@ Noomi_Rapace,Noomi Rapace,personne,0.0
 FILM:tt0899106,Love Happens,film,7.557904189328165
 FILM:tt0806203,Carriers,film,6.763609311093096
 FILM:tt1232783,Sorority Row,film,7.434666609301196
-E1_Entertainment,E1 Entertainment,personne,0.0
+E1_Entertainment,E1 Entertainment,société,0.0
 FILM:tt0485947,Mr. Nobody,film,6.549886777666381
-Wild_Bunch_(film_company),Wild Bunch (film company),personne,0.0
+Wild_Bunch_(film_company),Wild Bunch (film company),société,0.0
 FILM:tt1303828,Defendor,film,4.64798899433751
 FILM:tt1054606,The Imaginarium of Doctor Parnassus,film,7.808566145378409
 FILM:tt1129445,Amelia,film,7.28462288637844
 FILM:tt0458455,Pope Joan,film,7.437944208640856
-Constantin_Film,Constantin Film,personne,0.0
+Constantin_Film,Constantin Film,société,0.0
 FILM:tt1234548,The Men Who Stare at Goats,film,7.837142287189147
 Tatiana_S._Riegel,Tatiana S. Riegel,personne,0.0
 FILM:tt0432283,Fantastic Mr. Fox,film,7.667182233020396
@@ -1618,7 +1618,7 @@ FILM:tt1300851,The Boondock Saints II: All Saints Day,film,7.026505522719755
 FILM:tt1220198,The Fourth Kind,film,7.626682072977333
 Atli_%C3%96rvarsson,Atli Örvarsson,personne,0.0
 FILM:tt0878804,The Blind Side,film,8.49025115570025
-Alcon_Entertainment,Alcon Entertainment,personne,0.0
+Alcon_Entertainment,Alcon Entertainment,société,0.0
 Andrew_Kosove,Andrew Kosove,personne,0.0
 Broderick_Johnson,Broderick Johnson,personne,0.0
 FILM:tt0976238,Old Dogs,film,7.964821868433014
@@ -1626,21 +1626,21 @@ FILM:tt1252596,Ajab Prem Ki Ghazab Kahani,film,7.414973347970818
 FILM:tt0929632,Precious,film,7.677031395907902
 Andrew_Dunn_(cinematographer),Andrew Dunn (cinematographer),personne,0.0
 FILM:tt1289406,Harry Brown,film,7.014089684748132
-UK_Film_Council,UK Film Council,personne,0.0
+UK_Film_Council,UK Film Council,société,0.0
 FILM:tt0790712,The Messenger,film,6.1822037315648455
 FILM:tt1247704,Women in Trouble,film,4.257606586392311
 FILM:tt1241316,Dare,film,4.257390549337304
 Rooney_Mara,Rooney Mara,personne,0.0
 FILM:tt1343097,The Girl Who Kicked the Hornet's Nest,film,7.63847036722982
 FILM:tt1251725,Bunny and the Bull,film,4.908538632171959
-Warp_Films,Warp Films,personne,0.0
+Warp_Films,Warp Films,société,0.0
 FILM:tt0913354,Armored,film,7.360635458959916
 FILM:tt0380510,The Lovely Bones,film,7.970930438022545
-Film4_Productions,Film4 Productions,personne,0.0
+Film4_Productions,Film4 Productions,société,0.0
 FILM:tt0875034,Nine,film,7.730988193824613
 Judi_Dench,Judi Dench,personne,0.0
 FILM:tt0780521,The Princess and the Frog,film,8.42658569501171
-Walt_Disney_Animation_Studios,Walt Disney Animation Studios,personne,0.0
+Walt_Disney_Animation_Studios,Walt Disney Animation Studios,société,0.0
 FILM:tt0988045,Sherlock Holmes,film,8.719355055668114
 Mark_Strong,Mark Strong,personne,0.0
 "Robert_Downey,_Jr.","Robert Downey, Jr.",personne,0.0
@@ -1648,7 +1648,7 @@ FILM:tt0499549,Avatar,film,9.44528733089721
 FILM:tt1230414,It's Complicated,film,8.340649622348892
 FILM:tt1057500,Invictus,film,8.087191920861821
 Gary_D._Roach,Gary D. Roach,personne,0.0
-Malpaso_Productions,Malpaso Productions,personne,0.0
+Malpaso_Productions,Malpaso Productions,société,0.0
 FILM:tt1231580,Alvin and the Chipmunks: The Squeakquel,film,8.646540958261125
 FILM:tt1314228,Did You Hear About the Morgans?,film,7.93084846482346
 FILM:tt1263670,Crazy Heart,film,7.5961839125745465
@@ -1666,7 +1666,7 @@ FILM:tt1216492,Leap Year,film,7.475997469259673
 FILM:tt1106860,Ca$h,film,4.667340862430716
 Chris_Hemsworth,Chris Hemsworth,personne,0.0
 FILM:tt1244659,Extraordinary Measures,film,7.179962137656619
-CBS_Films,CBS Films,personne,0.0
+CBS_Films,CBS Films,société,0.0
 FILM:tt1196134,Crazy on the Outside,film,4.94613281337535
 FILM:tt1126618,Morning Glory,film,7.76926785234389
 FILM:tt1130884,Shutter Island,film,8.46953365914763
@@ -1693,9 +1693,9 @@ FILM:tt0947810,Green Zone,film,7.9771878996464185
 FILM:tt1231587,Hot Tub Time Machine,film,7.8100460002344185
 FILM:tt1403981,Remember Me,film,7.74844301483617
 FILM:tt1250777,Kick-Ass,film,7.983124971789868
-Plan_B_Entertainment,Plan B Entertainment,personne,0.0
+Plan_B_Entertainment,Plan B Entertainment,société,0.0
 FILM:tt1038919,The Bounty Hunter,film,8.133538908370218
-Original_Film,Original Film,personne,0.0
+Original_Film,Original Film,société,0.0
 FILM:tt1234654,Greenberg,film,6.789155163059258
 FILM:tt1017451,The Runaways,film,6.47651441108143
 FILM:tt1053424,Repo Men,film,7.265051217171116
@@ -1710,7 +1710,7 @@ FILM:tt0798817,13,film,6.5208321384658845
 50_Cent,50 Cent,personne,0.0
 FILM:tt1228705,Iron Man 2,film,8.795138186596422
 Kevin_Feige,Kevin Feige,personne,0.0
-Marvel_Studios,Marvel Studios,personne,0.0
+Marvel_Studios,Marvel Studios,société,0.0
 FILM:tt0800320,Clash of the Titans,film,8.366820904275594
 FILM:tt1179056,A Nightmare on Elm Street,film,8.063198346330246
 Kellan_Lutz,Kellan Lutz,personne,0.0
@@ -1729,7 +1729,7 @@ Ciar%C3%A1n_Hinds,Ciarán Hinds,personne,0.0
 Jessica_Chastain,Jessica Chastain,personne,0.0
 FILM:tt0473075,Prince of Persia: The Sands of Time,film,8.525245240185995
 FILM:tt0892791,Shrek Forever After,film,8.87656471429357
-Pacific_Data_Images,Pacific Data Images,personne,0.0
+Pacific_Data_Images,Pacific Data Images,société,0.0
 FILM:tt0955308,Robin Hood,film,8.49229867437372
 Kevin_Durand,Kevin Durand,personne,0.0
 Oscar_Isaac,Oscar Isaac,personne,0.0
@@ -1747,19 +1747,19 @@ FILM:tt1447972,StreetDance 3D,film,7.258733755291719
 FILM:tt1221208,Frankie & Alice,film,5.840846650250415
 FILM:tt0435761,Toy Story 3,film,9.028152087646843
 FILM:tt0938283,The Last Airbender,film,8.503113422344668
-The_Kennedy/Marshall_Company,The Kennedy/Marshall Company,personne,0.0
+The_Kennedy/Marshall_Company,The Kennedy/Marshall Company,société,0.0
 FILM:tt1075747,Jonah Hex,film,7.022799404511688
 FILM:tt1325004,The Twilight Saga: Eclipse,film,8.844161030388026
 FILM:tt1226229,Get Him to the Greek,film,7.954385590724464
 FILM:tt0429493,The A-Team,film,8.24855879116587
-Dune_Entertainment,Dune Entertainment,personne,0.0
+Dune_Entertainment,Dune Entertainment,société,0.0
 FILM:tt1334470,Raavan,film,6.623249290397901
 FILM:tt1103153,Killers,film,7.991934386017859
 FILM:tt1013743,Knight and Day,film,8.418185957560905
 FILM:tt1375670,Grown Ups,film,8.433658149097397
 FILM:tt1155076,The Karate Kid,film,8.553703928163916
 FILM:tt1392197,Marmaduke,film,7.923046229680927
-Davis_Entertainment,Davis Entertainment,personne,0.0
+Davis_Entertainment,Davis Entertainment,société,0.0
 John_Davis_(producer),John Davis (producer),personne,0.0
 Jennifer_Lawrence,Jennifer Lawrence,personne,0.0
 FILM:tt1181791,Black Death,film,5.423766714872993
@@ -1768,7 +1768,7 @@ FILM:tt1313092,Animal Kingdom,film,6.0
 Ben_Mendelsohn,Ben Mendelsohn,personne,0.0
 FILM:tt1323594,Despicable Me,film,8.735210723270868
 FILM:tt0446029,Scott Pilgrim vs. the World,film,7.6781955792158785
-Big_Talk_Productions,Big Talk Productions,personne,0.0
+Big_Talk_Productions,Big Talk Productions,société,0.0
 FILM:tt0963966,The Sorcerer's Apprentice,film,8.333011233602909
 FILM:tt1375666,Inception,film,8.916734314354759
 Tom_Hardy,Tom Hardy,personne,0.0
@@ -1788,14 +1788,14 @@ FILM:tt0980970,The Chronicles of Narnia: The Voyage of the Dawn Treader,film,8.6
 FILM:tt1135084,Takers,film,7.839199500511829
 FILM:tt1320253,The Expendables,film,8.438495505741079
 Arnold_Schwarzenegger,Arnold Schwarzenegger,personne,0.0
-Millennium_Films,Millennium Films,personne,0.0
-Nu_Image,Nu Image,personne,0.0
+Millennium_Films,Millennium Films,société,0.0
+Nu_Image,Nu Image,société,0.0
 FILM:tt1440728,The American,film,7.816004687609931
 FILM:tt1386588,The Other Guys,film,8.231553502595952
-Gary_Sanchez_Productions,Gary Sanchez Productions,personne,0.0
+Gary_Sanchez_Productions,Gary Sanchez Productions,société,0.0
 FILM:tt0879870,Eat Pray Love,film,8.310892927244252
 FILM:tt1320244,The Last Exorcism,film,7.8308329467497835
-Strike_Entertainment,Strike Entertainment,personne,0.0
+Strike_Entertainment,Strike Entertainment,société,0.0
 FILM:tt1049402,Howl,film,5.790285164033242
 Jon_Hamm,Jon Hamm,personne,0.0
 FILM:tt1028576,Secretariat,film,7.779966933586497
@@ -1803,7 +1803,7 @@ FILM:tt1666186,Vampires Suck,film,7.906054038899232
 Ken_Jeong,Ken Jeong,personne,0.0
 FILM:tt1193631,Step Up 3D,film,8.202193444366351
 FILM:tt0464154,Piranha 3D,film,7.920061544550394
-Entertainment_Film_Distributors,Entertainment Film Distributors,personne,0.0
+Entertainment_Film_Distributors,Entertainment Film Distributors,société,0.0
 Mark_Canton,Mark Canton,personne,0.0
 FILM:tt1456941,"Tomorrow, When the War Began",film,7.217613844637204
 FILM:tt0817177,Flipped,film,6.244329579417035
@@ -1812,7 +1812,7 @@ FILM:tt1361313,The Extra Man,film,5.6561739332993035
 Katie_Holmes,Katie Holmes,personne,0.0
 FILM:tt1213012,Alpha and Omega,film,7.594392550375427
 FILM:tt0840361,The Town,film,8.187594420560478
-GK_Films,GK Films,personne,0.0
+GK_Films,GK Films,société,0.0
 FILM:tt0985694,Machete,film,7.495931269975784
 FILM:tt1462758,Buried,film,7.282225017499421
 FILM:tt1027718,Wall Street: Money Never Sleeps,film,8.129522395564965
@@ -1826,10 +1826,10 @@ Jason_Sudeikis,Jason Sudeikis,personne,0.0
 FILM:tt1414382,You Again,film,7.505221196775184
 FILM:tt1403988,The Romantics,film,5.092790799676886
 FILM:tt1334260,Never Let Me Go,film,6.975672189456434
-Film4,Film4,personne,0.0
+Film4,Film4,société,0.0
 Rachel_Portman,Rachel Portman,personne,0.0
 FILM:tt1584016,Catfish,film,6.483721771942542
-Rogue_(company),Rogue (company),personne,0.0
+Rogue_(company),Rogue (company),société,0.0
 FILM:tt1695994,The Virginity Hit,film,5.751052657408486
 FILM:tt1452628,Vanishing on 7th Street,film,6.028848494553251
 FILM:tt1499201,Anjaana Anjaani,film,6.770852011642144
@@ -1840,7 +1840,7 @@ FILM:tt1194417,Casino Jack,film,6.034902260537535
 FILM:tt1369706,The Ward,film,5.698077916463649
 Jared_Harris,Jared Harris,personne,0.0
 FILM:tt1023114,The Way Back,film,7.308527043420903
-Imagenation_Abu_Dhabi,Imagenation Abu Dhabi,personne,0.0
+Imagenation_Abu_Dhabi,Imagenation Abu Dhabi,société,0.0
 FILM:tt1591095,Insidious,film,7.986812699287867
 Oren_Peli,Oren Peli,personne,0.0
 Michelle_Williams_(actress),Michelle Williams (actress),personne,0.0
@@ -1862,7 +1862,7 @@ FILM:tt1172991,The Company Men,film,6.688649100994489
 FILM:tt1212419,Hereafter,film,8.02200597633868
 FILM:tt1645089,Inside Job,film,6.896058713590805
 FILM:tt1366409,Miral,film,5.930610832067103
-Canal%2B,Canal+,personne,0.0
+Canal%2B,Canal+,société,0.0
 FILM:tt1164999,Biutiful,film,7.4004997559801
 FILM:tt1423894,Barney's Version,film,6.927077706032858
 FILM:tt1183911,Mr. Nice,film,5.9299264980680455
@@ -1902,7 +1902,7 @@ FILM:tt1032751,The Warrior's Way,film,7.044836335543368
 FILM:tt1120985,Blue Valentine,film,7.219223948820604
 FILM:tt1316622,Wrecked,film,3.9041743682841634
 FILM:tt1437366,Beyond,film,6.681248475556634
-Nordisk_Film,Nordisk Film,personne,0.0
+Nordisk_Film,Nordisk Film,société,0.0
 FILM:tt0479997,Season of the Witch,film,7.944975908412048
 FILM:tt0472399,The Mechanic,film,7.708172720453501
 FILM:tt1152398,Beastly,film,7.635137490191205
@@ -1973,12 +1973,12 @@ FILM:tt1683526,Detachment,film,4.861468694204957
 Bryan_Cranston,Bryan Cranston,personne,0.0
 FILM:tt1298650,Pirates of the Caribbean: On Stranger Tides,film,9.019412840153226
 Sam_Claflin,Sam Claflin,personne,0.0
-Walt_Disney_Studios_Motion_Pictures,Walt Disney Studios Motion Pictures,personne,0.0
+Walt_Disney_Studios_Motion_Pictures,Walt Disney Studios Motion Pictures,société,0.0
 FILM:tt0478304,The Tree of Life,film,7.737782643629047
 FILM:tt0822847,Priest,film,7.8938124046085205
 FILM:tt1411697,The Hangover Part II,film,8.405612671975634
 FILM:tt1640459,Hobo with a Shotgun,film,5.874164533494664
-Magnet_Releasing,Magnet Releasing,personne,0.0
+Magnet_Releasing,Magnet Releasing,société,0.0
 FILM:tt0491152,Something Borrowed,film,7.777440692040023
 FILM:tt1302011,Kung Fu Panda 2,film,8.823273521141934
 FILM:tt1270798,X-Men: First Class,film,8.54854188462924
@@ -1990,7 +1990,7 @@ FILM:tt1478964,Attack the Block,film,6.598208359072614
 FILM:tt1527186,Melancholia,film,7.338800963651411
 FILM:tt1535970,The Ledge,film,5.786031259027488
 FILM:tt1650062,Super 8,film,8.41513365155304
-Amblin_Entertainment,Amblin Entertainment,personne,0.0
+Amblin_Entertainment,Amblin Entertainment,société,0.0
 FILM:tt1399103,Transformers: Dark of the Moon,film,9.05066854378701
 FILM:tt1133985,Green Lantern,film,8.342128785133237
 FILM:tt1216475,Cars 2,film,8.748073541198416
@@ -2007,7 +2007,7 @@ FILM:tt1201607,Harry Potter and the Deathly Hallows: Part 2,film,9.1277525158329
 FILM:tt1222817,Zookeeper,film,8.230072605717345
 FILM:tt0472181,The Smurfs,film,8.751086033347143
 Sof%C3%ADa_Vergara,Sofía Vergara,personne,0.0
-Sony_Pictures_Animation,Sony Pictures Animation,personne,0.0
+Sony_Pictures_Animation,Sony Pictures Animation,société,0.0
 FILM:tt0409847,Cowboys & Aliens,film,8.242596891714925
 FILM:tt1772240,Apollo 18,film,7.407610528846114
 FILM:tt1632708,Friends with Benefits,film,8.177489648426622
@@ -2019,7 +2019,7 @@ Selena_Gomez,Selena Gomez,personne,0.0
 FILM:tt1657507,Colombiana,film,7.785086661708074
 FILM:tt1934231,Delhi Belly,film,7.2561161466543815
 FILM:tt1540133,The Guard,film,7.29137493408423
-Reliance_Entertainment,Reliance Entertainment,personne,0.0
+Reliance_Entertainment,Reliance Entertainment,société,0.0
 FILM:tt1772230,1911,film,5.034820899070877
 FILM:tt0816462,Conan the Barbarian,film,7.688375509245664
 FILM:tt0873886,Red State,film,6.043237277549388
@@ -2028,7 +2028,7 @@ FILM:tt1454029,The Help,film,8.094373721154165
 Octavia_Spencer,Octavia Spencer,personne,0.0
 FILM:tt1562568,Higher Ground,film,5.925174353951427
 FILM:tt1509767,The Three Musketeers,film,8.121476076033694
-Entertainment_One,Entertainment One,personne,0.0
+Entertainment_One,Entertainment One,société,0.0
 Luke_Evans_(actor),Luke Evans (actor),personne,0.0
 FILM:tt1622979,Final Destination 5,film,8.198348141490792
 FILM:tt1517489,Spy Kids: All the Time in the World,film,7.9322926525015625
@@ -2041,7 +2041,7 @@ FILM:tt1541160,Flypaper,film,6.497227466417266
 FILM:tt1622547,30 Minutes or Less,film,7.607963439830282
 FILM:tt1189073,The Skin I Live In,film,6.761541008859267
 FILM:tt0780504,Drive,film,7.8923997543697055
-FilmDistrict,FilmDistrict,personne,0.0
+FilmDistrict,FilmDistrict,société,0.0
 FILM:tt1922612,Glee: The Concert Movie,film,7.270986994369552
 FILM:tt1716772,The Inbetweeners Movie,film,7.944609886993976
 FILM:tt1124035,The Ides of March,film,7.880773938241426
@@ -2054,7 +2054,7 @@ FILM:tt1586752,Machine Gun Preacher,film,6.402760577101681
 FILM:tt1498569,Restless,film,5.212893092660513
 FILM:tt1571222,A Dangerous Method,film,7.438732811200007
 FILM:tt1448755,Killer Elite,film,7.761755784657585
-Open_Road_Films,Open Road Films,personne,0.0
+Open_Road_Films,Open Road Films,société,0.0
 FILM:tt1615147,Margin Call,film,7.290124556684266
 FILM:tt1634122,Johnny English Reborn,film,8.204333239451808
 FILM:tt1291584,Warrior,film,7.362804965666249
@@ -2106,7 +2106,7 @@ FILM:tt1723811,Shame,film,7.247818045824393
 James_Badge_Dale,James Badge Dale,personne,0.0
 Sean_Bobbitt,Sean Bobbitt,personne,0.0
 FILM:tt1204340,Tyrannosaur,film,4.348713647467753
-StudioCanal_UK,StudioCanal UK,personne,0.0
+StudioCanal_UK,StudioCanal UK,société,0.0
 Mathieu_Amalric,Mathieu Amalric,personne,0.0
 FILM:tt1253864,Immortals,film,8.355842184494417
 FILM:tt0970179,Hugo,film,8.26897595514683
@@ -2119,20 +2119,20 @@ FILM:tt1675192,Take Shelter,film,6.491265578033136
 FILM:tt1402488,Happy Feet Two,film,8.177266507051884
 FILM:tt1506999,Haywire,film,7.523390121165725
 FILM:tt1748197,Setup,film,6.328009581914159
-Cheetah_Vision,Cheetah Vision,personne,0.0
+Cheetah_Vision,Cheetah Vision,société,0.0
 FILM:tt0810913,Jack and Jill,film,8.175145750084512
 FILM:tt1412386,The Best Exotic Marigold Hotel,film,8.136200865487908
 Ben_Davis_(cinematographer),Ben Davis (cinematographer),personne,0.0
 FILM:tt1640548,Rampart,film,5.987894968868316
-Millennium_Entertainment,Millennium Entertainment,personne,0.0
-Gaumont_Film_Company,Gaumont Film Company,personne,0.0
+Millennium_Entertainment,Millennium Entertainment,société,0.0
+Gaumont_Film_Company,Gaumont Film Company,société,0.0
 FILM:tt1802197,The Lady,film,6.575139561633823
 FILM:tt1839596,Rockstar,film,7.293583513496117
-Eros_International,Eros International,personne,0.0
+Eros_International,Eros International,société,0.0
 FILM:tt1616195,J. Edgar,film,7.927401316968112
 FILM:tt1615918,Alvin and the Chipmunks: Chipwrecked,film,8.53490831928976
 FILM:tt1229238,Mission: Impossible - Ghost Protocol,film,8.841805663354288
-Skydance_Productions,Skydance Productions,personne,0.0
+Skydance_Productions,Skydance Productions,société,0.0
 FILM:tt1625346,Young Adult,film,7.360574992576026
 FILM:tt1568911,War Horse,film,8.249405983703646
 Benedict_Cumberbatch,Benedict Cumberbatch,personne,0.0
@@ -2154,7 +2154,7 @@ FILM:tt0485985,Red Tails,film,7.702132089123908
 FILM:tt1397514,Journey 2: The Mysterious Island,film,8.551075025365568
 FILM:tt1456635,Goon,film,6.811840527931308
 FILM:tt1601913,The Grey,film,7.888057733939043
-Scott_Free_Productions,Scott Free Productions,personne,0.0
+Scott_Free_Productions,Scott Free Productions,société,0.0
 FILM:tt1560985,The Devil Inside,film,8.007570653831724
 FILM:tt1524137,Contraband,film,7.800029359244134
 FILM:tt1849718,Agneepath,film,7.6904441774256656
@@ -2186,7 +2186,7 @@ FILM:tt1482459,The Lorax,film,8.542626671227621
 FILM:tt1748179,Red Lights,film,7.131976921751774
 FILM:tt0455323,Being Flynn,film,5.73251598847539
 FILM:tt1821480,Kahaani,film,7.204119982655925
-Viacom_18_Motion_Pictures,Viacom 18 Motion Pictures,personne,0.0
+Viacom_18_Motion_Pictures,Viacom 18 Motion Pictures,société,0.0
 FILM:tt1440732,Bel Ami,film,6.919248689504396
 FILM:tt1276419,A Royal Affair,film,6.880510223083509
 Alicia_Vikander,Alicia Vikander,personne,0.0
@@ -2197,7 +2197,7 @@ FILM:tt1440129,Battleship,film,8.481479155002104
 FILM:tt1605630,American Reunion,film,8.371048612435237
 FILM:tt1195478,The Five-Year Engagement,film,7.731667325900688
 FILM:tt1656190,Safe,film,7.605802486333362
-IM_Global,IM Global,personne,0.0
+IM_Global,IM Global,société,0.0
 FILM:tt0383010,The Three Stooges,film,7.738933493557032
 FILM:tt1327194,The Lucky One,film,7.997199073083021
 FILM:tt1366365,The Cold Light of Day,film,7.22694985450031
@@ -2314,7 +2314,7 @@ FILM:tt1648179,Here Comes the Boom,film,7.863918398826027
 FILM:tt1712170,Alex Cross,film,7.482204941376132
 FILM:tt1714866,Midnight's Children,film,5.946501390569588
 FILM:tt1659343,Universal Soldier: Day of Reckoning,film,6.146843101940498
-Sony_Pictures_Worldwide_Acquisitions,Sony Pictures Worldwide Acquisitions,personne,0.0
+Sony_Pictures_Worldwide_Acquisitions,Sony Pictures Worldwide Acquisitions,société,0.0
 FILM:tt0903624,The Hobbit: An Unexpected Journey,film,9.009069793732131
 FILM:tt1673434,The Twilight Saga: Breaking Dawn - Part 2,film,8.918554530550274
 FILM:tt1234719,Red Dawn,film,7.651343763919696
@@ -2374,7 +2374,7 @@ FILM:tt1583421,G.I. Joe: Retaliation,film,8.570398475583264
 FILM:tt1517260,The Host,film,7.8015902930625565
 FILM:tt1827578,The End of Love,film,3.9204364065507584
 FILM:tt1684233,Welcome to the Punch,film,3.988870966064645
-Worldview_Entertainment,Worldview Entertainment,personne,0.0
+Worldview_Entertainment,Worldview Entertainment,société,0.0
 FILM:tt1817273,The Place Beyond the Pines,film,7.550052250702933
 FILM:tt2101341,Dead Man Down,film,7.2570672292136305
 FILM:tt1711425,21 & Over,film,7.68183501850603
@@ -2421,7 +2421,7 @@ FILM:tt1453405,Monsters University,film,8.871315789204372
 FILM:tt0816711,World War Z,film,8.725801412003241
 FILM:tt1690953,Despicable Me 2,film,8.987112716301084
 FILM:tt2132285,The Bling Ring,film,7.2820719754099255
-A24_Films,A24 Films,personne,0.0
+A24_Films,A24 Films,société,0.0
 FILM:tt1245492,This Is the End,film,8.100512949677256
 FILM:tt2234155,The Internship,film,7.643452676486188
 FILM:tt2334879,White House Down,film,8.312530102809538
@@ -2489,7 +2489,7 @@ FILM:tt2364841,Runner Runner,film,7.796689801340575
 FILM:tt0790636,Dallas Buyers Club,film,7.741925584493566
 FILM:tt2210834,Jimmy P.,film,4.481198896551556
 FILM:tt2171867,Empire State,film,6.5610232274725275
-Lionsgate_Films,Lionsgate Films,personne,0.0
+Lionsgate_Films,Lionsgate Films,société,0.0
 FILM:tt1171222,Baggage Claim,film,7.351342243471504
 FILM:tt2350496,The Lunchbox,film,6.626868899270666
 FILM:tt2343793,Third Person,film,6.242839716954524
