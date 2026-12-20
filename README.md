@@ -37,7 +37,7 @@ RMSE sur l'échelle log10 des recettes (plus bas = meilleur). Les choix sont fai
 
 ## Les notebooks, dans l'ordre
 
-Chaque notebook se termine par des cellules **« POINT DES DÉCISIONS »** qui expliquent et justifient chaque choix.
+Chaque choix est expliqué et justifié dans le notebook : cellules **« POINT DES DÉCISIONS »** (01, 02, 03, 04b) et paragraphes **« Décision »** et **« Lecture »** (04, 05).
 
 | # | Notebook | Ce qu'il fait | Crée | Auteur·e |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`
 
 ## Décisions méthodologiques importantes
 
-Le détail est dans les cellules « POINT DES DÉCISIONS » de chaque notebook. Les plus importantes :
+Le détail est dans chaque notebook (cellules « POINT DES DÉCISIONS », paragraphes « Décision » et « Lecture »). Les plus importantes :
 
 **Nettoyage (01).** 45 466 films au départ → 7 244 films avec des recettes connues et crédibles (≥ 1 000 $) → 7 148 sans les films de 2017 (recettes encore partielles) → **3 449 films de 2005 à 2016** pour l'analyse (02).
 
