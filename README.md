@@ -47,7 +47,7 @@ Chaque choix est expliqué et justifié dans les notebooks, dans le texte qui ou
 | 04 | [`04_text_mining.ipynb`](notebooks/04_text_mining.ipynb) | Text Mining : corpus, prétraitement, TF-IDF, Doc2Vec, BERT ; choix du modèle M5 | `text_clean_prerelease.csv`, `text_mining_settings.json`, `scores_text_mining.csv` | Rahima |
 | 04b | [`04b_wiki_activity.ipynb`](notebooks/04b_wiki_activity.ipynb) | Activité de la page avant la sortie (modifications et contributeurs humains, sans les robots) | `wiki_activity.csv` | Lison |
 | 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe films–personnes, 4 mesures, variables sans fuite, graphe par rôle, images Gephi | `graph_*.csv`, `scores_link_analysis.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
-| 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final, une seule fois : les modèles figés (naïf, M0 à M5, M5 + graphe) sur 2015-2016, trois comparaisons fixées avant le test, bootstrap apparié | `scores_test_final.csv`, `test_final_comparisons.csv` | Lison |
+| 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final, une seule fois : les modèles figés (naïf, M0 à M5, M0 + graphe, M5 + graphe) sur 2015-2016, trois comparaisons fixées avant le test, bootstrap apparié | `scores_test_final.csv`, `test_final_comparisons.csv` | Lison |
 
 **Ordre entre 04 et 04b.** 04b collecte l'activité de la page, que 04 ajoute aux modèles (section 11). Comme ce fichier est dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
 
