@@ -48,7 +48,7 @@ Chaque choix est expliqué et justifié dans le notebook : cellules **« POINT D
 | 04b | [`04b_wiki_activity.ipynb`](notebooks/04b_wiki_activity.ipynb) | Activité de la page avant la sortie (modifications et contributeurs humains, sans les robots) | `wiki_activity.csv` | Lison |
 | 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe films–personnes, 4 mesures, variables sans fuite, graphe par rôle, images Gephi | `graph_*.csv`, `scores_link_analysis.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
 
-**Ordre entre 04 et 04b.** Les deux notebooks s'utilisent l'un l'autre : 04b collecte l'activité, que 04 utilise (section 11) ; la section 3 de 04b refait le modèle de texte de 04 à partir de ses fichiers enregistrés. Comme tous ces fichiers sont fournis dans `data/processed/`, **chaque notebook s'exécute seul**, dans n'importe quel ordre.
+**Ordre entre 04 et 04b.** Les deux notebooks s'utilisent l'un l'autre : 04b collecte l'activité, que 04 utilise (section 11) ; la section 3 de 04b refait le modèle de texte de 04 à partir de ses fichiers enregistrés. Comme tous ces fichiers sont dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
 
 **Fichiers Python partagés** (dans `notebooks/`, importés par les notebooks) :
 - `protocol.py` : le **protocole commun** (films, découpage, folds, modèle, grille de α, métriques), défini une seule fois pour tout le groupe ;
@@ -75,11 +75,13 @@ Chaque choix est expliqué et justifié dans le notebook : cellules **« POINT D
 ├── requirements.txt         ← librairies Python (versions exactes)
 ├── .gitignore               ← fichiers exclus du dépôt
 ├── notebooks/               ← les analyses (01 à 05) et les fichiers Python partagés
-├── data/
-│   ├── raw/                 ← données Kaggle et cache de la collecte (non versionnés, à télécharger)
-│   ├── processed/           ← données préparées par les notebooks (versionnées, dont la collecte Wikipédia)
-│   └── gephi/               ← graphe exporté pour Gephi (CSV, GEXF) et images Gephi
+└── data/                    ← PAS dans le dépôt : à télécharger sur OneDrive (voir ci-dessous)
+    ├── raw/                 ← fichiers Kaggle et cache de la collecte Wikipédia
+    ├── processed/           ← données préparées par les notebooks (dont le résultat de la collecte)
+    └── gephi/               ← graphe exporté pour Gephi (CSV, GEXF) et images Gephi
 ```
+
+Selon la consigne du cours, le dépôt ne contient **que du code** : ni données, ni pages web, ni images Gephi. Tout cela est sur OneDrive.
 
 ## Reproduire les analyses
 
@@ -95,11 +97,22 @@ pip install -r requirements.txt
 
 `requirements.txt` installe aussi le modèle anglais de spaCy (`en_core_web_sm`). Dans VS Code, choisir ensuite l'interpréteur `.venv` (`Cmd+Shift+P` → « Python: Select Interpreter »).
 
-### 2. Données brutes (seulement pour les notebooks 01 à 03)
+### 2. Données
 
-Les données préparées (`data/processed/`) sont **fournies dans le dépôt**, y compris le résultat de la collecte Wikipédia (environ 5 heures de requêtes). Les notebooks 04, 04b et 05 s'exécutent donc **sans rien télécharger**. Les fichiers Kaggle ne sont nécessaires que pour refaire les notebooks 01 à 03.
+**Chemin rapide (conseillé) : le dossier OneDrive.** La collecte Wikipédia prend environ 5 heures. Pour ne pas devoir la relancer, toutes nos données sont sur OneDrive :
 
-Les données se téléchargent avec l'API Kaggle, qui demande une clé personnelle :
+**[Dossier de données sur OneDrive (UCLouvain)](https://uclouvain-my.sharepoint.com/:f:/g/personal/lison_garcia_student_uclouvain_be/IgCmJRwiQTnISq9QtnZF5EF8AeoXHbVEdPkkQUTEniaOahQ?e=HL5DWq)**
+
+Le lien est réservé aux comptes UCLouvain : se connecter avec son identifiant UCLouvain avant de télécharger.
+
+1. Télécharger `data_groupe5.zip`.
+2. Le décompresser à la racine du projet. On obtient un dossier `data/` à côté de `notebooks/`.
+
+Le zip contient les fichiers Kaggle utilisés (`data/raw/`), le cache de la collecte Wikipédia (`data/raw/wiki_cache/`), toutes les données préparées (`data/processed/`) et les fichiers Gephi (`data/gephi/`). Avec ce dossier, **tous les notebooks s'exécutent sans collecte**, car les notebooks 03 et 04b relisent le cache au lieu d'interroger Wikipédia. Le notebook 03 a seulement besoin d'une connexion Internet pour 3 petites requêtes : lire `robots.txt` et redemander les 2 versions de page masquées par Wikipédia (leur refus n'est pas gardé dans le cache).
+
+**Chemin complet : tout recréer.** Sans OneDrive, on télécharge les fichiers Kaggle (ci-dessous), puis on lance les notebooks dans l'ordre. Le script `notebooks/collect_all.py` refait la collecte Wikipédia (environ 5 heures) et remplit le cache.
+
+Les fichiers Kaggle se téléchargent avec l'API Kaggle, qui demande une clé personnelle :
 
 1. Sur kaggle.com : *Settings* → *API Tokens* → **Generate New Token**, puis copier le token.
 2. L'enregistrer dans un fichier privé, sans l'afficher (macOS) :
@@ -114,7 +127,7 @@ mkdir -p ~/.kaggle && pbpaste > ~/.kaggle/access_token && chmod 600 ~/.kaggle/ac
 
 ```bash
 mkdir -p data/raw
-for f in movies_metadata.csv credits.csv keywords.csv links.csv links_small.csv; do
+for f in movies_metadata.csv credits.csv keywords.csv links.csv; do
     kaggle datasets download rounakbanik/the-movies-dataset -f "$f" -p data/raw --unzip
 done
 ```
@@ -129,7 +142,7 @@ Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`
 |---|---|---|
 | 01, 02 | quelques minutes | |
 | 03 | quelques minutes | relit le cache de la collecte ; sans cache (`data/raw/wiki_cache/`), la collecte complète prend environ 5 heures |
-| 04 | 45 minutes | Doc2Vec et BERT ; les vecteurs BERT sont enregistrés puis relus |
+| 04 | 10 à 45 minutes | Doc2Vec et BERT ; la première fois, les deux modèles BERT (environ 500 Mo) se téléchargent depuis Hugging Face, puis les vecteurs sont enregistrés et relus. « Run All » s'arrête **volontairement** à la section 13 : le test final ne se lance que si `RUN_FINAL_TEST = True` (section « Imports et réglages ») |
 | 04b | quelques minutes | relit le cache ; sans cache, la collecte prend environ 1 heure par fenêtre de temps |
 | 05 | 30 minutes la première fois | les variables du graphe sont enregistrées dans `data/processed/` puis relues |
 
@@ -156,8 +169,8 @@ Le détail est dans chaque notebook (cellules « POINT DES DÉCISIONS », paragr
 
 ## Sources et licences
 
-- **The Movies Dataset** (Rounak Banik, Kaggle) : les fichiers bruts ne sont pas dans le dépôt ; `data/processed/movies_clean.csv` en est une version nettoyée.
-- **Wikipédia en anglais** : les textes et les liens contenus dans `data/processed/wiki_*` et les fichiers qui en dérivent sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Chaque page est identifiée par son numéro de version (`revid`) : `https://en.wikipedia.org/w/index.php?oldid=<revid>` affiche la version exacte utilisée et l'historique de ses auteurs.
+- **The Movies Dataset** (Rounak Banik, Kaggle) : les fichiers bruts sont sur OneDrive, pas dans le dépôt ; `data/processed/movies_clean.csv` en est une version nettoyée.
+- **Wikipédia en anglais** : les textes et les liens contenus dans `data/processed/wiki_*` (sur OneDrive) et les fichiers qui en dérivent sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Chaque page est identifiée par son numéro de version (`revid`) : `https://en.wikipedia.org/w/index.php?oldid=<revid>` affiche la version exacte utilisée et l'historique de ses auteurs.
 - **Activité Wikipédia** : idée reprise de Mestyán, Yasseri et Kertész (2013), « Early Prediction of Movie Box Office Success Based on Wikipedia Activity Big Data », *PLOS ONE* 8(8), e71226.
 
 ## Travaux préparatoires
