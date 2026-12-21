@@ -37,7 +37,7 @@ RMSE sur l'échelle log10 des recettes (plus bas = meilleur). Les choix sont fai
 
 ## Les notebooks, dans l'ordre
 
-Chaque choix est expliqué et justifié dans le notebook : cellules **« POINT DES DÉCISIONS »** (01, 02, 03, 04b) et paragraphes **« Décision »** et **« Lecture »** (04, 05).
+Chaque choix est expliqué et justifié dans les notebooks, dans le texte qui ouvre chaque section (et les cellules « Ce qu'on retient » du 01 et du 02).
 
 | # | Notebook | Ce qu'il fait | Crée | Auteur·e |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Chaque choix est expliqué et justifié dans le notebook : cellules **« POINT D
 | 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe films–personnes, 4 mesures, variables sans fuite, graphe par rôle, images Gephi | `graph_*.csv`, `scores_link_analysis.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
 | 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final, une seule fois : les modèles figés (naïf, M0 à M5, M5 + graphe) sur 2015-2016, trois comparaisons fixées avant le test, bootstrap apparié | `scores_test_final.csv`, `test_final_comparisons.csv` | Lison |
 
-**Ordre entre 04 et 04b.** Les deux notebooks s'utilisent l'un l'autre : 04b collecte l'activité, que 04 utilise (section 11) ; la section 3 de 04b refait le modèle de texte de 04 à partir de ses fichiers enregistrés. Comme tous ces fichiers sont dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
+**Ordre entre 04 et 04b.** 04b collecte l'activité de la page, que 04 ajoute aux modèles (section 11). Comme ce fichier est dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
 
 **Fichiers Python partagés** (dans `notebooks/`, importés par les notebooks) :
 - `protocol.py` : le **protocole commun** (films, découpage, folds, modèle, grille de α, métriques), défini une seule fois pour tout le groupe ;
@@ -150,7 +150,7 @@ Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`
 
 ## Décisions méthodologiques importantes
 
-Le détail est dans chaque notebook (cellules « POINT DES DÉCISIONS », paragraphes « Décision » et « Lecture »). Les plus importantes :
+Le détail est dans chaque notebook. Les plus importantes :
 
 **Nettoyage (01).** 45 466 films au départ → 7 244 films avec des recettes connues et crédibles (≥ 1 000 $) → 7 148 sans les films de 2017 (recettes encore partielles) → **3 449 films de 2005 à 2016** pour l'analyse (02).
 

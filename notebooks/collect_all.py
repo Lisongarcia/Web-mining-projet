@@ -2,7 +2,7 @@
 Collecte complète : la page Wikipedia d'avant la sortie, pour les 3 449 films 2005–2016.
 
 Ce script remplit le cache local (data/raw/wiki_cache/) en appelant collect_film pour chaque film,
-une requête à la fois, avec les règles de politesse de wiki_scraper.py. Il dure environ 4 heures.
+une requête à la fois, avec les règles de politesse de wiki_scraper.py. Il dure environ 5 heures.
 Il peut être interrompu et relancé sans rien perdre : un film déjà dans le cache ne génère aucune requête.
 
 Le notebook 03_scraping.ipynb relit ensuite les résultats depuis le cache, en quelques secondes.
