@@ -30,7 +30,7 @@ RMSE sur l'échelle log10 des recettes (plus bas = meilleur). Les choix sont fai
 
 **En bref.**
 - Le **budget** est de loin la variable la plus importante de la baseline (notebook 02).
-- Sur le test, le modèle M5 fait **7,7 % d'erreur en moins** que la baseline (RMSE 0,768 contre 0,832). L'**activité** de la page apporte plus que son **texte**, mais le texte ajoute encore un peu (notebook 04, sections 11 à 13).
+- Sur le test, le modèle M5 fait **7,7 % d'erreur en moins** que la baseline (RMSE 0,768 contre 0,832). L'**activité** de la page apporte plus que son **texte**, mais le texte ajoute encore un peu (notebooks 04 et 06).
 - Le **graphe** améliore chaque modèle sur les 5 folds de la validation croisée, surtout grâce aux **studios** (notebook 05). Son effet sur le test sera mesuré une seule fois, avec tous les modèles, dans le notebook final.
 
 > Le **test final commun** (M0, M5 et M5 + graphe, une seule fois) sera ajouté dans `notebooks/06_test_final.ipynb`.
@@ -44,9 +44,10 @@ Chaque choix est expliqué et justifié dans le notebook : cellules **« POINT D
 | 01 | [`01_exploration.ipynb`](notebooks/01_exploration.ipynb) | Exploration et nettoyage du jeu de données, choix de la cible et des variables, fuites de données évitées | `movies_clean.csv` | Lison |
 | 02 | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Protocole d'évaluation et baseline, construite marche par marche (naïf → genres → budget → baseline) | `baseline_features.csv`, `scores_baseline.csv` | Lison |
 | 03 | [`03_scraping.ipynb`](notebooks/03_scraping.ipynb) | Collecte des pages Wikipédia d'avant la sortie : test sur 50 films, puis les 3 449 films | `wiki_all.csv`, `wiki_all.json` | Lison |
-| 04 | [`04_text_mining.ipynb`](notebooks/04_text_mining.ipynb) | Text Mining : corpus, prétraitement, TF-IDF, Doc2Vec, BERT ; choix du modèle M5 et test | `text_clean_prerelease.csv`, `text_mining_settings.json`, `scores_text_mining.csv` | Rahima |
+| 04 | [`04_text_mining.ipynb`](notebooks/04_text_mining.ipynb) | Text Mining : corpus, prétraitement, TF-IDF, Doc2Vec, BERT ; choix du modèle M5 | `text_clean_prerelease.csv`, `text_mining_settings.json`, `scores_text_mining.csv` | Rahima |
 | 04b | [`04b_wiki_activity.ipynb`](notebooks/04b_wiki_activity.ipynb) | Activité de la page avant la sortie (modifications et contributeurs humains, sans les robots) | `wiki_activity.csv` | Lison |
 | 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe films–personnes, 4 mesures, variables sans fuite, graphe par rôle, images Gephi | `graph_*.csv`, `scores_link_analysis.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
+| 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final, une seule fois : les modèles figés (naïf, M0 à M5, M5 + graphe) sur 2015-2016, trois comparaisons fixées avant le test, bootstrap apparié | `scores_test_final.csv`, `test_final_comparisons.csv` | Lison |
 
 **Ordre entre 04 et 04b.** Les deux notebooks s'utilisent l'un l'autre : 04b collecte l'activité, que 04 utilise (section 11) ; la section 3 de 04b refait le modèle de texte de 04 à partir de ses fichiers enregistrés. Comme tous ces fichiers sont dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
 
@@ -142,9 +143,10 @@ Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`
 |---|---|---|
 | 01, 02 | quelques minutes | |
 | 03 | quelques minutes | relit le cache de la collecte ; sans cache (`data/raw/wiki_cache/`), la collecte complète prend environ 5 heures |
-| 04 | 10 à 45 minutes | Doc2Vec et BERT ; la première fois, les deux modèles BERT (environ 500 Mo) se téléchargent depuis Hugging Face, puis les vecteurs sont enregistrés et relus. « Run All » s'arrête **volontairement** à la section 13 : le test final ne se lance que si `RUN_FINAL_TEST = True` (section « Imports et réglages ») |
+| 04 | 10 à 45 minutes | Doc2Vec et BERT ; la première fois, les deux modèles BERT (environ 500 Mo) se téléchargent depuis Hugging Face, puis les vecteurs sont enregistrés et relus. |
 | 04b | quelques minutes | relit le cache ; sans cache, la collecte prend environ 1 heure par fenêtre de temps |
 | 05 | 30 minutes la première fois | les variables du graphe sont enregistrées dans `data/processed/` puis relues |
+| 06 | quelques minutes | s'arrête volontairement à la section 4 tant que `RUN_FINAL_TEST = False` |
 
 ## Décisions méthodologiques importantes
 
