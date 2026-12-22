@@ -1,7 +1,29 @@
 # Librairies du projet Web Mining – Groupe 5 (Python 3.12)
-# Installation : pip install -r requirements.txt
-kaggle==2.2.5     # téléchargement du dataset via l'API Kaggle
-pandas==3.1.2     # manipulation des tableaux de données
-jupyter==1.1.1    # notebooks d'exploration
-matplotlib==3.11.2  # graphiques
-scikit-learn==1.9.1  # découpage train/test, validation croisée, régression Ridge, métriques
+# Installation : pip install -r requirements.txt   (versions exactes, pour retrouver les mêmes résultats)
+
+# Données et calculs (tous les notebooks)
+numpy==2.5.5          # calculs numériques
+pandas==3.1.2         # tableaux de données
+scipy==1.18.1         # tests statistiques (notebook 04)
+matplotlib==3.11.2    # graphiques
+jupyter==1.1.1        # exécution des notebooks
+
+# Données de départ
+kaggle==2.2.5         # téléchargement du dataset avec l'API Kaggle (README, étape 3)
+
+# Modèles et protocole d'évaluation (protocol.py)
+scikit-learn==1.9.1   # Pipeline, régression Ridge, validation croisée temporelle, TF-IDF, métriques
+
+# Collecte web (notebooks 03 et 04b, wiki_scraper.py)
+requests==2.34.2      # requêtes aux API de Wikipédia et de Wikidata
+beautifulsoup4==4.15.0  # lecture du HTML des pages Wikipédia (sections, infobox)
+
+# Text Mining (notebook 04)
+spacy==3.8.21         # prétraitement : tokenisation, lemmatisation, mots vides, noms propres
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl  # modèle anglais de spaCy
+gensim==4.4.0         # Doc2Vec
+sentence-transformers==6.3.0  # BERT (MiniLM, MPNet), installe aussi torch et transformers
+
+# Link Analysis (notebook 05)
+python-igraph==1.0.0  # mesures du graphe (degré, plus courts chemins, intermédiarité, PageRank) sur les 144 graphes du passé
+networkx==3.7         # vérifications sur petits graphes, communautés et mise en page de l'image Gephi

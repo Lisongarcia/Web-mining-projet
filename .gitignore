@@ -1,7 +1,8 @@
 # Environnement virtuel (se recrée avec requirements.txt)
 .venv/
-# Données brutes (trop lourdes, se re-téléchargent depuis Kaggle)
-data/raw/
+# Données (raw, processed, gephi) : pas dans le dépôt, selon la consigne du cours.
+# Elles sont sur OneDrive (lien dans le README) et se recréent avec les notebooks.
+data/
 # Clé d'API : ne jamais publier
 kaggle.json
 # Fichiers techniques
@@ -11,5 +12,3 @@ __pycache__/
 # Synthèses de cours personnelles (basées sur les slides des professeurs : pas dans le repo public)
 WebMining_THEORIE/
 Synthese_data/
-# Données préparées (se recréent en exécutant notebooks/01_exploration.ipynb)
-data/processed/

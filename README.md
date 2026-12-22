@@ -1,17 +1,88 @@
 # Prédire les recettes d'un film grâce au Web Mining
 
-Projet du cours **Web Mining (MLSMM2153)**, groupe 5 : Lison Garcia Alvarez, Rahima Gnani, Alexandre Salebongo.
+Projet du cours **Web Mining (MLSMM2153)**, UCLouvain, groupe 5 : Lison Garcia Alvarez, Rahima Gnani, Alexandre Salebongo.
 
 ## La question
 
-Peut-on mieux prédire les **recettes mondiales d'un film** (`revenue`) en exploitant de l'information disponible en ligne ?
+**Les informations publiées sur Wikipédia avant la sortie d'un film permettent-elles de mieux prédire ses recettes mondiales ?**
 
-Démarche en trois étapes :
-1. **Baseline** : un modèle de régression entraîné uniquement sur les variables du jeu de données. C'est la performance à battre.
-2. **Enrichissement** : collecte d'informations sur les films sur le web, transformées en variables par **Text Mining** et **Link Analysis**.
-3. **Comparaison** : même algorithme, même découpage des données, même métrique ; seul le jeu de variables change.
+- **Cible** : `log_revenue` = log10 des recettes mondiales (`revenue`) du jeu de données [The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset) (Kaggle).
+- **Point de comparaison** : une **baseline**, c'est-à-dire un modèle qui n'utilise que les variables du jeu de données (budget, genres, durée…).
+- **Enrichissement par le web** : pour chaque film, la page Wikipédia en anglais **telle qu'elle était la veille de sa sortie**, jamais une version plus récente (sinon le modèle verrait le box-office et les critiques : fuite de données). On en tire :
+  - le **texte** de la page → **Text Mining** (TF-IDF, Doc2Vec, BERT) ;
+  - l'**activité** de la page dans les 30 jours avant la sortie (nombre de contributeurs) ;
+  - les **liens** de l'infobox (acteurs, réalisateur, studio…) → **Link Analysis** (graphe films–personnes).
+- **Comparaison équitable** : même algorithme, mêmes films, même découpage, même métrique. Seul le jeu de variables change.
 
-Jeu de données : [The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset) (Rounak Banik, Kaggle).
+## Résultats principaux
+
+RMSE sur l'échelle log10 des recettes (plus bas = meilleur). Les choix sont faits sur la **validation croisée** (CV, train 2005-2014) ; le **test** (2015-2016) ne sert qu'à mesurer le modèle retenu.
+
+| Modèle | Variables | CV RMSE | Test RMSE | Notebook |
+|---|---|---|---|---|
+| Naïf | moyenne du train | 1,262 | 1,257 | 02 |
+| **M0 : baseline** | 39 variables du jeu de données | 0,874 | 0,832 | 02 |
+| M1 | M0 + indicateurs (page avant la sortie, section résumé) | 0,864 | 0,839 | 04 |
+| M2 | M1 + texte (TF-IDF de l'introduction) | 0,855 | 0,810 | 04 |
+| M3 | M1 + activité (contributeurs dans les 30 jours avant la sortie) | 0,826 | 0,790 | 04b, 04 |
+| **M5 : texte + activité** | M3 + TF-IDF de l'introduction | 0,822 | **0,768** | 04 |
+| M5 + graphe | M5 + mesures du graphe (degré, proximité, intermédiarité, PageRank) = **modèle final** | **0,802** | 0,774 | 05, 06 |
+
+**En bref.**
+- Le **budget** est de loin la variable la plus importante de la baseline (notebook 02).
+- Sur le test, le modèle M5 fait **7,7 % d'erreur en moins** que la baseline (RMSE 0,768 contre 0,832), un gain établi par bootstrap. L'**activité** de la page apporte plus que son **texte**, mais le texte ajoute encore un peu (notebooks 04 et 06).
+- Le **graphe** améliore chaque modèle sur les 5 folds de la validation croisée, surtout grâce aux **studios** (notebook 05). Sur le test, il n'ajoute pas de gain établi à M5 (RMSE 0,774 contre 0,768, MAE 0,601 contre 0,608).
+
+> **Modèle final** : M5 + graphe, choisi sur la validation croisée. Sur le test, son RMSE est **6,9 % plus bas** que celui de la baseline, un gain établi (notebook 06).
+
+## Les notebooks, dans l'ordre
+
+Chaque choix est expliqué et justifié dans les notebooks, dans le texte qui ouvre chaque section (et les cellules « Ce qu'on retient » du 01 et du 02).
+
+| # | Notebook | Ce qu'il fait | Crée | Auteur·e |
+|---|---|---|---|---|
+| 01 | [`01_exploration.ipynb`](notebooks/01_exploration.ipynb) | Exploration et nettoyage du jeu de données, choix de la cible et des variables, fuites de données évitées | `movies_clean.csv` | Lison |
+| 02 | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Protocole d'évaluation et baseline, construite marche par marche (naïf → genres → budget → baseline) | `baseline_features.csv`, `scores_baseline.csv` | Lison |
+| 03 | [`03_scraping.ipynb`](notebooks/03_scraping.ipynb) | Collecte des pages Wikipédia d'avant la sortie : test sur 50 films, puis les 3 449 films | `wiki_all.csv`, `wiki_all.json` | Lison |
+| 04 | [`04_text_mining.ipynb`](notebooks/04_text_mining.ipynb) | Text Mining : corpus, prétraitement, TF-IDF, Doc2Vec, BERT ; choix du modèle M5 | `text_clean_prerelease.csv`, `text_mining_settings.json`, `scores_text_mining.csv` | Rahima |
+| 04b | [`04b_wiki_activity.ipynb`](notebooks/04b_wiki_activity.ipynb) | Activité de la page avant la sortie (modifications et contributeurs humains, sans les robots) | `wiki_activity.csv` | Lison |
+| 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe films–personnes, 4 mesures, variables sans fuite, graphe par rôle, images Gephi | `graph_*.csv`, `scores_link_analysis.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
+| 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final, une seule fois : les modèles figés (naïf, M0 à M5, M0 + graphe, M5 + graphe) sur 2015-2016, trois comparaisons fixées avant le test, bootstrap apparié | `scores_test_final.csv`, `test_final_comparisons.csv` | Lison |
+
+**Ordre entre 04 et 04b.** 04b collecte l'activité de la page, que 04 ajoute aux modèles (section 11). Comme ce fichier est dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
+
+**Fichiers Python partagés** (dans `notebooks/`, importés par les notebooks) :
+- `protocol.py` : le **protocole commun** (films, découpage, folds, modèle, grille de α, métriques), défini une seule fois pour tout le groupe ;
+- `wiki_scraper.py` : les fonctions de collecte (Wikidata, API de Wikipédia, cache, robots) ;
+- `collect_all.py` : le script qui a lancé la collecte complète (environ 5 heures) ;
+- `text_mining_tools.py` : Doc2Vec utilisable dans un Pipeline scikit-learn (écrit par le notebook 04).
+
+## Le protocole commun (`notebooks/protocol.py`)
+
+| Élément | Choix | Pourquoi |
+|---|---|---|
+| Films | 3 449 films sortis de 2005 à 2016 | Wikipédia contient rarement une page écrite avant la sortie pour les films plus anciens |
+| Découpage | **chronologique** : train 2005-2014 (2 845 films), test 2015-2016 (604 films) | apprendre sur le passé pour prédire l'avenir, comme un studio avant la sortie |
+| Validation | `TimeSeriesSplit`, 5 folds, dans le train | chaque fold valide sur une période plus récente que celle où il apprend |
+| Modèle | Pipeline : médiane du train → standardisation → **régression Ridge** | même algorithme pour tous les modèles ; ce qui apprend est réappris à chaque fold |
+| Réglage | α choisi par validation croisée dans une grille fixe (0,01 à 100 000) | aucun réglage sur le test |
+| Métriques | **RMSE** (décide), MAE (contrôle), R² (présentation) | erreurs relatives, comparables d'un film à l'autre grâce au log |
+| Règle de prudence | un gain n'est « établi » que s'il dépasse l'écart-type entre folds ; un modèle doit gagner au moins 4 folds sur 5 | éviter de conclure sur un écart dû au hasard |
+
+## Organisation du dépôt
+
+```
+├── README.md
+├── requirements.txt         ← librairies Python (versions exactes)
+├── .gitignore               ← fichiers exclus du dépôt
+├── notebooks/               ← les analyses (01 à 05) et les fichiers Python partagés
+└── data/                    ← PAS dans le dépôt : à télécharger sur OneDrive (voir ci-dessous)
+    ├── raw/                 ← fichiers Kaggle et cache de la collecte Wikipédia
+    ├── processed/           ← données préparées par les notebooks (dont le résultat de la collecte)
+    └── gephi/               ← graphe exporté pour Gephi (CSV, GEXF) et images Gephi
+```
+
+Selon la consigne du cours, le dépôt ne contient **que du code** : ni données, ni pages web, ni images Gephi. Tout cela est sur OneDrive.
 
 ## Reproduire les analyses
 
@@ -25,11 +96,24 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Dans VS Code, choisir ensuite l'interpréteur `.venv` (`Cmd+Shift+P` → « Python: Select Interpreter »).
+`requirements.txt` installe aussi le modèle anglais de spaCy (`en_core_web_sm`). Dans VS Code, choisir ensuite l'interpréteur `.venv` (`Cmd+Shift+P` → « Python: Select Interpreter »).
 
-### 2. Clé d'API Kaggle
+### 2. Données
 
-Les données se téléchargent avec l'API Kaggle, qui demande une clé personnelle :
+**Chemin rapide (conseillé) : le dossier OneDrive.** La collecte Wikipédia prend environ 5 heures. Pour ne pas devoir la relancer, toutes nos données sont sur OneDrive :
+
+**[Dossier de données sur OneDrive (UCLouvain)](https://uclouvain-my.sharepoint.com/:f:/g/personal/lison_garcia_student_uclouvain_be/IgCmJRwiQTnISq9QtnZF5EF8AeoXHbVEdPkkQUTEniaOahQ?e=HL5DWq)**
+
+Le lien est réservé aux comptes UCLouvain : se connecter avec son identifiant UCLouvain avant de télécharger.
+
+1. Télécharger `data_groupe5.zip`.
+2. Le décompresser à la racine du projet. On obtient un dossier `data/` à côté de `notebooks/`.
+
+Le zip contient les fichiers Kaggle utilisés (`data/raw/`), le cache de la collecte Wikipédia (`data/raw/wiki_cache/`), toutes les données préparées (`data/processed/`) et les fichiers Gephi (`data/gephi/`). Avec ce dossier, **tous les notebooks s'exécutent sans collecte**, car les notebooks 03 et 04b relisent le cache au lieu d'interroger Wikipédia. Le notebook 03 a seulement besoin d'une connexion Internet pour 3 petites requêtes : lire `robots.txt` et redemander les 2 versions de page masquées par Wikipédia (leur refus n'est pas gardé dans le cache).
+
+**Chemin complet : tout recréer.** Sans OneDrive, on télécharge les fichiers Kaggle (ci-dessous), puis on lance les notebooks dans l'ordre. Le script `notebooks/collect_all.py` refait la collecte Wikipédia (environ 5 heures) et remplit le cache.
+
+Les fichiers Kaggle se téléchargent avec l'API Kaggle, qui demande une clé personnelle :
 
 1. Sur kaggle.com : *Settings* → *API Tokens* → **Generate New Token**, puis copier le token.
 2. L'enregistrer dans un fichier privé, sans l'afficher (macOS) :
@@ -40,81 +124,63 @@ mkdir -p ~/.kaggle && pbpaste > ~/.kaggle/access_token && chmod 600 ~/.kaggle/ac
 
 ⚠️ Ne jamais mettre ce token dans le projet ni le publier : c'est l'équivalent d'un mot de passe.
 
-### 3. Téléchargement des données
+3. Télécharger les fichiers :
 
 ```bash
 mkdir -p data/raw
-for f in movies_metadata.csv credits.csv keywords.csv links.csv links_small.csv; do
+for f in movies_metadata.csv credits.csv keywords.csv links.csv; do
     kaggle datasets download rounakbanik/the-movies-dataset -f "$f" -p data/raw --unzip
 done
 ```
 
-Les fichiers `ratings.csv` et `ratings_small.csv` ne sont volontairement **pas** téléchargés : ce sont des notes de spectateurs, postérieures à la sortie des films (fuite de données, voir plus bas).
+Les fichiers `ratings.csv` et `ratings_small.csv` ne sont volontairement **pas** téléchargés : ce sont des notes de spectateurs, données après la sortie des films (fuite de données).
 
-Les données brutes de `data/raw/` ne sont jamais modifiées : tout nettoyage se fait dans le code.
+### 3. Lancer les notebooks
 
-### 4. Lancer les notebooks
+Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`, puis « Run All ». Les notebooks sont enregistrés **avec leurs résultats** : on peut les lire sans les exécuter.
 
-Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`, puis les exécuter **dans l'ordre**, de haut en bas (« Run All »).
+| Notebook | Durée d'exécution (environ) | Remarque |
+|---|---|---|
+| 01, 02 | quelques minutes | |
+| 03 | quelques minutes | relit le cache de la collecte ; sans cache (`data/raw/wiki_cache/`), la collecte complète prend environ 5 heures |
+| 04 | 10 à 45 minutes | Doc2Vec et BERT ; la première fois, les deux modèles BERT (environ 500 Mo) se téléchargent depuis Hugging Face, puis les vecteurs sont enregistrés et relus. |
+| 04b | quelques minutes | relit le cache ; sans cache, la collecte prend environ 1 heure par fenêtre de temps |
+| 05 | 30 minutes la première fois | les variables du graphe sont enregistrées dans `data/processed/` puis relues |
+| 06 | quelques minutes | s'arrête volontairement à la section 4 tant que `RUN_FINAL_TEST = False` |
 
-| Notebook | Contenu |
-|---|---|
-| `notebooks/01_exploration.ipynb` | Exploration et nettoyage des données, choix de la métrique et des variables de la baseline. Crée `data/processed/movies_clean.csv` (7 148 films), point de départ des notebooks suivants |
+## Décisions méthodologiques importantes
 
-## Organisation du dépôt
+Le détail est dans chaque notebook. Les plus importantes :
 
-```
-├── README.md
-├── requirements.txt       ← librairies Python (versions exactes)
-├── .gitignore             ← fichiers exclus du dépôt
-├── data/raw/              ← données Kaggle (non versionnées, à télécharger)
-├── data/processed/        ← données préparées (non versionnées, créées par les notebooks)
-└── notebooks/             ← analyses, dans l'ordre de leur numéro
-```
+**Nettoyage (01).** 45 466 films au départ → 7 244 films avec des recettes connues et crédibles (≥ 1 000 $) → 7 148 sans les films de 2017 (recettes encore partielles) → **3 449 films de 2005 à 2016** pour l'analyse (02).
 
-## Décisions méthodologiques
+**Cible.** log10(`revenue`) : les recettes sont très asymétriques (moyenne 69 M$ contre médiane 17 M$), et le log mesure des erreurs relatives.
 
-Le détail et la justification de chaque décision se trouvent dans les cellules **« POINT DES DÉCISIONS »** du notebook `01_exploration.ipynb`. En résumé :
+**Fuites de données évitées.**
+- Aucune variable mesurée après la sortie : `vote_average`, `vote_count`, `popularity`, fichiers `ratings`, mots-clés (`keywords.csv`).
+- `belongs_to_collection` remplacée par `is_sequel` : un premier film n'entre dans une saga que s'il a eu du succès.
+- Wikipédia : **la dernière version de chaque page avant la date de sortie** (03), jamais la page actuelle.
+- Activité (04b) : seulement les 30 jours **avant** la sortie.
+- Graphe (05) : pour un film sorti au mois T, seuls les films sortis **avant** T entrent dans le graphe.
 
-### Nettoyage des films
+**Collecte (03).** API de Wikipédia et de Wikidata, avec un User-Agent qui identifie le projet, une requête par seconde et un cache local, selon les règles *API:Etiquette* de Wikimedia. 81 % des films (2 790 sur 3 449) avaient une page avant leur sortie ; les autres sont gardés avec un texte vide et un indicateur.
 
-| Étape | Films restants |
-|---|---|
-| Fichier de départ | 45 466 |
-| Retrait de 3 lignes mal formées et de 30 doublons (même identifiant) | 45 433 |
-| Retrait des recettes inconnues (`revenue = 0`, qui signifie « non renseigné ») | 7 398 |
-| Retrait des recettes erronées (< 1 000 $, ex. *The Sentinel*, 1977, 3 $) | 7 244 |
-| Retrait des films de 2017 (recettes encore partielles au moment de la collecte) | **7 148** |
+**Text Mining (04).** TF-IDF, Doc2Vec et BERT (modèles gelés) comparés sur le même texte et dans le même Pipeline. Le TF-IDF de l'introduction est retenu sur la validation croisée.
 
-### Cible et évaluation
+**Link Analysis (05).** Graphe **biparti** films–personnes/sociétés, à partir des liens de l'infobox (rôles gardés : acteurs, réalisation, production, scénario, musique, image, montage, sociétés ; pays, langues et dates exclus). Les 4 mesures du cours (degré, closeness harmonique, intermédiarité, PageRank) sont calculées pour chaque personne dans le graphe du passé, puis résumées par film (moyenne et maximum). Un graphe **par rôle** (graphe hétérogène, une couche par type de lien) a aussi été testé ; selon la règle fixée avant les résultats, le graphe biparti est gardé.
 
-- **Cible** : log10(`revenue`). Les recettes sont très asymétriques (moyenne 69 M$ contre médiane 17 M$), et le log mesure des erreurs relatives, comparables d'un film à l'autre.
-- **Métriques**, calculées sur le jeu de test :
-  - **RMSE** : métrique principale, celle qui décide ;
-  - **MAE** : contrôle de robustesse, moins sensible aux grosses erreurs ;
-  - **R²** : pour présenter le gain par rapport à un modèle qui prédirait toujours la moyenne.
-- **Trois niveaux de modèles** : modèle naïf (moyenne ou médiane du jeu d'entraînement) → baseline → modèle enrichi.
+## Sources et licences
 
-### Variables de la baseline (provisoire)
+- **The Movies Dataset** (Rounak Banik, Kaggle) : les fichiers bruts sont sur OneDrive, pas dans le dépôt ; `data/processed/movies_clean.csv` en est une version nettoyée.
+- **Wikipédia en anglais** : les textes et les liens contenus dans `data/processed/wiki_*` (sur OneDrive) et les fichiers qui en dérivent sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Chaque page est identifiée par son numéro de version (`revid`) : `https://en.wikipedia.org/w/index.php?oldid=<revid>` affiche la version exacte utilisée et l'historique de ses auteurs.
+- **Activité Wikipédia** : idée reprise de Mestyán, Yasseri et Kertész (2013), « Early Prediction of Movie Box Office Success Based on Wikipedia Activity Big Data », *PLOS ONE* 8(8), e71226.
 
-log(budget) et `budget_missing`, année, mois de sortie, durée, genres (une colonne par genre), `is_english`, `is_sequel`, `n_companies`.
+## Travaux préparatoires
 
-- Budget et durée inconnus (0 ou valeur aberrante) : remplacés par la **médiane calculée sur le jeu d'entraînement uniquement**, avec une variable indiquant que la valeur manquait.
-- Clé de jointure avec le web : `imdb_id` (toujours rempli et unique pour les 7 148 films).
+Avant de choisir une version finale, plusieurs membres du groupe ont exploré les mêmes étapes. Ces versions restent consultables sur leurs branches GitHub :
 
-### Fuites de données évitées
-
-Aucune information postérieure à la sortie du film n'est utilisée :
-- `vote_average`, `vote_count`, `popularity` et les fichiers `ratings` : mesurés après la sortie ;
-- `belongs_to_collection` : remplacée par `is_sequel`, car un premier film n'entre dans une saga que s'il a eu du succès (les premiers films de sagas rapportent 5 fois plus que les films hors saga) ;
-- les mots-clés (`keywords.csv`), dont certains décrivent la réception du film (« cult film », « oscar award ») ;
-- le nombre d'acteurs et de membres d'équipe listés, qui reflète la complétude de la fiche TMDb, donc la popularité du film.
-
-## Avancement
-
-- [x] Exploration et nettoyage des données
-- [ ] Baseline
-- [ ] Collecte web (scraping)
-- [ ] Text Mining (TF-IDF, Doc2Vec, BERT)
-- [ ] Link Analysis
-- [ ] Modèle enrichi et comparaison
+| Branche | Contenu | Auteur·e |
+|---|---|---|
+| [`text-mining`](https://github.com/Lisongarcia/Web-mining-projet/tree/text-mining) | première version du Text Mining (TF-IDF, Doc2Vec, BERT) | Lison |
+| [`text-mining-alexandre`](https://github.com/Lisongarcia/Web-mining-projet/tree/text-mining-alexandre) | Text Mining avec bootstrap | Alexandre |
+| [`link-analysis`](https://github.com/Lisongarcia/Web-mining-projet/tree/link-analysis) | première version de la Link Analysis (un graphe par année) et sa première image Gephi | Lison |
