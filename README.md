@@ -26,14 +26,14 @@ RMSE sur l'échelle log10 des recettes (plus bas = meilleur). Les choix sont fai
 | M2 | M1 + texte (TF-IDF de l'introduction) | 0,855 | 0,810 | 04 |
 | M3 | M1 + activité (contributeurs dans les 30 jours avant la sortie) | 0,826 | 0,790 | 04b, 04 |
 | **M5 : texte + activité** | M3 + TF-IDF de l'introduction | 0,822 | **0,768** | 04 |
-| M5 + graphe | M5 + mesures du graphe (degré, proximité, intermédiarité, PageRank) | **0,802** | à venir | 05 |
+| M5 + graphe | M5 + mesures du graphe (degré, proximité, intermédiarité, PageRank) = **modèle final** | **0,802** | 0,774 | 05, 06 |
 
 **En bref.**
 - Le **budget** est de loin la variable la plus importante de la baseline (notebook 02).
-- Sur le test, le modèle M5 fait **7,7 % d'erreur en moins** que la baseline (RMSE 0,768 contre 0,832). L'**activité** de la page apporte plus que son **texte**, mais le texte ajoute encore un peu (notebooks 04 et 06).
-- Le **graphe** améliore chaque modèle sur les 5 folds de la validation croisée, surtout grâce aux **studios** (notebook 05). Son effet sur le test sera mesuré une seule fois, avec tous les modèles, dans le notebook final.
+- Sur le test, le modèle M5 fait **7,7 % d'erreur en moins** que la baseline (RMSE 0,768 contre 0,832), un gain établi par bootstrap. L'**activité** de la page apporte plus que son **texte**, mais le texte ajoute encore un peu (notebooks 04 et 06).
+- Le **graphe** améliore chaque modèle sur les 5 folds de la validation croisée, surtout grâce aux **studios** (notebook 05). Sur le test, il n'ajoute pas de gain établi à M5 (RMSE 0,774 contre 0,768, MAE 0,601 contre 0,608).
 
-> Le **test final commun** (M0, M5 et M5 + graphe, une seule fois) sera ajouté dans `notebooks/06_test_final.ipynb`.
+> **Modèle final** : M5 + graphe, choisi sur la validation croisée. Sur le test, son RMSE est **6,9 % plus bas** que celui de la baseline, un gain établi (notebook 06).
 
 ## Les notebooks, dans l'ordre
 
