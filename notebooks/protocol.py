@@ -16,7 +16,7 @@ autre validation croisée.
 Le protocole en bref (vocabulaire du cours de Data Science MLSMM2151) :
 1. Films sortis de 2005 à 2016 (3 449 films), triés par date.
 2. Découpage chronologique : train = 2005-2014 (2 845 films, 82,5 %),
-   test = 2015-2016 (604 films, 17,5 %). Le test ne sert qu'une fois, à la fin.
+   test = 2015-2016 (604 films, 17,5 %). Le test ne sert à choisir aucun modèle.
 3. Modèle : Pipeline (imputation par la médiane du train, standardisation, Ridge).
 4. α choisi par validation croisée temporelle à 5 folds, dans le train
    (chapitre 4, section 4.9), dans une grille fixée à l'avance.
