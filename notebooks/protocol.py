@@ -242,9 +242,7 @@ def evaluate(y_true, y_pred):
     """Calcule les trois métriques du protocole (sur l'échelle log10 des recettes).
 
     - RMSE : métrique principale, celle qui décide (pénalise les grosses erreurs) ;
-    - MAE  : contrôle, moins sensible aux grosses erreurs. Un gain n'est jugé
-             solide que s'il se retrouve en RMSE ET en MAE (important avec un
-             test de 604 films) ;
+    - MAE  : contrôle, moins sensible aux grosses erreurs. Elle ne décide pas ;
     - R²   : pour présenter le gain par rapport à un modèle qui prédirait la moyenne.
     """
     return {

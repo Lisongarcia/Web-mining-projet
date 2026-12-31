@@ -25,5 +25,5 @@ gensim==4.4.0         # Doc2Vec
 sentence-transformers==6.3.0  # BERT (MiniLM, MPNet), installe aussi torch et transformers
 
 # Link Analysis (notebook 05)
-python-igraph==1.0.0  # mesures du graphe (degré, plus courts chemins, intermédiarité, PageRank) sur les 144 graphes du passé
+python-igraph==1.0.0  # mesures du graphe (degré, plus courts chemins, intermédiarité) sur les 144 graphes du passé
 networkx==3.7         # vérifications sur petits graphes, communautés et mise en page de l'image Gephi

@@ -4,74 +4,72 @@ Projet du cours **Web Mining (MLSMM2153)**, UCLouvain, groupe 5 : Lison Garcia A
 
 ## La question
 
-**Les informations publiées sur Wikipédia avant la sortie d'un film permettent-elles de mieux prédire ses recettes mondiales ?**
+**Les informations publiées sur Wikipédia avant la sortie d'un film aident-elles à prédire ses recettes mondiales ?**
 
-- **Cible** : `log_revenue` = log10 des recettes mondiales (`revenue`) du jeu de données [The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset) (Kaggle).
-- **Point de comparaison** : une **baseline**, c'est-à-dire un modèle qui n'utilise que les variables du jeu de données (budget, genres, durée…).
-- **Enrichissement par le web** : pour chaque film, la page Wikipédia en anglais **telle qu'elle était la veille de sa sortie**, jamais une version plus récente (sinon le modèle verrait le box-office et les critiques : fuite de données). On en tire :
-  - le **texte** de la page → **Text Mining** (TF-IDF, Doc2Vec, BERT) ;
-  - l'**activité** de la page dans les 30 jours avant la sortie (nombre de contributeurs) ;
-  - les **liens** de l'infobox (acteurs, réalisateur, studio…) → **Link Analysis** (graphe films–personnes).
-- **Comparaison équitable** : même algorithme, mêmes films, même découpage, même métrique. Seul le jeu de variables change.
+1. **Point de départ** : un modèle qui utilise seulement les données de Kaggle ([The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset)) : budget, genres, durée… C'est la **baseline**, notée **M0**.
+2. **Ajout du web** : pour chaque film, on prend sa page Wikipédia en anglais **telle qu'elle était avant sa sortie**. Une page plus récente contiendrait déjà le box-office : ce serait une **fuite de données**. On en tire trois informations :
+   - le **texte** de la page (Text Mining) ;
+   - son **activité**, c'est-à-dire le nombre de personnes qui l'ont modifiée dans les 30 jours avant la sortie ;
+   - les **liens** vers les acteurs, le réalisateur, les studios… (Link Analysis).
+3. **Comparaison** : même algorithme, mêmes films, même métrique. Seules les variables changent.
 
 ## Résultats principaux
 
-RMSE sur l'échelle log10 des recettes (plus bas = meilleur). Les choix sont faits sur la **validation croisée** (CV, train 2005-2014) ; le **test** (2015-2016) ne sert qu'à mesurer les modèles, jamais à les choisir.
+Le score est le **RMSE**, l'erreur moyenne du modèle sur le logarithme des recettes : **plus bas = mieux**.
+- **CV RMSE** : l'erreur en **validation croisée**, sur les films de 2005 à 2014. C'est elle qui sert à choisir.
+- **Test RMSE** : l'erreur sur les films de 2015-2016. Elle sert à mesurer, jamais à choisir.
 
 | Modèle | Variables | CV RMSE | Test RMSE | Notebook |
 |---|---|---|---|---|
-| Naïf | moyenne du train | 1,262 | 1,257 | 02 |
-| **M0 : baseline** | 39 variables du jeu de données | 0,874 | 0,832 | 02 |
-| M1 | M0 + indicateurs (page avant la sortie, section résumé) | 0,864 | 0,839 | 04 |
-| M2 | M1 + texte (TF-IDF de l'introduction) | 0,855 | 0,810 | 04 |
-| M3 | M1 + activité (contributeurs dans les 30 jours avant la sortie) | 0,826 | 0,790 | 04b, 04 |
-| **M5 : texte + activité** | M3 + TF-IDF de l'introduction | 0,822 | **0,768** | 04 |
-| **M5 + graphe** | M5 + mesures du graphe biparti (degré, proximité, intermédiarité) = **modèle final** | **0,802** | à venir | 05, 06 |
-| Modèle complémentaire | M5 + graphe par rôle, similarités, communautés, k-core, Katz (analyse complémentaire) | 0,792 | à venir | 05, 06 |
+| Naïf | prédit toujours la moyenne | 1,262 | 1,257 | 02 |
+| **M0 : baseline** | 39 variables de Kaggle | 0,874 | 0,832 | 02 |
+| M1 | M0 + le film a une page, la page a un résumé | 0,864 | à venir | 04 |
+| M2 | M1 + texte de l'introduction | 0,855 | à venir | 04 |
+| M3 | M1 + activité de la page | 0,826 | à venir | 04 |
+| M5 | M3 + texte de l'introduction | 0,822 | à venir | 04 |
+| **M5 + graphe** | M5 + place du film dans le réseau = **modèle final** | **0,802** | à venir | 05 |
+| Modèle complémentaire | M5 + graphe plus détaillé (analyse en plus) | 0,792 | à venir | 05 |
 
-« À venir » : le test est relancé avec la version finale du graphe (notebook 06).
+**En bref**
+- Le modèle final fait **8,3 % d'erreur en moins** que la baseline en validation croisée.
+- Le **budget** est la variable la plus importante de la baseline.
+- L'**activité** de la page aide plus que son **texte**.
+- Le **graphe** ajoute un gain, surtout grâce aux **studios**.
 
-**En bref.**
-- Le **budget** est de loin la variable la plus importante de la baseline (notebook 02).
-- Sur le test, le modèle M5 fait **7,7 % d'erreur en moins** que la baseline (RMSE 0,768 contre 0,832), un gain établi par bootstrap. L'**activité** de la page apporte plus que son **texte**, mais le texte ajoute encore un peu (notebooks 04 et 06).
-- En validation croisée, le **graphe** ajoute un gain établi à M5 (0,822 → 0,802), surtout grâce aux **studios** (notebook 05).
-
-> **Modèle final** : M5 + graphe biparti, choisi sur la validation croisée. Son erreur y est **8,3 % plus basse** que celle de la baseline. C'est le modèle le plus simple qui passe la règle de choix du cours (notebook 05, section 5).
+**Pourquoi M5 + graphe ?** Selon la règle du cours de Data Science, un modèle est retenu si son gain sur M0 dépasse la variation de son erreur d'une période à l'autre (son écart-type). À égalité, on garde le plus simple. M5 + graphe est le modèle le plus simple qui passe cette règle, de peu (05, section 5).
 
 ## Les notebooks, dans l'ordre
 
-Chaque choix est expliqué et justifié dans les notebooks, dans le texte qui ouvre chaque section (et les cellules « Ce qu'on retient » du 01 et du 02).
-
 | # | Notebook | Ce qu'il fait | Crée | Auteur·e |
 |---|---|---|---|---|
-| 01 | [`01_exploration.ipynb`](notebooks/01_exploration.ipynb) | Exploration et nettoyage du jeu de données, choix de la cible et des variables, fuites de données évitées, contrôle des recettes avec Wikipédia | `movies_clean.csv` | Lison |
-| 02 | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Protocole d'évaluation et baseline, construite marche par marche (naïf → genres → budget → baseline) | `baseline_features.csv`, `scores_baseline.csv` | Lison |
-| 03 | [`03_scraping.ipynb`](notebooks/03_scraping.ipynb) | Collecte des pages Wikipédia d'avant la sortie : test sur 50 films, puis les 3 449 films | `wiki_all.csv`, `wiki_all.json` | Lison |
-| 04 | [`04_text_mining.ipynb`](notebooks/04_text_mining.ipynb) | Text Mining : corpus, prétraitement, TF-IDF, Doc2Vec, BERT ; choix du modèle M5 | `text_clean_prerelease.csv`, `text_mining_settings.json`, `scores_text_mining.csv` | Rahima |
-| 04b | [`04b_wiki_activity.ipynb`](notebooks/04b_wiki_activity.ipynb) | Activité de la page avant la sortie (modifications et contributeurs humains, sans les robots) | `wiki_activity.csv` | Lison |
-| 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe films–personnes, 3 mesures, variables sans fuite, choix du modèle final, analyses complémentaires (communautés, similarités, graphe par rôle, Katz), images Gephi | `graph_*.csv`, `graph_model_columns.json`, `scores_link_analysis_v2.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
-| 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final sur 2015-2016 : modèles et comparaisons écrits avant le test, bootstrap apparié | `scores_test_final_v2.csv`, `test_final_comparisons_v2.csv` | Lison |
+| 01 | [`01_exploration.ipynb`](notebooks/01_exploration.ipynb) | Nettoyage des données, choix de la cible et des variables | `movies_clean.csv` | Lison |
+| 02 | [`02_baseline.ipynb`](notebooks/02_baseline.ipynb) | Baseline, construite étape par étape | `baseline_features.csv`, `scores_baseline.csv` | Lison |
+| 03 | [`03_scraping.ipynb`](notebooks/03_scraping.ipynb) | Collecte des pages Wikipédia d'avant la sortie | `wiki_all.csv`, `wiki_all.json` | Lison |
+| 04 | [`04_text_mining.ipynb`](notebooks/04_text_mining.ipynb) | Text Mining : TF-IDF, Doc2Vec et BERT | `text_clean_prerelease.csv`, `text_mining_settings.json`, `scores_text_mining.csv` | Rahima |
+| 04b | [`04b_wiki_activity.ipynb`](notebooks/04b_wiki_activity.ipynb) | Activité de la page avant la sortie (utilisée dans le 04) | `wiki_activity.csv` | Lison |
+| 05 | [`05_link_analysis.ipynb`](notebooks/05_link_analysis.ipynb) | Link Analysis : graphe, mesures, choix du modèle final, images Gephi | `graph_*.csv`, `graph_model_columns.json`, `scores_link_analysis_v2.csv`, `data/gephi/` | Rahima (images : Rahima et Lison) |
+| 06 | [`06_test_final.ipynb`](notebooks/06_test_final.ipynb) | Test final sur les films de 2015-2016 | `scores_test_final_v2.csv`, `test_final_comparisons_v2.csv` | Lison |
 
-**Ordre entre 04 et 04b.** 04b collecte l'activité de la page, que 04 ajoute aux modèles (section 11). Comme ce fichier est dans le dossier de données sur OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), **chaque notebook s'exécute seul**, dans n'importe quel ordre.
+Avec le dossier de données OneDrive (voir [Reproduire les analyses](#reproduire-les-analyses)), chaque notebook s'exécute seul, dans n'importe quel ordre.
 
-**Fichiers Python partagés** (dans `notebooks/`, importés par les notebooks) :
-- `protocol.py` : le **protocole commun** (films, découpage, folds, modèle, grille de α, métriques), défini une seule fois pour tout le groupe ;
-- `wiki_scraper.py` : les fonctions de collecte (Wikidata, API de Wikipédia, cache, robots) ;
-- `collect_all.py` : le script qui a lancé la collecte complète (environ 5 heures) ;
-- `check_revenue.py` : le script qui lit les recettes affichées par Wikipédia, pour contrôler la cible (notebook 01, section 8) ;
-- `text_mining_tools.py` : Doc2Vec utilisable dans un Pipeline scikit-learn (écrit par le notebook 04).
+**Fichiers Python partagés** (dans `notebooks/`) :
+- `protocol.py` : le protocole commun, écrit une seule fois pour tout le groupe ;
+- `wiki_scraper.py` et `collect_all.py` : la collecte Wikipédia (environ 5 heures) ;
+- `check_revenue.py` : le contrôle des recettes de Kaggle avec Wikipédia (01, section 8) ;
+- `text_mining_tools.py` : l'outil Doc2Vec (écrit par le notebook 04).
 
 ## Le protocole commun (`notebooks/protocol.py`)
 
 | Élément | Choix | Pourquoi |
 |---|---|---|
-| Films | 3 449 films sortis de 2005 à 2016 | Wikipédia contient rarement une page écrite avant la sortie pour les films plus anciens |
-| Découpage | **chronologique** : train 2005-2014 (2 845 films), test 2015-2016 (604 films) | apprendre sur le passé pour prédire l'avenir, comme un studio avant la sortie |
-| Validation | `TimeSeriesSplit`, 5 folds, dans le train | chaque fold valide sur une période plus récente que celle où il apprend |
-| Modèle | Pipeline : médiane du train → standardisation → **régression Ridge** | même algorithme pour tous les modèles ; ce qui apprend est réappris à chaque fold |
-| Réglage | α choisi par validation croisée dans une grille fixe (0,01 à 100 000) | aucun réglage sur le test |
-| Métriques | **RMSE** (décide), MAE (contrôle), R² (présentation) | erreurs relatives, comparables d'un film à l'autre grâce au log |
-| Règle de choix | un modèle passe si son gain de CV RMSE sur M0 dépasse l'écart-type de ses 5 scores ; à égalité, on garde le plus simple | règle du cours de Data Science, vérifiée par un bootstrap apparié (05, section 5) |
+| Cible | logarithme (base 10) des recettes mondiales | les recettes sont très inégales, le log compare des écarts relatifs |
+| Films | 3 449 films de 2005 à 2016 | avant 2005, peu de films ont une page écrite avant leur sortie |
+| Découpage | par date : train 2005-2014 (2 845 films), test 2015-2016 (604 films) | apprendre sur le passé pour prédire l'avenir |
+| Validation croisée | 5 essais (**folds**) dans le train, chacun vérifié sur la période suivante | choisir sans toucher au test |
+| Modèle | **régression Ridge** (régression linéaire qui limite ses coefficients) | reste stable avec beaucoup de variables, et le même pour tous |
+| Réglage | α, la force de cette limite, choisi par validation croisée | aucun réglage sur le test |
+| Métriques | le **RMSE décide**, la MAE contrôle, le R² sert à présenter | une seule métrique pour décider |
+| Règle de choix | gain de CV RMSE sur M0 plus grand que l'écart-type du modèle ; à égalité, le plus simple | règle du cours, vérifiée par un bootstrap (tirages au sort de films) |
 
 ## Organisation du dépôt
 
@@ -82,11 +80,11 @@ Chaque choix est expliqué et justifié dans les notebooks, dans le texte qui ou
 ├── notebooks/               ← les analyses (01 à 06) et les fichiers Python partagés
 └── data/                    ← PAS dans le dépôt : à télécharger sur OneDrive (voir ci-dessous)
     ├── raw/                 ← fichiers Kaggle et cache de la collecte Wikipédia
-    ├── processed/           ← données préparées par les notebooks (dont le résultat de la collecte)
-    └── gephi/               ← graphe exporté pour Gephi (CSV, GEXF) et images Gephi
+    ├── processed/           ← données préparées par les notebooks
+    └── gephi/               ← graphe exporté pour Gephi et images
 ```
 
-Selon la consigne du cours, le dépôt ne contient **que du code** : ni données, ni pages web, ni images Gephi. Tout cela est sur OneDrive.
+Selon la consigne du cours, le dépôt ne contient que du code. Les données et les images sont sur OneDrive.
 
 ## Reproduire les analyses
 
@@ -113,7 +111,7 @@ Le lien est réservé aux comptes UCLouvain : se connecter avec son identifiant 
 1. Télécharger `data_groupe5.zip`.
 2. Le décompresser à la racine du projet. On obtient un dossier `data/` à côté de `notebooks/`.
 
-Le zip contient les fichiers Kaggle utilisés (`data/raw/`), le cache de la collecte Wikipédia (`data/raw/wiki_cache/`), toutes les données préparées (`data/processed/`) et les fichiers Gephi (`data/gephi/`). Avec ce dossier, **tous les notebooks s'exécutent sans collecte**, car les notebooks 03 et 04b relisent le cache au lieu d'interroger Wikipédia. Le notebook 03 a seulement besoin d'une connexion Internet pour 3 petites requêtes : lire `robots.txt` et redemander les 2 versions de page masquées par Wikipédia (leur refus n'est pas gardé dans le cache).
+Le zip contient les fichiers Kaggle utilisés (`data/raw/`), le cache de la collecte Wikipédia (`data/raw/wiki_cache/`), toutes les données préparées (`data/processed/`) et les fichiers Gephi (`data/gephi/`). Avec ce dossier, **tous les notebooks s'exécutent sans refaire la collecte**. Seul le notebook 03 a besoin d'Internet, pour 3 petites requêtes.
 
 **Chemin complet : tout recréer.** Sans OneDrive, on télécharge les fichiers Kaggle (ci-dessous), puis on lance les notebooks dans l'ordre. Le script `notebooks/collect_all.py` refait la collecte Wikipédia (environ 5 heures) et remplit le cache.
 
@@ -152,26 +150,32 @@ Ouvrir les notebooks dans VS Code (extension Jupyter) ou avec `jupyter notebook`
 | 05 | 30 minutes la première fois | les variables du graphe sont enregistrées dans `data/processed/` puis relues |
 | 06 | quelques minutes | s'arrête volontairement à la section 4 tant que `RUN_FINAL_TEST = False` |
 
-## Décisions méthodologiques importantes
+## Nos principaux choix
 
-Le détail est dans chaque notebook. Les plus importantes :
+Le détail est dans chaque notebook.
 
-**Nettoyage (01).** 45 466 films au départ → 7 244 films avec des recettes connues et crédibles (≥ 1 000 $) → 7 148 sans les films de 2017 (recettes encore partielles) → **3 449 films de 2005 à 2016** pour l'analyse (02).
+**Films gardés (01, 02).** 45 466 au départ → 7 244 avec des recettes crédibles (au moins 1 000 $) → 7 148 sans 2017, année incomplète → **3 449** de 2005 à 2016.
 
-**Cible.** log10(`revenue`) : les recettes sont très asymétriques (moyenne 69 M$ contre médiane 17 M$), et le log mesure des erreurs relatives. Certaines recettes de Kaggle sont trop basses par rapport à Wikipédia, surtout pour les petits films (01, section 8). On garde Kaggle pour tous les films, car la conclusion est la même sans les films douteux (05, section 5.3).
+**Pas de fuite de données.** On écarte ce qui n'était pas connu avant la sortie :
+- les notes, les votes et la popularité ne sont pas utilisés ;
+- on prend la dernière version de chaque page Wikipédia **avant** la date de sortie ;
+- pour chaque film, le graphe est construit seulement avec les films sortis **avant son mois**.
 
-**Fuites de données évitées.**
-- Aucune variable mesurée après la sortie : `vote_average`, `vote_count`, `popularity`, fichiers `ratings`, mots-clés (`keywords.csv`).
-- `belongs_to_collection` remplacée par `is_sequel` : un premier film n'entre dans une saga que s'il a eu du succès.
-- Wikipédia : **la dernière version de chaque page avant la date de sortie** (03), jamais la page actuelle.
-- Activité (04b) : seulement les 30 jours **avant** la sortie.
-- Graphe (05) : pour un film sorti au mois T, seuls les films sortis **avant** T entrent dans le graphe.
+**Collecte (03).** Elle passe par l'API de Wikipédia, au rythme d'une requête par seconde. 81 % des films ont une page avant leur sortie. Les autres sont gardés, avec un texte vide.
 
-**Collecte (03).** API de Wikipédia et de Wikidata, avec un User-Agent qui identifie le projet, une requête par seconde et un cache local, selon les règles *API:Etiquette* de Wikimedia. 81 % des films (2 790 sur 3 449) avaient une page avant leur sortie ; les autres sont gardés avec un texte vide et un indicateur.
+**Text Mining (04).** On garde le **TF-IDF** (un poids par mot) de l'introduction.
+- BERT (version MPNet) a un meilleur score, mais il est écarté : il a été entraîné après la sortie de nos films et a pu lire des textes sur leur succès.
+- Doc2Vec est à égalité avec le TF-IDF. On choisit le TF-IDF pour son erreur un peu plus basse et ses mots faciles à interpréter.
 
-**Text Mining (04).** TF-IDF, Doc2Vec et BERT (modèles gelés) comparés sur le même texte et dans le même Pipeline. Le TF-IDF de l'introduction est retenu sur la validation croisée.
+**Link Analysis (05).** Le graphe relie chaque film aux personnes et sociétés de sa page. Il est **biparti** : un lien va toujours d'un film à une personne ou une société.
+- Trois mesures : le degré (nombre de films passés), la closeness harmonique (proximité avec le réseau) et l'intermédiarité (rôle de pont, à partir des plus courts chemins).
+- PageRank n'est pas utilisé, car il est fait pour des liens orientés et les nôtres ne le sont pas. La centralité de Katz est testée à la place.
+- Communautés, similarités, graphe par rôle et Katz sont des analyses complémentaires : leur gain est trop petit pour remplacer un modèle plus simple.
 
-**Link Analysis (05).** Graphe **biparti** films–personnes/sociétés, à partir des liens de l'infobox (rôles gardés : acteurs, réalisation, production, scénario, musique, image, montage, sociétés ; pays, langues et dates exclus). Trois mesures du cours (degré, closeness harmonique, intermédiarité) sont calculées pour chaque personne dans le graphe du passé, puis résumées par film (moyenne et maximum). PageRank n'est pas utilisé : il est fait pour un graphe orienté, et le nôtre ne l'est pas. Un graphe **par rôle** (graphe hétérogène, une couche par type de lien), les communautés, les similarités entre films et la centralité de Katz sont étudiés en **analyse complémentaire** : leur gain est trop petit pour remplacer le modèle final, plus simple.
+**Limites**
+- Le modèle final passe la règle de choix de peu.
+- Certaines recettes de Kaggle sont trop basses, surtout pour les petits films (01, section 8). Le gain reste d'environ 8 % sans les films douteux (05, section 5.3).
+- Les films récents ont plus souvent une page Wikipédia que les anciens.
 
 ## Sources et licences
 
