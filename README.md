@@ -23,18 +23,18 @@ Le score est le **RMSE**, l'erreur moyenne du modèle sur le logarithme des rece
 |---|---|---|---|---|
 | Naïf | prédit toujours la moyenne | 1,262 | 1,257 | 02 |
 | **M0 : baseline** | 39 variables de Kaggle | 0,874 | 0,832 | 02 |
-| M1 | M0 + le film a une page, la page a un résumé | 0,864 | à venir | 04 |
-| M2 | M1 + texte de l'introduction | 0,855 | à venir | 04 |
-| M3 | M1 + activité de la page | 0,826 | à venir | 04 |
-| M5 | M3 + texte de l'introduction | 0,822 | à venir | 04 |
-| **M5 + graphe** | M5 + place du film dans le réseau = **modèle final** | **0,802** | à venir | 05 |
-| Modèle complémentaire | M5 + graphe plus détaillé (analyse en plus) | 0,792 | à venir | 05 |
+| M1 | M0 + le film a une page, la page a un résumé | 0,864 | 0,838 | 04 |
+| M2 | M1 + texte de l'introduction | 0,855 | 0,810 | 04 |
+| M3 | M1 + activité de la page | 0,826 | 0,790 | 04 |
+| M5 | M3 + texte de l'introduction | 0,822 | 0,767 | 04 |
+| **M5 + graphe** | M5 + place du film dans le réseau = **modèle final** | **0,802** | **0,760** | 05 |
+| Modèle complémentaire | M5 + graphe plus détaillé (analyse en plus) | 0,792 | 0,776 | 05 |
 
 **En bref**
-- Le modèle final fait **8,3 % d'erreur en moins** que la baseline en validation croisée.
+- Le modèle final fait **8,3 % d'erreur en moins** que la baseline en validation croisée, et **8,7 % en moins** sur le test.
 - Le **budget** est la variable la plus importante de la baseline.
 - L'**activité** de la page aide plus que son **texte**.
-- Le **graphe** ajoute un gain, surtout grâce aux **studios**.
+- Le **graphe** ajoute un gain en validation croisée, surtout grâce aux **studios**. Sur le test, ce gain n'est établi que pour la MAE, pas pour le RMSE (06, section 4.2).
 
 **Pourquoi M5 + graphe ?** Selon la règle du cours de Data Science, un modèle est retenu si son gain sur M0 dépasse la variation de son erreur d'une période à l'autre (son écart-type). À égalité, on garde le plus simple. M5 + graphe est le modèle le plus simple qui passe cette règle, de peu (05, section 5).
 
